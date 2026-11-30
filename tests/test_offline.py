@@ -80,7 +80,7 @@ if __name__ == "__main__":
 
 
 def test_queue():
-    from scanner.queue import build_queue, offer_for, QUEUE
+    from scanner.queue import build_queue, offer_for, all_in, QUEUE
     from scanner.deals import summarize
     from scanner.match import Matcher
     m = Matcher(WATCH)
@@ -95,12 +95,18 @@ def test_queue():
         s = summarize(it, NOW)
         c, _ = m.match(s["title"])
         matched.append((s, c, "raw"))
-    q, n = build_queue(matched, {})
+    saved_tax = QUEUE["tax_rate"]
+    QUEUE["tax_rate"] = 0.0  # numbers below are pre-tax
+    try:
+        q, n = build_queue(matched, {})
+    finally:
+        QUEUE["tax_rate"] = saved_tax
     got = {r["id"]: r for r in q}
     assert set(got) == {"q1", "q2"}, got.keys()
     assert got["q1"]["action"] == "buy" and got["q2"]["action"] == "offer"
     off = got["q2"]["offer"]
     assert abs((off + 5) - donald["market"] * QUEUE["target_pct"]) < 1.01, off
+    assert abs(all_in(100, 5, tax=0.09) - 114.45) < 0.01
     assert offer_for(100, 5, tax=0.08) == 73  # (100*0.85)/1.08 - 5 = 73.7 -> 73
 
 
