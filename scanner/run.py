@@ -131,9 +131,11 @@ def write_queue(queue, eligible):
         md.append(f"  {tag}. Asking ${r['price']:,.2f} + ${r['ship']:,.2f} ship{'' if r['ship_known'] else ' (shipping unknown)'}"
                   f" = ${r['all_in']:,.2f} all-in = {round(r['pct'] * 100)}% of market ${r['market']:,.2f}."
                   f" PSA 9 ${r['psa9'] or 0:,.0f}, PSA 10 ${r['psa10'] or 0:,.0f}.")
+        offers = ""
+        if r["action"] == "offer":
+            offers = ", takes offers" if r["offers_on"] else ", no Best Offer (message the seller)"
         md.append(f"  Seller {r['seller']} ({r['fb_pct']}%, {r['fb_score']}), listed {r['days_listed']} days"
-                  (f", {'takes offers' if r['offers_on'] else 'no Best Offer (message the seller)'}" if r['action'] == 'offer' else '')
-                  + (", NEW" if r["new"] else ""))
+                  + offers + (", NEW" if r["new"] else ""))
         md.append(f"  {r['url']}")
         if r.get("photos"):
             md.append(f"  Photos: {', '.join(r['photos'])}")
