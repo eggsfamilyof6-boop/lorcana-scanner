@@ -9,7 +9,9 @@
   "target": 3541.67,
   "raw_ebay": 5613.67,
   "psa9": 5375.0,
-  "psa10": 11400.59
+  "psa10": 11400.59,
+  "graded_pop": 581,
+  "gem_rate": 0.876
  },
  {
   "card": "Buzz Lightyear - Jungle Ranger",
@@ -33,7 +35,9 @@
   "target": 2629.69,
   "raw_ebay": 3403.08,
   "psa9": 3025.2,
-  "psa10": 4880.0
+  "psa10": 4880.0,
+  "graded_pop": 444,
+  "gem_rate": 0.923
  },
  {
   "card": "Mickey Mouse - Best in Town",
@@ -153,7 +157,9 @@
   "target": 1367.68,
   "raw_ebay": 1250.0,
   "psa9": 1375.0,
-  "psa10": 3709.16
+  "psa10": 3709.16,
+  "graded_pop": 202,
+  "gem_rate": 0.649
  },
  {
   "card": "Elsa - Spirit of Winter",
@@ -165,7 +171,9 @@
   "target": 794.44,
   "raw_ebay": 800.8,
   "psa9": 907.5,
-  "psa10": 2857.5
+  "psa10": 2857.5,
+  "graded_pop": 3907,
+  "gem_rate": 0.627
  },
  {
   "card": "Ariel - Adventurous Collector",
@@ -177,7 +185,9 @@
   "target": 712.13,
   "raw_ebay": 575.61,
   "psa9": 600.03,
-  "psa10": 1684.2
+  "psa10": 1684.2,
+  "graded_pop": 246,
+  "gem_rate": 0.65
  },
  {
   "card": "Spooky Sight",
@@ -201,7 +211,9 @@
   "target": 619.67,
   "raw_ebay": 696.99,
   "psa9": 667.91,
-  "psa10": 1631.0
+  "psa10": 1631.0,
+  "graded_pop": 142,
+  "gem_rate": 0.746
  },
  {
   "card": "Elsa - Ice Artisan",
@@ -225,7 +237,9 @@
   "target": 490.19,
   "raw_ebay": 520.0,
   "psa9": 488.39,
-  "psa10": 1750.0
+  "psa10": 1750.0,
+  "graded_pop": 228,
+  "gem_rate": 0.443
  },
  {
   "card": "I2I",
@@ -237,7 +251,9 @@
   "target": 478.53,
   "raw_ebay": 472.94,
   "psa9": 500.0,
-  "psa10": 879.0
+  "psa10": 879.0,
+  "graded_pop": 212,
+  "gem_rate": 0.792
  },
  {
   "card": "Winnie the Pooh & Piglet - Hunny Mages",
@@ -261,7 +277,9 @@
   "target": 459.06,
   "raw_ebay": 515.0,
   "psa9": 436.89,
-  "psa10": 961.24
+  "psa10": 961.24,
+  "graded_pop": 195,
+  "gem_rate": 0.728
  },
  {
   "card": "Stitch - Experiment 626",
@@ -273,7 +291,9 @@
   "target": 411.1,
   "raw_ebay": 467.72,
   "psa9": 482.5,
-  "psa10": 2250.0
+  "psa10": 2250.0,
+  "graded_pop": 171,
+  "gem_rate": 0.392
  },
  {
   "card": "Mickey Mouse - Inspirational Warrior",
@@ -285,7 +305,9 @@
   "target": 397.49,
   "raw_ebay": 431.37,
   "psa9": 393.33,
-  "psa10": 5010.0
+  "psa10": 5010.0,
+  "graded_pop": 130,
+  "gem_rate": 0.2
  },
  {
   "card": "Cinderella - Dream Come True",
@@ -321,7 +343,9 @@
   "target": 324.14,
   "raw_ebay": 350.01,
   "psa9": 270.24,
-  "psa10": 1028.53
+  "psa10": 1028.53,
+  "graded_pop": 135,
+  "gem_rate": 0.607
  },
  {
   "card": "It Means No Worries",
@@ -333,7 +357,9 @@
   "target": 314.03,
   "raw_ebay": 399.5,
   "psa9": 405.5,
-  "psa10": 1725.0
+  "psa10": 1725.0,
+  "graded_pop": 205,
+  "gem_rate": 0.434
  },
  {
   "card": "Mickey Mouse - Wayward Sorcerer",
@@ -345,7 +371,9 @@
   "target": 305.59,
   "raw_ebay": 350.0,
   "psa9": 500.0,
-  "psa10": 1677.41
+  "psa10": 1677.41,
+  "graded_pop": 2116,
+  "gem_rate": 0.578
  },
  {
   "card": "Into the Unknown",
@@ -357,7 +385,9 @@
   "target": 283.09,
   "raw_ebay": 305.0,
   "psa9": 299.12,
-  "psa10": 1376.16
+  "psa10": 1376.16,
+  "graded_pop": 290,
+  "gem_rate": 0.407
  },
  {
   "card": "Ohana Means Family",
@@ -369,7 +399,9 @@
   "target": 281.54,
   "raw_ebay": 273.62,
   "psa9": 212.27,
-  "psa10": 555.0
+  "psa10": 555.0,
+  "graded_pop": 24,
+  "gem_rate": 0.792
  },
  {
   "card": "Belle - Accomplished Mystic",
@@ -381,7 +413,9 @@
   "target": 279.04,
   "raw_ebay": 305.0,
   "psa9": 330.0,
-  "psa10": 660.0
+  "psa10": 660.0,
+  "graded_pop": 237,
+  "gem_rate": 0.662
  },
  {
   "card": "Rapunzel - High Climber",
@@ -393,7 +427,9 @@
   "target": 278.2,
   "raw_ebay": 290.14,
   "psa9": 409.14,
-  "psa10": 2193.0
+  "psa10": 2193.0,
+  "graded_pop": 159,
+  "gem_rate": 0.453
  },
  {
   "card": "Pongo - Determined Father",
@@ -405,7 +441,9 @@
   "target": 270.53,
   "raw_ebay": 310.28,
   "psa9": 405.0,
-  "psa10": 1210.0
+  "psa10": 1210.0,
+  "graded_pop": 98,
+  "gem_rate": 0.582
  },
  {
   "card": "Ariel - Collector of Oddities",
@@ -441,7 +479,9 @@
   "target": 255.63,
   "raw_ebay": 284.0,
   "psa9": 332.9,
-  "psa10": 961.5
+  "psa10": 961.5,
+  "graded_pop": 776,
+  "gem_rate": 0.557
  },
  {
   "card": "Alien - True Believer",
@@ -465,7 +505,9 @@
   "target": 250.03,
   "raw_ebay": 280.0,
   "psa9": 269.29,
-  "psa10": 2399.0
+  "psa10": 2399.0,
+  "graded_pop": 203,
+  "gem_rate": 0.345
  },
  {
   "card": "Woody & Buzz Lightyear - Best Buddies",
@@ -501,7 +543,9 @@
   "target": 231.22,
   "raw_ebay": 270.0,
   "psa9": 240.5,
-  "psa10": 530.0
+  "psa10": 530.0,
+  "graded_pop": 29,
+  "gem_rate": 0.414
  },
  {
   "card": "Hades - Infernal Schemer",
@@ -513,7 +557,9 @@
   "target": 230.73,
   "raw_ebay": 250.36,
   "psa9": 279.0,
-  "psa10": 726.27
+  "psa10": 726.27,
+  "graded_pop": 156,
+  "gem_rate": 0.603
  },
  {
   "card": "Aurora - Waking Beauty",
@@ -525,7 +571,9 @@
   "target": 229.81,
   "raw_ebay": 214.84,
   "psa9": 247.5,
-  "psa10": 1562.5
+  "psa10": 1562.5,
+  "graded_pop": 198,
+  "gem_rate": 0.263
  },
  {
   "card": "Angel - Experiment 624",
@@ -549,7 +597,9 @@
   "target": 221.58,
   "raw_ebay": 229.0,
   "psa9": 242.49,
-  "psa10": 1055.14
+  "psa10": 1055.14,
+  "graded_pop": 2132,
+  "gem_rate": 0.42
  },
  {
   "card": "Max Goof - Chart Topper",
@@ -561,7 +611,9 @@
   "target": 220.77,
   "raw_ebay": 234.5,
   "psa9": 221.69,
-  "psa10": 672.0
+  "psa10": 672.0,
+  "graded_pop": 134,
+  "gem_rate": 0.582
  },
  {
   "card": "Stitch - Carefree Surfer",
@@ -573,7 +625,9 @@
   "target": 216.3,
   "raw_ebay": 250.4,
   "psa9": 270.0,
-  "psa10": 957.5
+  "psa10": 957.5,
+  "graded_pop": 2298,
+  "gem_rate": 0.512
  },
  {
   "card": "Anna - Soothing Sister",
@@ -597,7 +651,9 @@
   "target": 206.61,
   "raw_ebay": 235.01,
   "psa9": 226.25,
-  "psa10": 1952.0
+  "psa10": 1952.0,
+  "graded_pop": 79,
+  "gem_rate": 0.329
  },
  {
   "card": "Beast - Gracious Prince",
@@ -609,7 +665,9 @@
   "target": 203.61,
   "raw_ebay": 201.45,
   "psa9": 215.66,
-  "psa10": 485.0
+  "psa10": 485.0,
+  "graded_pop": 192,
+  "gem_rate": 0.812
  },
  {
   "card": "Demona - Scourge of the Wyvern Clan",
@@ -645,7 +703,9 @@
   "target": 192.36,
   "raw_ebay": 220.0,
   "psa9": 189.89,
-  "psa10": 530.0
+  "psa10": 530.0,
+  "graded_pop": 107,
+  "gem_rate": 0.701
  },
  {
   "card": "Powerline - World's Greatest Rock Star",
@@ -657,7 +717,9 @@
   "target": 192.27,
   "raw_ebay": 216.98,
   "psa9": 197.5,
-  "psa10": 450.0
+  "psa10": 450.0,
+  "graded_pop": 143,
+  "gem_rate": 0.755
  },
  {
   "card": "Belle - Exceptional Writer",
@@ -681,7 +743,9 @@
   "target": 185.89,
   "raw_ebay": 187.0,
   "psa9": 189.5,
-  "psa10": 367.5
+  "psa10": 367.5,
+  "graded_pop": 22,
+  "gem_rate": 0.409
  },
  {
   "card": "Raging Storm",
@@ -705,7 +769,9 @@
   "target": 184.83,
   "raw_ebay": 210.98,
   "psa9": 250.0,
-  "psa10": 870.0
+  "psa10": 870.0,
+  "graded_pop": 1883,
+  "gem_rate": 0.5
  },
  {
   "card": "Mickey Mouse - Trumpeter",
@@ -729,7 +795,9 @@
   "target": 175.19,
   "raw_ebay": 197.24,
   "psa9": 379.0,
-  "psa10": 570.5
+  "psa10": 570.5,
+  "graded_pop": 37,
+  "gem_rate": 0.459
  },
  {
   "card": "Max Goof - Karaoke Star",
@@ -753,7 +821,9 @@
   "target": 170.89,
   "raw_ebay": 189.99,
   "psa9": 195.44,
-  "psa10": 462.85
+  "psa10": 462.85,
+  "graded_pop": 55,
+  "gem_rate": 0.782
  },
  {
   "card": "Cruella De Vil - Style Icon",
@@ -765,7 +835,9 @@
   "target": 170.49,
   "raw_ebay": 200.78,
   "psa9": null,
-  "psa10": 510.0
+  "psa10": 510.0,
+  "graded_pop": 88,
+  "gem_rate": 0.761
  },
  {
   "card": "Simba - Returned King",
@@ -777,7 +849,9 @@
   "target": 169.73,
   "raw_ebay": 171.47,
   "psa9": 224.75,
-  "psa10": 837.76
+  "psa10": 837.76,
+  "graded_pop": 1854,
+  "gem_rate": 0.51
  },
  {
   "card": "Scrooge McDuck - Reformed Ebenezer",
@@ -801,7 +875,9 @@
   "target": 168.15,
   "raw_ebay": 194.82,
   "psa9": 274.81,
-  "psa10": 937.5
+  "psa10": 937.5,
+  "graded_pop": 2157,
+  "gem_rate": 0.487
  },
  {
   "card": "Simba - King in the Making",
@@ -825,7 +901,9 @@
   "target": 165.36,
   "raw_ebay": 185.35,
   "psa9": 205.37,
-  "psa10": 750.0
+  "psa10": 750.0,
+  "graded_pop": 2005,
+  "gem_rate": 0.514
  },
  {
   "card": "Mulan - Considerate Diplomat",
@@ -837,7 +915,9 @@
   "target": 162.01,
   "raw_ebay": 191.63,
   "psa9": 192.02,
-  "psa10": 411.64
+  "psa10": 411.64,
+  "graded_pop": 258,
+  "gem_rate": 0.736
  },
  {
   "card": "Nick Wilde - Persistent Investigator",
@@ -861,7 +941,9 @@
   "target": 160.88,
   "raw_ebay": 175.98,
   "psa9": 229.8,
-  "psa10": 780.0
+  "psa10": 780.0,
+  "graded_pop": 2103,
+  "gem_rate": 0.554
  },
  {
   "card": "Jasmine - Steady Strategist",
@@ -873,7 +955,9 @@
   "target": 158.73,
   "raw_ebay": 180.0,
   "psa9": 223.5,
-  "psa10": 1608.53
+  "psa10": 1608.53,
+  "graded_pop": 121,
+  "gem_rate": 0.355
  },
  {
   "card": "Donald Duck - Flustered Sorcerer",
@@ -885,7 +969,9 @@
   "target": 157.53,
   "raw_ebay": 172.67,
   "psa9": 170.04,
-  "psa10": 1255.0
+  "psa10": 1255.0,
+  "graded_pop": 124,
+  "gem_rate": 0.323
  },
  {
   "card": "The Headless Horseman - Terror of Sleepy Hollow",
@@ -909,7 +995,9 @@
   "target": 153.41,
   "raw_ebay": 153.15,
   "psa9": 200.0,
-  "psa10": 509.84
+  "psa10": 509.84,
+  "graded_pop": 53,
+  "gem_rate": 0.792
  },
  {
   "card": "Aurora - Delightful Musician",
@@ -933,7 +1021,9 @@
   "target": 144.24,
   "raw_ebay": 165.0,
   "psa9": 150.0,
-  "psa10": 1194.01
+  "psa10": 1194.01,
+  "graded_pop": 190,
+  "gem_rate": 0.4
  },
  {
   "card": "Lady - Decisive Dog",
@@ -945,7 +1035,9 @@
   "target": 140.73,
   "raw_ebay": 163.49,
   "psa9": 148.48,
-  "psa10": 1528.0
+  "psa10": 1528.0,
+  "graded_pop": 78,
+  "gem_rate": 0.41
  },
  {
   "card": "Snow White - Fair-Hearted",
@@ -957,7 +1049,9 @@
   "target": 138.75,
   "raw_ebay": 162.25,
   "psa9": 215.39,
-  "psa10": 1025.0
+  "psa10": 1025.0,
+  "graded_pop": 510,
+  "gem_rate": 0.39
  },
  {
   "card": "Freeze the Vine",
@@ -969,7 +1063,9 @@
   "target": 137.28,
   "raw_ebay": 169.64,
   "psa9": 193.75,
-  "psa10": 455.0
+  "psa10": 455.0,
+  "graded_pop": 23,
+  "gem_rate": 0.435
  },
  {
   "card": "Tigger - In the Crow's Nest",
@@ -981,7 +1077,9 @@
   "target": 133.93,
   "raw_ebay": 146.46,
   "psa9": 164.01,
-  "psa10": 520.0
+  "psa10": 520.0,
+  "graded_pop": 288,
+  "gem_rate": 0.615
  },
  {
   "card": "Alice - Growing Girl",
@@ -993,7 +1091,9 @@
   "target": 130.59,
   "raw_ebay": 145.0,
   "psa9": 146.33,
-  "psa10": 440.0
+  "psa10": 440.0,
+  "graded_pop": 1432,
+  "gem_rate": 0.524
  },
  {
   "card": "Genie - On the Job",
@@ -1005,7 +1105,9 @@
   "target": 125.47,
   "raw_ebay": 138.17,
   "psa9": 195.89,
-  "psa10": 1326.0
+  "psa10": 1326.0,
+  "graded_pop": 1796,
+  "gem_rate": 0.595
  },
  {
   "card": "Ariel - Sonic Warrior",
@@ -1017,7 +1119,9 @@
   "target": 124.47,
   "raw_ebay": 142.4,
   "psa9": 152.5,
-  "psa10": 534.08
+  "psa10": 534.08,
+  "graded_pop": 962,
+  "gem_rate": 0.38
  },
  {
   "card": "Rapunzel - Outgoing Artist",
@@ -1041,7 +1145,9 @@
   "target": 122.04,
   "raw_ebay": 141.97,
   "psa9": 278.33,
-  "psa10": 1158.58
+  "psa10": 1158.58,
+  "graded_pop": 98,
+  "gem_rate": 0.388
  },
  {
   "card": "Judy Hopps - Lead Detective",
@@ -1113,7 +1219,9 @@
   "target": 111.42,
   "raw_ebay": 119.95,
   "psa9": 165.36,
-  "psa10": 755.78
+  "psa10": 755.78,
+  "graded_pop": 528,
+  "gem_rate": 0.356
  },
  {
   "card": "Malicious, Mean, and Scary",
@@ -1149,7 +1257,9 @@
   "target": 108.41,
   "raw_ebay": 118.25,
   "psa9": 82.15,
-  "psa10": 807.5
+  "psa10": 807.5,
+  "graded_pop": 113,
+  "gem_rate": 0.372
  },
  {
   "card": "Marie - Caught in the Act",
@@ -1197,7 +1307,9 @@
   "target": 103.49,
   "raw_ebay": 120.45,
   "psa9": 180.0,
-  "psa10": 694.64
+  "psa10": 694.64,
+  "graded_pop": 396,
+  "gem_rate": 0.331
  },
  {
   "card": "Snow White - Well Wisher",
@@ -1209,7 +1321,9 @@
   "target": 103.11,
   "raw_ebay": 124.03,
   "psa9": 155.0,
-  "psa10": 510.0
+  "psa10": 510.0,
+  "graded_pop": 1340,
+  "gem_rate": 0.537
  },
  {
   "card": "Goliath - Clan Leader",
@@ -1233,7 +1347,9 @@
   "target": 101.36,
   "raw_ebay": 114.56,
   "psa9": 275.0,
-  "psa10": 973.45
+  "psa10": 973.45,
+  "graded_pop": 107,
+  "gem_rate": 0.364
  },
  {
   "card": "Sulley & Boo - Scare Buddies",
@@ -1257,7 +1373,9 @@
   "target": 100.18,
   "raw_ebay": 120.0,
   "psa9": 116.24,
-  "psa10": 1150.01
+  "psa10": 1150.01,
+  "graded_pop": 87,
+  "gem_rate": 0.414
  },
  {
   "card": "Mushu - Your Worst Nightmare",
@@ -1269,7 +1387,9 @@
   "target": 99.76,
   "raw_ebay": 116.96,
   "psa9": 95.75,
-  "psa10": 854.34
+  "psa10": 854.34,
+  "graded_pop": 122,
+  "gem_rate": 0.426
  },
  {
   "card": "Baymax - Personal Healthcare Companion",
@@ -1281,7 +1401,9 @@
   "target": 99.04,
   "raw_ebay": 124.0,
   "psa9": null,
-  "psa10": 250.5
+  "psa10": 250.5,
+  "graded_pop": 332,
+  "gem_rate": 0.59
  },
  {
   "card": "Tamatoa - Happy as a Clam",
@@ -1293,7 +1415,9 @@
   "target": 98.56,
   "raw_ebay": 107.82,
   "psa9": 128.33,
-  "psa10": 617.5
+  "psa10": 617.5,
+  "graded_pop": 169,
+  "gem_rate": 0.385
  },
  {
   "card": "Lilo - Causing an Uproar",
@@ -1305,7 +1429,9 @@
   "target": 97.46,
   "raw_ebay": 109.76,
   "psa9": 118.51,
-  "psa10": 1249.98
+  "psa10": 1249.98,
+  "graded_pop": 116,
+  "gem_rate": 0.353
  },
  {
   "card": "Aladdin - Heroic Outlaw",
@@ -1317,7 +1443,9 @@
   "target": 96.3,
   "raw_ebay": 105.43,
   "psa9": 145.0,
-  "psa10": 400.0
+  "psa10": 400.0,
+  "graded_pop": 1745,
+  "gem_rate": 0.578
  },
  {
   "card": "Goofy - Galumphing Gumshoe",
@@ -1365,7 +1493,9 @@
   "target": 90.93,
   "raw_ebay": 94.12,
   "psa9": 115.0,
-  "psa10": 553.23
+  "psa10": 553.23,
+  "graded_pop": 487,
+  "gem_rate": 0.517
  },
  {
   "card": "You Came Back",
@@ -1377,7 +1507,9 @@
   "target": 89.05,
   "raw_ebay": 100.97,
   "psa9": 121.0,
-  "psa10": 472.76
+  "psa10": 472.76,
+  "graded_pop": 318,
+  "gem_rate": 0.657
  },
  {
   "card": "Tramp - Enterprising Dog",
@@ -1389,7 +1521,9 @@
   "target": 88.59,
   "raw_ebay": 104.94,
   "psa9": 120.73,
-  "psa10": 1299.0
+  "psa10": 1299.0,
+  "graded_pop": 115,
+  "gem_rate": 0.304
  },
  {
   "card": "Remember Me",
@@ -1425,7 +1559,9 @@
   "target": 86.15,
   "raw_ebay": 114.15,
   "psa9": 143.57,
-  "psa10": 512.05
+  "psa10": 512.05,
+  "graded_pop": 1593,
+  "gem_rate": 0.623
  },
  {
   "card": "Mike Wazowski - Heroic Climber",
@@ -1473,7 +1609,9 @@
   "target": 84.1,
   "raw_ebay": 89.3,
   "psa9": 100.0,
-  "psa10": 500.33
+  "psa10": 500.33,
+  "graded_pop": 733,
+  "gem_rate": 0.407
  },
  {
   "card": "Jafar - Newly Crowned",
@@ -1485,7 +1623,9 @@
   "target": 83.41,
   "raw_ebay": 91.19,
   "psa9": 145.0,
-  "psa10": 817.5
+  "psa10": 817.5,
+  "graded_pop": 114,
+  "gem_rate": 0.342
  },
  {
   "card": "Jasmine - Desert Warrior",
@@ -1497,7 +1637,9 @@
   "target": 82.24,
   "raw_ebay": 90.0,
   "psa9": 104.63,
-  "psa10": 427.49
+  "psa10": 427.49,
+  "graded_pop": 543,
+  "gem_rate": 0.424
  },
  {
   "card": "Mulan - Martial Arts Master",
@@ -1557,7 +1699,9 @@
   "target": 77.16,
   "raw_ebay": 88.0,
   "psa9": 96.3,
-  "psa10": 594.44
+  "psa10": 594.44,
+  "graded_pop": 423,
+  "gem_rate": 0.496
  },
  {
   "card": "Miguel Rivera - Street Musician",
@@ -1593,7 +1737,9 @@
   "target": 74.03,
   "raw_ebay": 85.0,
   "psa9": 73.5,
-  "psa10": 417.5
+  "psa10": 417.5,
+  "graded_pop": 484,
+  "gem_rate": 0.541
  },
  {
   "card": "Maleficent & Diablo - Evil Incarnate",
@@ -1617,7 +1763,9 @@
   "target": 72.97,
   "raw_ebay": 89.45,
   "psa9": 135.0,
-  "psa10": 493.25
+  "psa10": 493.25,
+  "graded_pop": 136,
+  "gem_rate": 0.301
  },
  {
   "card": "Scrooge McDuck - Richest Duck in the World",
@@ -1641,7 +1789,9 @@
   "target": 72.4,
   "raw_ebay": 88.5,
   "psa9": 203.0,
-  "psa10": 478.0
+  "psa10": 478.0,
+  "graded_pop": 1650,
+  "gem_rate": 0.572
  },
  {
   "card": "Show Me More!",
@@ -1653,7 +1803,9 @@
   "target": 71.26,
   "raw_ebay": 77.82,
   "psa9": 127.5,
-  "psa10": 1084.0
+  "psa10": 1084.0,
+  "graded_pop": 137,
+  "gem_rate": 0.423
  },
  {
   "card": "Pocahontas & Meeko - Adventurous Friends",
@@ -1677,7 +1829,9 @@
   "target": 70.52,
   "raw_ebay": 76.59,
   "psa9": 81.0,
-  "psa10": 178.5
+  "psa10": 178.5,
+  "graded_pop": 400,
+  "gem_rate": 0.517
  },
  {
   "card": "Negaduck - Public Enemy Number One",
@@ -1713,7 +1867,9 @@
   "target": 68.35,
   "raw_ebay": 70.7,
   "psa9": 105.0,
-  "psa10": 277.5
+  "psa10": 277.5,
+  "graded_pop": 265,
+  "gem_rate": 0.672
  },
  {
   "card": "Baloo - Carefree Bear",
@@ -1749,7 +1905,9 @@
   "target": 66.55,
   "raw_ebay": 80.0,
   "psa9": 84.0,
-  "psa10": 429.25
+  "psa10": 429.25,
+  "graded_pop": 251,
+  "gem_rate": 0.566
  },
  {
   "card": "Piglet - Sturdy Swordsman",
@@ -1761,7 +1919,9 @@
   "target": 66.21,
   "raw_ebay": 75.89,
   "psa9": 110.66,
-  "psa10": 425.41
+  "psa10": 425.41,
+  "graded_pop": 453,
+  "gem_rate": 0.435
  },
  {
   "card": "Jack-Jack Parr - Incredible Potential",
@@ -1785,7 +1945,9 @@
   "target": 65.57,
   "raw_ebay": 77.8,
   "psa9": null,
-  "psa10": null
+  "psa10": null,
+  "graded_pop": 71,
+  "gem_rate": 0.479
  },
  {
   "card": "Carl Fredricksen & Russell - Intrepid Explorers",
@@ -1809,7 +1971,9 @@
   "target": 64.9,
   "raw_ebay": 78.21,
   "psa9": 72.5,
-  "psa10": 740.0
+  "psa10": 740.0,
+  "graded_pop": 92,
+  "gem_rate": 0.435
  },
  {
   "card": "Mrs. Incredible - Determined Rescuer",
@@ -1869,7 +2033,9 @@
   "target": 63.13,
   "raw_ebay": 60.99,
   "psa9": 90.0,
-  "psa10": 1148.6
+  "psa10": 1148.6,
+  "graded_pop": 92,
+  "gem_rate": 0.348
  },
  {
   "card": "Hiro Hamada - Armor Designer",
@@ -1881,7 +2047,9 @@
   "target": 62.41,
   "raw_ebay": 74.8,
   "psa9": 43.0,
-  "psa10": 1238.5
+  "psa10": 1238.5,
+  "graded_pop": 91,
+  "gem_rate": 0.418
  },
  {
   "card": "Wrong Lever!",
@@ -1893,7 +2061,9 @@
   "target": 62.02,
   "raw_ebay": 70.73,
   "psa9": 76.37,
-  "psa10": 504.9
+  "psa10": 504.9,
+  "graded_pop": 103,
+  "gem_rate": 0.485
  },
  {
   "card": "The Sorcerer's Hat",
@@ -1905,7 +2075,9 @@
   "target": 61.97,
   "raw_ebay": 61.41,
   "psa9": 88.5,
-  "psa10": 390.46
+  "psa10": 390.46,
+  "graded_pop": 38,
+  "gem_rate": 0.5
  },
  {
   "card": "Chip 'n' Dale - Recovery Rangers",
@@ -1917,7 +2089,9 @@
   "target": 61.79,
   "raw_ebay": 68.27,
   "psa9": 103.64,
-  "psa10": 475.0
+  "psa10": 475.0,
+  "graded_pop": 258,
+  "gem_rate": 0.733
  },
  {
   "card": "Diablo - Devoted Herald",
@@ -1929,7 +2103,9 @@
   "target": 61.56,
   "raw_ebay": 65.78,
   "psa9": 84.5,
-  "psa10": 242.5
+  "psa10": 242.5,
+  "graded_pop": 487,
+  "gem_rate": 0.495
  },
  {
   "card": "Beast - Relentless",
@@ -1941,7 +2117,9 @@
   "target": 59.35,
   "raw_ebay": 67.13,
   "psa9": 89.43,
-  "psa10": 270.37
+  "psa10": 270.37,
+  "graded_pop": 975,
+  "gem_rate": 0.611
  },
  {
   "card": "Maleficent - Mistress of All Evil",
@@ -1965,7 +2143,9 @@
   "target": 58.44,
   "raw_ebay": 61.22,
   "psa9": 68.98,
-  "psa10": null
+  "psa10": null,
+  "graded_pop": 112,
+  "gem_rate": 0.304
  },
  {
   "card": "Webby Vanderquack - Junior Prospector",
@@ -1989,7 +2169,9 @@
   "target": 56.56,
   "raw_ebay": 65.0,
   "psa9": 78.77,
-  "psa10": 360.0
+  "psa10": 360.0,
+  "graded_pop": 234,
+  "gem_rate": 0.603
  },
  {
   "card": "Next Stop, Olympus",
@@ -2025,7 +2207,9 @@
   "target": 55.7,
   "raw_ebay": 65.0,
   "psa9": 74.0,
-  "psa10": 613.13
+  "psa10": 613.13,
+  "graded_pop": 423,
+  "gem_rate": 0.345
  },
  {
   "card": "And Then Along Came Zeus",
@@ -2037,7 +2221,9 @@
   "target": 55.51,
   "raw_ebay": 60.29,
   "psa9": 64.5,
-  "psa10": 300.0
+  "psa10": 300.0,
+  "graded_pop": 47,
+  "gem_rate": 0.596
  },
  {
   "card": "Mother Gothel - Knows What's Best",
@@ -2049,7 +2235,9 @@
   "target": 55.34,
   "raw_ebay": 61.5,
   "psa9": 77.0,
-  "psa10": 292.25
+  "psa10": 292.25,
+  "graded_pop": 65,
+  "gem_rate": 0.523
  },
  {
   "card": "You're Welcome",
@@ -2061,7 +2249,9 @@
   "target": 55.12,
   "raw_ebay": 65.82,
   "psa9": 101.75,
-  "psa10": 364.18
+  "psa10": 364.18,
+  "graded_pop": 351,
+  "gem_rate": 0.584
  },
  {
   "card": "Merida - Wisp Conjurer",
@@ -2145,7 +2335,9 @@
   "target": 51.71,
   "raw_ebay": 64.24,
   "psa9": 75.71,
-  "psa10": 650.0
+  "psa10": 650.0,
+  "graded_pop": 103,
+  "gem_rate": 0.369
  },
  {
   "card": "Vanellope von Schweetz - Sugar Rush Princess",
@@ -2157,7 +2349,9 @@
   "target": 51.69,
   "raw_ebay": 59.97,
   "psa9": 67.4,
-  "psa10": 388.05
+  "psa10": 388.05,
+  "graded_pop": 377,
+  "gem_rate": 0.605
  },
  {
   "card": "Anna - True-Hearted",
@@ -2169,7 +2363,9 @@
   "target": 51.32,
   "raw_ebay": 57.0,
   "psa9": 84.0,
-  "psa10": 360.0
+  "psa10": 360.0,
+  "graded_pop": 659,
+  "gem_rate": 0.387
  },
  {
   "card": "Captain Hook - Master Swordsman",
@@ -2217,7 +2413,9 @@
   "target": 49.9,
   "raw_ebay": 58.98,
   "psa9": 75.0,
-  "psa10": 268.13
+  "psa10": 268.13,
+  "graded_pop": 264,
+  "gem_rate": 0.625
  },
  {
   "card": "Touch the Sky",
@@ -2241,7 +2439,9 @@
   "target": 48.08,
   "raw_ebay": 54.84,
   "psa9": 100.0,
-  "psa10": 299.95
+  "psa10": 299.95,
+  "graded_pop": 985,
+  "gem_rate": 0.484
  },
  {
   "card": "Arthur - King Victorious",
@@ -2253,7 +2453,9 @@
   "target": 48.02,
   "raw_ebay": 57.06,
   "psa9": 100.0,
-  "psa10": 392.35
+  "psa10": 392.35,
+  "graded_pop": 390,
+  "gem_rate": 0.479
  },
  {
   "card": "Second Star to the Right",
@@ -2265,7 +2467,9 @@
   "target": 47.52,
   "raw_ebay": 49.97,
   "psa9": 73.0,
-  "psa10": 329.0
+  "psa10": 329.0,
+  "graded_pop": 329,
+  "gem_rate": 0.422
  },
  {
   "card": "Syndrome - Out for Revenge",
@@ -2337,7 +2541,9 @@
   "target": 45.64,
   "raw_ebay": 51.49,
   "psa9": 75.0,
-  "psa10": 180.0
+  "psa10": 180.0,
+  "graded_pop": 853,
+  "gem_rate": 0.619
  },
  {
   "card": "Peter Pan - Pirate's Bane",
@@ -2385,7 +2591,9 @@
   "target": 43.51,
   "raw_ebay": 46.25,
   "psa9": 91.5,
-  "psa10": 162.5
+  "psa10": 162.5,
+  "graded_pop": 204,
+  "gem_rate": 0.657
  },
  {
   "card": "The Sword of Shan-Yu",
@@ -2397,7 +2605,9 @@
   "target": 43.28,
   "raw_ebay": 45.72,
   "psa9": 68.87,
-  "psa10": 1654.0
+  "psa10": 1654.0,
+  "graded_pop": 75,
+  "gem_rate": 0.387
  },
  {
   "card": "Captain Amelia - Commander of the Legacy",
@@ -2409,7 +2619,9 @@
   "target": 42.74,
   "raw_ebay": 42.08,
   "psa9": 43.31,
-  "psa10": 182.5
+  "psa10": 182.5,
+  "graded_pop": 189,
+  "gem_rate": 0.598
  },
  {
   "card": "Archimedes - Electrified Owl",
@@ -2421,7 +2633,9 @@
   "target": 42.52,
   "raw_ebay": 48.49,
   "psa9": 50.0,
-  "psa10": 247.5
+  "psa10": 247.5,
+  "graded_pop": 286,
+  "gem_rate": 0.517
  },
  {
   "card": "Yen Sid - Powerful Sorcerer",
@@ -2433,7 +2647,9 @@
   "target": 42.19,
   "raw_ebay": 42.64,
   "psa9": 51.06,
-  "psa10": 517.5
+  "psa10": 517.5,
+  "graded_pop": 338,
+  "gem_rate": 0.346
  },
  {
   "card": "The Islands I Pulled from the Sea",
@@ -2457,7 +2673,9 @@
   "target": 41.67,
   "raw_ebay": 46.44,
   "psa9": 45.0,
-  "psa10": 323.0
+  "psa10": 323.0,
+  "graded_pop": 240,
+  "gem_rate": 0.642
  },
  {
   "card": "Pete - Bad Guy",
@@ -2469,7 +2687,9 @@
   "target": 41.44,
   "raw_ebay": 40.0,
   "psa9": 54.45,
-  "psa10": 190.0
+  "psa10": 190.0,
+  "graded_pop": 785,
+  "gem_rate": 0.651
  },
  {
   "card": "Kida - Protector of Atlantis",
@@ -2517,7 +2737,9 @@
   "target": 39.18,
   "raw_ebay": 43.73,
   "psa9": 77.15,
-  "psa10": 280.0
+  "psa10": 280.0,
+  "graded_pop": 540,
+  "gem_rate": 0.459
  },
  {
   "card": "What Else Can I Do?",
@@ -2529,7 +2751,9 @@
   "target": 39.15,
   "raw_ebay": 47.36,
   "psa9": 47.92,
-  "psa10": 131.25
+  "psa10": 131.25,
+  "graded_pop": 20,
+  "gem_rate": 0.6
  },
  {
   "card": "Clarabelle - Light on Her Hooves",
@@ -2541,7 +2765,9 @@
   "target": 38.84,
   "raw_ebay": 44.09,
   "psa9": 249.0,
-  "psa10": 399.99
+  "psa10": 399.99,
+  "graded_pop": 325,
+  "gem_rate": 0.345
  },
  {
   "card": "Yzma - Conniving Chemist",
@@ -2553,7 +2779,9 @@
   "target": 37.79,
   "raw_ebay": 44.96,
   "psa9": 48.5,
-  "psa10": 221.47
+  "psa10": 221.47,
+  "graded_pop": 189,
+  "gem_rate": 0.598
  },
  {
   "card": "Shere Khan - Ruthless Entrepreneur",
@@ -2589,7 +2817,9 @@
   "target": 36.68,
   "raw_ebay": 39.99,
   "psa9": 44.37,
-  "psa10": 186.74
+  "psa10": 186.74,
+  "graded_pop": 852,
+  "gem_rate": 0.548
  },
  {
   "card": "The Queen - Diviner",
@@ -2601,7 +2831,9 @@
   "target": 36.63,
   "raw_ebay": 40.06,
   "psa9": 80.0,
-  "psa10": 644.61
+  "psa10": 644.61,
+  "graded_pop": 438,
+  "gem_rate": 0.432
  },
  {
   "card": "Restoring Atlantis",
@@ -2613,7 +2845,9 @@
   "target": 36.46,
   "raw_ebay": 40.58,
   "psa9": 51.0,
-  "psa10": 455.0
+  "psa10": 455.0,
+  "graded_pop": 105,
+  "gem_rate": 0.324
  },
  {
   "card": "Zipper - Big Helper",
@@ -2637,7 +2871,9 @@
   "target": 36.2,
   "raw_ebay": 41.19,
   "psa9": 70.0,
-  "psa10": 278.65
+  "psa10": 278.65,
+  "graded_pop": 211,
+  "gem_rate": 0.621
  },
  {
   "card": "Sisu - Divine Water Dragon",
@@ -2649,7 +2885,9 @@
   "target": 36.18,
   "raw_ebay": 37.24,
   "psa9": 57.0,
-  "psa10": 199.5
+  "psa10": 199.5,
+  "graded_pop": 997,
+  "gem_rate": 0.588
  },
  {
   "card": "Arthur - Wizard's Apprentice",
@@ -2661,7 +2899,9 @@
   "target": 35.79,
   "raw_ebay": 40.91,
   "psa9": 60.0,
-  "psa10": 161.37
+  "psa10": 161.37,
+  "graded_pop": 874,
+  "gem_rate": 0.61
  },
  {
   "card": "Un Poco Loco",
@@ -2685,7 +2925,9 @@
   "target": 34.75,
   "raw_ebay": 40.99,
   "psa9": 64.93,
-  "psa10": 298.94
+  "psa10": 298.94,
+  "graded_pop": 426,
+  "gem_rate": 0.329
  },
  {
   "card": "Meilin Lee - Popular Red Panda",
@@ -2709,7 +2951,9 @@
   "target": 34.32,
   "raw_ebay": 41.97,
   "psa9": 90.0,
-  "psa10": 250.01
+  "psa10": 250.01,
+  "graded_pop": 315,
+  "gem_rate": 0.584
  },
  {
   "card": "Finders Keepers",
@@ -2721,7 +2965,9 @@
   "target": 32.55,
   "raw_ebay": 39.0,
   "psa9": 52.05,
-  "psa10": 290.0
+  "psa10": 290.0,
+  "graded_pop": 298,
+  "gem_rate": 0.527
  },
  {
   "card": "King Candy - Sweet Abomination",
@@ -2733,7 +2979,9 @@
   "target": 32.32,
   "raw_ebay": 37.23,
   "psa9": 67.5,
-  "psa10": 157.8
+  "psa10": 157.8,
+  "graded_pop": 297,
+  "gem_rate": 0.646
  },
  {
   "card": "Isabela Madrigal - Caring Cultivator",
@@ -2757,7 +3005,9 @@
   "target": 31.65,
   "raw_ebay": 36.15,
   "psa9": 23.43,
-  "psa10": 211.6
+  "psa10": 211.6,
+  "graded_pop": 324,
+  "gem_rate": 0.543
  },
  {
   "card": "Desperate Plan",
@@ -2769,7 +3019,9 @@
   "target": 31.52,
   "raw_ebay": 38.67,
   "psa9": 44.62,
-  "psa10": 252.65
+  "psa10": 252.65,
+  "graded_pop": 88,
+  "gem_rate": 0.364
  },
  {
   "card": "The Family Scattered",
@@ -2793,7 +3045,9 @@
   "target": 30.45,
   "raw_ebay": 36.33,
   "psa9": 59.37,
-  "psa10": 224.0
+  "psa10": 224.0,
+  "graded_pop": 78,
+  "gem_rate": 0.321
  },
  {
   "card": "Basil - Disguised Detective",
@@ -2805,7 +3059,9 @@
   "target": 30.18,
   "raw_ebay": 35.37,
   "psa9": 60.0,
-  "psa10": 198.75
+  "psa10": 198.75,
+  "graded_pop": 176,
+  "gem_rate": 0.574
  },
  {
   "card": "Devil's Eye Diamond",
@@ -2817,7 +3073,9 @@
   "target": 29.32,
   "raw_ebay": 33.53,
   "psa9": null,
-  "psa10": 200.5
+  "psa10": 200.5,
+  "graded_pop": 97,
+  "gem_rate": 0.32
  },
  {
   "card": "Lady Tremaine - Imperious Queen",
@@ -2829,7 +3087,9 @@
   "target": 28.57,
   "raw_ebay": 30.12,
   "psa9": 55.0,
-  "psa10": 144.08
+  "psa10": 144.08,
+  "graded_pop": 793,
+  "gem_rate": 0.474
  },
  {
   "card": "Revive",
@@ -2841,7 +3101,9 @@
   "target": 28.35,
   "raw_ebay": 24.76,
   "psa9": 37.75,
-  "psa10": 185.41
+  "psa10": 185.41,
+  "graded_pop": 263,
+  "gem_rate": 0.49
  },
  {
   "card": "Gramma Tala - Spirit of the Ocean",
@@ -2865,7 +3127,9 @@
   "target": 27.37,
   "raw_ebay": 33.0,
   "psa9": 48.45,
-  "psa10": 156.7
+  "psa10": 156.7,
+  "graded_pop": 788,
+  "gem_rate": 0.438
  },
  {
   "card": "We Don’t Talk About Bruno",
@@ -2877,7 +3141,9 @@
   "target": 27.08,
   "raw_ebay": 34.26,
   "psa9": 52.5,
-  "psa10": 151.0
+  "psa10": 151.0,
+  "graded_pop": 334,
+  "gem_rate": 0.443
  },
  {
   "card": "Sugar Rush Speedway - Finish Line",
@@ -2889,7 +3155,9 @@
   "target": 26.69,
   "raw_ebay": 31.7,
   "psa9": null,
-  "psa10": null
+  "psa10": null,
+  "graded_pop": 120,
+  "gem_rate": 0.6
  },
  {
   "card": "Pride Lands - Pride Rock",
@@ -2925,7 +3193,9 @@
   "target": 21.96,
   "raw_ebay": 25.12,
   "psa9": null,
-  "psa10": 60.96
+  "psa10": 60.96,
+  "graded_pop": 266,
+  "gem_rate": 0.545
  },
  {
   "card": "Snuggly Duckling - Disreputable Pub",
@@ -2937,7 +3207,9 @@
   "target": 21.47,
   "raw_ebay": 24.99,
   "psa9": null,
-  "psa10": null
+  "psa10": null,
+  "graded_pop": 223,
+  "gem_rate": 0.448
  },
  {
   "card": "RLS Legacy - Solar Galleon",
@@ -2961,7 +3233,9 @@
   "target": 21.32,
   "raw_ebay": 24.16,
   "psa9": 22.5,
-  "psa10": null
+  "psa10": null,
+  "graded_pop": 164,
+  "gem_rate": 0.427
  },
  {
   "card": "Kuzco's Palace - Home of the Emperor",
@@ -2997,7 +3271,9 @@
   "target": 19.27,
   "raw_ebay": 20.0,
   "psa9": null,
-  "psa10": 138.0
+  "psa10": 138.0,
+  "graded_pop": 125,
+  "gem_rate": 0.504
  },
  {
   "card": "The Wall - Border Fortress",
@@ -3009,7 +3285,9 @@
   "target": 19.06,
   "raw_ebay": 22.26,
   "psa9": 28.0,
-  "psa10": 84.5
+  "psa10": 84.5,
+  "graded_pop": 259,
+  "gem_rate": 0.475
  },
  {
   "card": "Ratigan's Party - Seedy Back Room",
@@ -3021,7 +3299,9 @@
   "target": 17.01,
   "raw_ebay": 20.41,
   "psa9": 63.0,
-  "psa10": 97.99
+  "psa10": 97.99,
+  "graded_pop": 180,
+  "gem_rate": 0.578
  },
  {
   "card": "Elsa - Ice Maker",

@@ -15,7 +15,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from .deals import bundles, classify, classify_lot, summarize
+from .deals import bundles, classify, classify_lot, fake_flags, score, seller_board, summarize
+from .prices import refresh
 from .ebay import Ebay
 from .match import Matcher, listing_kind
 
@@ -105,12 +106,14 @@ def fmt(d):
     if d.get("max_bid"):
         line += f" - max bid ${d['max_bid']}"
     line += f"\n  Seller {s['seller']} ({s['fb_pct']}%, {s['fb_score']}) - {s['url']}"
+    if d.get("fake_flags"):
+        line += f"\n  Watch out: {'; '.join(d['fake_flags'])}"
     if d.get("photos"):
         line += f"\n  Photos: {', '.join(d['photos'])}"
     return line
 
 
-def write_report(deals, bundle_list, items_scanned, calls, mode):
+def write_report(deals, bundle_list, items_scanned, calls, mode, sellers=(), movers=()):
     REPORTS.mkdir(exist_ok=True)
     now = datetime.now(PHOENIX)
     seen_path = DATA / "seen.json"
@@ -122,11 +125,15 @@ def write_report(deals, bundle_list, items_scanned, calls, mode):
 
     md = [f"# Lorcana deals - {now:%a %b %-d, %Y %-I:%M %p} AZ",
           f"Scanned {items_scanned} listings ({mode} scan, {calls} eBay calls). {len(deals)} deals.\n"]
+    if deals:
+        md.append("## Top 5")
+        md += [f"{i + 1}. (score {d['score']}) " + ("NEW " if d["new"] else "") + fmt(d)[2:] for i, d in enumerate(deals[:5])]
+        md.append("")
     for t in ["steal", "auction", "condition", "lot", "haggle"]:
         group = [d for d in deals if d["type"] == t]
         if group:
             md.append(f"## {LABELS[t]} ({len(group)})")
-            md += [("NEW " if d["new"] else "") + fmt(d) for d in group]
+            md += [fmt(d).replace("- ", "- NEW ", 1) if d["new"] else fmt(d) for d in group]
             md.append("")
     if bundle_list:
         md.append(f"## Bundle offers ({len(bundle_list)})")
@@ -134,6 +141,18 @@ def write_report(deals, bundle_list, items_scanned, calls, mode):
             md.append(f"- Seller {b['seller']}: {b['count']} watchlist cards, asking ${b['total']:,.2f}, "
                       f"worth ~${b['worth']:,.2f}. Suggested bundle offer ${b['offer']}")
             md += [f"  - {c['card']} ${c['price']:,.2f} {c['url']}" for c in b["cards"]]
+    if sellers:
+        md.append(f"## Sellers worth knowing ({len(sellers)})")
+        md.append("Sellers with 3+ of your watchlist cards listed right now - relationship candidates.")
+        for b in sellers[:15]:
+            vm = f"{round(b['vs_market'] * 100)}% of market" if b["vs_market"] else "n/a"
+            md.append(f"- {b['seller']} ({b['fb_pct']}%, {b['fb_score']} feedback): {len(b['cards'])} watchlist cards "
+                      f"({b['classic']} classic), {b['listings']} listings, {b['offers']} take offers, asking {vm}")
+        md.append("")
+    if movers:
+        md.append(f"## Price moves of 20%+ since last refresh ({len(movers)})")
+        md += [f"- {c['card']} ({c['rarity']}): ${c['prev_market']:,.2f} -> ${c['market']:,.2f}" for c in movers]
+        md.append("")
     if not deals and not bundle_list:
         md.append("No deals this scan.")
     (REPORTS / "deals_latest.md").write_text("\n".join(md) + "\n")
@@ -153,6 +172,9 @@ def main(argv=None):
         print("eBay keys not set yet (EBAY_CLIENT_ID / EBAY_CLIENT_SECRET) - skipping scan.")
         return
     watchlist = json.loads((DATA / "watchlist.json").read_text())
+    changed = refresh(watchlist)
+    (DATA / "watchlist.json").write_text(json.dumps(watchlist, indent=1, ensure_ascii=False))
+    print(f"prices refreshed: {changed} cards changed")
     ebay = Ebay()
     if a.seller:
         items, mode = [], f"seller {a.seller}"
@@ -167,9 +189,18 @@ def main(argv=None):
             mode = "full"
         items = collect(ebay, queries, a.per_query if not a.full else 200)
     matched, deals = find_deals(items, watchlist)
-    deals.sort(key=lambda d: (d["type"] != "steal", d["pct"]))
+    copies = {}
+    for s, card, kind in matched:
+        if kind == "raw":
+            copies[(s["seller"], card["card"])] = copies.get((s["seller"], card["card"]), 0) + 1
+    for d in deals:
+        d["fake_flags"] = fake_flags(d, copies)
+        d["score"] = score(d)
+    deals.sort(key=lambda d: -d["score"])
     save_photos(deals)
-    write_report(deals, bundles(matched), len(items), ebay.calls, mode)
+    movers = [c for c in watchlist if c.get("prev_market") and c.get("market")
+              and abs(c["market"] / c["prev_market"] - 1) >= 0.20]
+    write_report(deals, bundles(matched), len(items), ebay.calls, mode, seller_board(matched), movers)
     print((REPORTS / "deals_latest.md").read_text())
     if a.seller:
         # also list every watchlist card this seller has, deal or not

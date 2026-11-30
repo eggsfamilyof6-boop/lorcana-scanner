@@ -14,6 +14,10 @@ Scans eBay for Disney Lorcana cards on Steven's watchlist (Iconic, Enchanted, sc
 "Value" is the TCGplayer market price for raw cards, and the PriceCharting PSA 9 / PSA 10 price for graded copies.
 Listings from sellers under 98% feedback, foreign-language cards, other graders, and fakes/accessories ("proxy", "orica", "custom", "case"...) are skipped.
 
+Each run also: refreshes every card's value from a daily TCGplayer price file, ranks deals (discount, classic character,
+PSA 10 upside and 10 rate, deal type, minus red flags), flags possible fakes (too-cheap Buy It Nows, new sellers, one seller
+with many copies of the same Enchanted), lists sellers with 3+ watchlist cards ("Sellers worth knowing"), and notes 20%+ price moves.
+
 ## How it runs
 - `.github/workflows/scan.yml` runs on GitHub Actions: a full scan at 4:17 AM Arizona time (one search per watchlist card), and broad scans at 11:17 AM, 5:17 PM and 10:17 PM.
 - Results go to `reports/deals_latest.md` and `.json`, with listing photos in `reports/photos/` for the Morning brief to grade.

@@ -78,7 +78,7 @@ def classify(s, card, kind):
         return []
     out = []
     base = dict(card=card["card"], set=card["set"], rarity=card["rarity"], classic=card["classic"],
-                kind=kind, value=value, psa10=card.get("psa10"), listing=s)
+                kind=kind, value=value, psa10=card.get("psa10"), gem_rate=card.get("gem_rate"), listing=s)
     flags = condition_flags(s["title"], s["condition"])
     weak_photos = len(s["images"]) < 2
 
@@ -138,3 +138,56 @@ def bundles(matched):
                                 offer=round(worth * RULES["steal_pct"]),
                                 cards=[dict(card=c["card"], price=s["price"], url=s["url"]) for s, c in items.values()]))
     return sorted(out, key=lambda b: -b["count"])
+
+
+def fake_flags(d, copies_by_seller):
+    """Warning signs a listing could be fake or a bait listing. Photos get checked by hand too."""
+    s, flags = d["listing"], []
+    if d["pct"] < 0.35 and d["type"] != "auction":
+        flags.append("price too good to be true")
+    if s["fb_score"] < 50 and d["value"] >= 100:
+        flags.append(f"new seller ({s['fb_score']} feedback)")
+    n = copies_by_seller.get((s["seller"], d["card"]), 0)
+    if n >= 3 and d["rarity"] in ("Enchanted", "Iconic"):
+        flags.append(f"seller has {n} copies of this {d['rarity']}")
+    if d["kind"] == "raw" and len(s["images"]) < 2 and d["value"] >= 100:
+        flags.append("only one photo")
+    return flags
+
+
+def score(d):
+    """Rank deals: bigger discount, classic character, PSA 10 upside, better deal type, fewer red flags."""
+    pts = max(0.0, 1 - d["pct"]) * 50
+    if d.get("classic"):
+        pts += 15
+    if d["kind"] == "raw" and d.get("psa10") and d["total"]:
+        pts += min(d["psa10"] / d["total"], 8) * 3
+        if d.get("gem_rate"):
+            pts += d["gem_rate"] * 10
+    pts += {"steal": 10, "auction": 5, "lot": 5, "condition": 0, "haggle": -5}.get(d["type"], 0)
+    pts -= 20 * len(d.get("fake_flags", []))
+    return round(pts, 1)
+
+
+def seller_board(matched):
+    """Sellers with the most watchlist cards listed: the people worth building a relationship with."""
+    board = {}
+    for s, card, kind in matched:
+        b = board.setdefault(s["seller"], dict(seller=s["seller"], fb_pct=s["fb_pct"], fb_score=s["fb_score"],
+                                                cards=set(), listings=0, offers=0, ask=0.0, worth=0.0, classic=0))
+        b["listings"] += 1
+        b["offers"] += 1 if s["offers"] else 0
+        if card["card"] not in b["cards"]:
+            b["cards"].add(card["card"])
+            b["classic"] += 1 if card.get("classic") else 0
+        v = card.get("psa10") if kind == "psa10" else card.get("psa9") if kind == "psa9" else card.get("market")
+        if v and s["price"]:
+            b["ask"] += s["price"]
+            b["worth"] += v
+    out = []
+    for b in board.values():
+        if len(b["cards"]) >= 3:
+            b["cards"] = sorted(b["cards"])
+            b["vs_market"] = round(b["ask"] / b["worth"], 2) if b["worth"] else None
+            out.append(b)
+    return sorted(out, key=lambda b: (-len(b["cards"]), b["vs_market"] or 9))
