@@ -1,0 +1,185 @@
+"""Run one scan: search eBay, match to the watchlist, find deals, save photos and a report.
+
+Usage:
+  python -m scanner.run                 # normal scan (broad searches)
+  python -m scanner.run --full          # also one search per watchlist card (run once a day)
+  python -m scanner.run --seller NAME   # everything one seller has listed for Lorcana
+"""
+import argparse
+import json
+import os
+import shutil
+import sys
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from .deals import bundles, classify, classify_lot, summarize
+from .ebay import Ebay
+from .match import Matcher, listing_kind
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA, REPORTS = ROOT / "data", ROOT / "reports"
+PHOENIX = ZoneInfo("America/Phoenix")
+
+BROAD_QUERIES = [
+    "lorcana enchanted", "lorcana iconic", "lorcana psa", "lorcana promo", "lorcana challenge",
+    "lorcana d23", "lorcana cruise", "lorcana lot", "lorcana binder", "lorcana collection",
+    "disney lorcana foil", "disney card enchanted", "lorcana holo", "lorcana alt art",
+]
+US_FILTERS = ["itemLocationCountry:US", "deliveryCountry:US"]
+
+
+def card_queries(watchlist):
+    for c in watchlist:
+        name, _, version = c["card"].partition(" - ")
+        yield f'lorcana {name} {version}'.strip()
+
+
+def collect(ebay, queries, per_query):
+    seen = {}
+    for q in queries:
+        try:
+            for item in ebay.search(q, max_items=per_query, filters=US_FILTERS):
+                seen.setdefault(item["itemId"], item)
+        except Exception as e:  # one bad query shouldn't stop the scan
+            print(f"search failed for {q!r}: {e}", file=sys.stderr)
+    return list(seen.values())
+
+
+def find_deals(items, watchlist, now=None):
+    m = Matcher(watchlist)
+    matched, deals = [], []
+    for it in items:
+        s = summarize(it, now)
+        kind = listing_kind(s["title"])
+        if kind.startswith("skip") or kind in ("other-grader", "psa-other"):
+            continue
+        if kind == "lot":
+            deals += classify_lot(s, m.match_all(s["title"]))
+            continue
+        card, _ = m.match(s["title"])
+        if not card:
+            continue
+        matched.append((s, card, kind))
+        deals += classify(s, card, kind)
+    return matched, deals
+
+
+def save_photos(deals, limit=25, per_listing=4):
+    photo_dir = REPORTS / "photos"
+    shutil.rmtree(photo_dir, ignore_errors=True)
+    photo_dir.mkdir(parents=True)
+    for d in deals[:limit]:
+        s = d["listing"]
+        paths = []
+        for i, url in enumerate(s["images"][:per_listing]):
+            # ask eBay for a large version of the photo
+            big = url.replace("s-l225", "s-l1600").replace("s-l140", "s-l1600").replace("s-l500", "s-l1600")
+            p = photo_dir / s["id"].replace("|", "_") / f"{i + 1}.jpg"
+            p.parent.mkdir(parents=True, exist_ok=True)
+            try:
+                with urllib.request.urlopen(big, timeout=30) as r, open(p, "wb") as f:
+                    f.write(r.read())
+                paths.append(str(p.relative_to(ROOT)))
+            except Exception as e:
+                print(f"photo failed {url}: {e}", file=sys.stderr)
+        d["photos"] = paths
+
+
+LABELS = {"steal": "Possible steal", "auction": "Quiet auction", "condition": "Cheap - check condition",
+          "haggle": "Make an offer", "lot": "Lot worth more than its price"}
+
+
+def fmt(d):
+    s = d["listing"]
+    when = ""
+    if s["ends"]:
+        end = datetime.fromisoformat(s["ends"].replace("Z", "+00:00")).astimezone(PHOENIX)
+        when = f", ends {end:%a %b %-d %-I:%M %p} AZ"
+    line = (f"- **{d['card']}** ({d['set']}, {d['rarity']}{', classic' if d['classic'] else ''}) - "
+            f"{d['kind'].upper()} ${d['total']:,.2f} total vs ${d['value']:,.2f} value ({d['note']}{when})")
+    if d.get("offer"):
+        line += f" - suggested offer ${d['offer']}"
+    if d.get("max_bid"):
+        line += f" - max bid ${d['max_bid']}"
+    line += f"\n  Seller {s['seller']} ({s['fb_pct']}%, {s['fb_score']}) - {s['url']}"
+    if d.get("photos"):
+        line += f"\n  Photos: {', '.join(d['photos'])}"
+    return line
+
+
+def write_report(deals, bundle_list, items_scanned, calls, mode):
+    REPORTS.mkdir(exist_ok=True)
+    now = datetime.now(PHOENIX)
+    seen_path = DATA / "seen.json"
+    seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
+    for d in deals:
+        d["new"] = d["listing"]["id"] not in seen
+        seen.setdefault(d["listing"]["id"], now.isoformat())
+    seen_path.write_text(json.dumps(seen, indent=0))
+
+    md = [f"# Lorcana deals - {now:%a %b %-d, %Y %-I:%M %p} AZ",
+          f"Scanned {items_scanned} listings ({mode} scan, {calls} eBay calls). {len(deals)} deals.\n"]
+    for t in ["steal", "auction", "condition", "lot", "haggle"]:
+        group = [d for d in deals if d["type"] == t]
+        if group:
+            md.append(f"## {LABELS[t]} ({len(group)})")
+            md += [("NEW " if d["new"] else "") + fmt(d) for d in group]
+            md.append("")
+    if bundle_list:
+        md.append(f"## Bundle offers ({len(bundle_list)})")
+        for b in bundle_list:
+            md.append(f"- Seller {b['seller']}: {b['count']} watchlist cards, asking ${b['total']:,.2f}, "
+                      f"worth ~${b['worth']:,.2f}. Suggested bundle offer ${b['offer']}")
+            md += [f"  - {c['card']} ${c['price']:,.2f} {c['url']}" for c in b["cards"]]
+    if not deals and not bundle_list:
+        md.append("No deals this scan.")
+    (REPORTS / "deals_latest.md").write_text("\n".join(md) + "\n")
+    slim = [{k: v for k, v in d.items() if k != "listing"} | {"listing": d["listing"]} for d in deals]
+    (REPORTS / "deals_latest.json").write_text(json.dumps(
+        dict(time=now.isoformat(), mode=mode, scanned=items_scanned, deals=slim, bundles=bundle_list),
+        indent=1, default=str))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--full", action="store_true")
+    ap.add_argument("--seller")
+    ap.add_argument("--per-query", type=int, default=600)
+    a = ap.parse_args(argv)
+    watchlist = json.loads((DATA / "watchlist.json").read_text())
+    ebay = Ebay()
+    if a.seller:
+        items, mode = [], f"seller {a.seller}"
+        for q in ["lorcana", "disney card"]:
+            items += list(ebay.search(q, max_items=1000, filters=[f"sellers:{{{a.seller}}}"]))
+        items = list({i["itemId"]: i for i in items}.values())
+    else:
+        queries = list(BROAD_QUERIES)
+        mode = "broad"
+        if a.full:
+            queries += list(card_queries(watchlist))
+            mode = "full"
+        items = collect(ebay, queries, a.per_query if not a.full else 200)
+    matched, deals = find_deals(items, watchlist)
+    deals.sort(key=lambda d: (d["type"] != "steal", d["pct"]))
+    save_photos(deals)
+    write_report(deals, bundles(matched), len(items), ebay.calls, mode)
+    print((REPORTS / "deals_latest.md").read_text())
+    if a.seller:
+        # also list every watchlist card this seller has, deal or not
+        lines = [f"\n## Everything from {a.seller} on your watchlist ({len(matched)})"]
+        for s, card, kind in sorted(matched, key=lambda x: x[1]["card"]):
+            v = card.get("psa10") if kind == "psa10" else card.get("psa9") if kind == "psa9" else card.get("market")
+            total = (s["price"] or 0) + s["ship"]
+            lines.append(f"- {card['card']} [{kind}] ${total:,.2f} vs value ${v or 0:,.2f}"
+                         f"{' (offers)' if s['offers'] else ''} - {s['url']}")
+        with open(REPORTS / "deals_latest.md", "a") as f:
+            f.write("\n".join(lines) + "\n")
+        print("\n".join(lines))
+
+
+if __name__ == "__main__":
+    main()

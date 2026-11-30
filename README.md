@@ -1,0 +1,31 @@
+# lorcana-scanner
+
+Scans eBay for Disney Lorcana cards on Steven's watchlist (Iconic, Enchanted, scarce promos) and flags four kinds of deals:
+
+| Type | What it means |
+|---|---|
+| Possible steal | Buy It Now total (with shipping) at or under 85% of the card's value |
+| Quiet auction | Ends within 24 hours, 0-2 bids, current bid under 85% of value. Gives a max bid. |
+| Cheap - check condition | 25%+ under value with condition words ("curl", "played"...) or only one photo |
+| Make an offer | Listed 30+ days, takes offers, within 15% of market. Gives a suggested offer. |
+| Lot | A lot/binder whose named watchlist cards are worth much more than the price |
+| Bundle offers | One seller with 2+ watchlist cards that take offers |
+
+"Value" is the TCGplayer market price for raw cards, and the PriceCharting PSA 9 / PSA 10 price for graded copies.
+Listings from sellers under 98% feedback, foreign-language cards, other graders, and fakes/accessories ("proxy", "orica", "custom", "case"...) are skipped.
+
+## How it runs
+- `.github/workflows/scan.yml` runs on GitHub Actions: a full scan at 4:17 AM Arizona time (one search per watchlist card), and broad scans at 11:17 AM, 5:17 PM and 10:17 PM.
+- Results go to `reports/deals_latest.md` and `.json`, with listing photos in `reports/photos/` for the Morning brief to grade.
+- Run by hand: Actions tab -> scan -> Run workflow (optionally enter an eBay seller username to scan one seller).
+
+## Setup
+Repository secrets (Settings -> Secrets and variables -> Actions): `EBAY_CLIENT_ID`, `EBAY_CLIENT_SECRET` from a free eBay developer Production keyset.
+
+## Files
+- `data/watchlist.json` - the cards, values and target prices (from the Lorcana Collection Database sheet)
+- `scanner/ebay.py` - eBay Browse API client
+- `scanner/match.py` - matches listing titles to watchlist cards
+- `scanner/deals.py` - deal rules (thresholds in `RULES`)
+- `scanner/run.py` - runs a scan and writes the report
+- `tests/test_offline.py` - checks the rules without eBay keys: `python -m tests.test_offline`

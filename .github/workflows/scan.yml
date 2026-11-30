@@ -1,0 +1,54 @@
+name: scan
+
+on:
+  schedule:
+    # times are UTC; Arizona is UTC-7 all year
+    - cron: "17 11 * * *"   # 4:17 AM AZ - full scan (every watchlist card), ready for the 5:51 AM brief
+    - cron: "17 18 * * *"   # 11:17 AM AZ - broad scan
+    - cron: "17 0 * * *"    # 5:17 PM AZ - broad scan
+    - cron: "17 5 * * *"    # 10:17 PM AZ - broad scan
+  workflow_dispatch:
+    inputs:
+      seller:
+        description: "Scan one seller (eBay username), leave blank for a normal scan"
+        required: false
+      full:
+        description: "Full scan (one search per watchlist card)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run scanner
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          SELLER: ${{ inputs.seller }}
+          FULL: ${{ inputs.full }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ -n "$SELLER" ]; then python -m scanner.run --seller "$SELLER"
+          elif [ "$FULL" = "true" ] || [ "$SCHEDULE" = "17 11 * * *" ]; then python -m scanner.run --full
+          else python -m scanner.run; fi
+      - name: Save report
+        run: |
+          git config user.name "lorcana-scanner"
+          git config user.email "actions@users.noreply.github.com"
+          git add reports data/seen.json
+          git commit -m "scan $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
+          git pull --rebase
+          git push
