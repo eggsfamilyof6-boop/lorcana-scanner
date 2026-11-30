@@ -1,5 +1,13 @@
 # lorcana-scanner
 
+**Main rule:** buy any watchlist card whose photos say ~95% PSA 9 (with a shot at a 10) when the all-in price
+(item + shipping + tax) is at least 15% under market. If it's priced higher but looks pristine, offer the seller a price
+that gets the all-in to 15% under market. Each scan writes `reports/queue_latest.md`: up to 15 new raw listings worth a
+photo check, each marked BUY or OFFER $X with a ready-to-send message. The Morning brief grades the photos and reports
+only the cards that pass. Settings are in `scanner/queue.py` (`QUEUE`), including `tax_rate`.
+
+Secondary signals:
+
 Scans eBay for Disney Lorcana cards on Steven's watchlist (Iconic, Enchanted, scarce promos) and flags four kinds of deals:
 
 | Type | What it means |

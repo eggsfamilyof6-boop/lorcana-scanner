@@ -77,3 +77,33 @@ if __name__ == "__main__":
     test_matching()
     test_deals()
     print("all offline tests passed")
+
+
+def test_queue():
+    from scanner.queue import build_queue, offer_for, QUEUE
+    from scanner.deals import summarize
+    from scanner.match import Matcher
+    m = Matcher(WATCH)
+    donald = card("Donald Duck - Flustered Sorcerer")
+    rows = [item("q1", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 0.78, ship=5),
+            item("q2", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 1.05, ship=5,
+                 opts=("FIXED_PRICE", "BEST_OFFER"), seller="s2"),
+            item("q3", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 1.6, seller="s3"),
+            item("q4", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 0.7, images=1, seller="s4")]
+    matched = []
+    for it in rows:
+        s = summarize(it, NOW)
+        c, _ = m.match(s["title"])
+        matched.append((s, c, "raw"))
+    q, n = build_queue(matched, {})
+    got = {r["id"]: r for r in q}
+    assert set(got) == {"q1", "q2"}, got.keys()
+    assert got["q1"]["action"] == "buy" and got["q2"]["action"] == "offer"
+    off = got["q2"]["offer"]
+    assert abs((off + 5) - donald["market"] * QUEUE["target_pct"]) < 1.01, off
+    assert offer_for(100, 5, tax=0.08) == 73  # (100*0.85)/1.08 - 5 = 73.7 -> 73
+
+
+if __name__ == "__main__":
+    test_queue()
+    print("queue test passed")

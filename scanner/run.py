@@ -17,6 +17,7 @@ from zoneinfo import ZoneInfo
 
 from .deals import bundles, classify, classify_lot, fake_flags, score, seller_board, summarize
 from .prices import refresh
+from .queue import QUEUE, build_queue, offer_message
 from .ebay import Ebay
 from .match import Matcher, listing_kind
 
@@ -68,12 +69,14 @@ def find_deals(items, watchlist, now=None):
     return matched, deals
 
 
-def save_photos(deals, limit=25, per_listing=4):
+def save_photos(rows, limit=25, per_listing=6, clear=True):
+    """rows: deals (with 'listing') or queue rows (with 'id' and 'images')."""
     photo_dir = REPORTS / "photos"
-    shutil.rmtree(photo_dir, ignore_errors=True)
-    photo_dir.mkdir(parents=True)
-    for d in deals[:limit]:
-        s = d["listing"]
+    if clear:
+        shutil.rmtree(photo_dir, ignore_errors=True)
+    photo_dir.mkdir(parents=True, exist_ok=True)
+    for d in rows[:limit]:
+        s = d.get("listing", d)
         paths = []
         for i, url in enumerate(s["images"][:per_listing]):
             # ask eBay for a large version of the photo
@@ -114,6 +117,40 @@ def fmt(d):
     if d.get("photos"):
         line += f"\n  Photos: {', '.join(d['photos'])}"
     return line
+
+
+def write_queue(queue, eligible):
+    """The photo-check list for the Morning brief: Steven's main buying rule."""
+    now = datetime.now(PHOENIX)
+    md = [f"# Photo check queue - {now:%a %b %-d, %Y %-I:%M %p} AZ",
+          f"{eligible} raw watchlist listings fit the price band; {len(queue)} queued for a photo check "
+          f"(rule: ~95% PSA 9 from the photos, all-in at or under {round(QUEUE['target_pct'] * 100)}% of market).\n"]
+    for r in queue:
+        tag = "BUY if photos pass" if r["action"] == "buy" else f"OFFER ${r['offer']} if photos pass"
+        md.append(f"- **{r['card']}** ({r['set']}, {r['rarity']}{'; ' + ', '.join(r['growth']) if r['growth'] else ''})")
+        md.append(f"  {tag}. Asking ${r['price']:,.2f} + ${r['ship']:,.2f} ship{'' if r['ship_known'] else ' (shipping unknown)'}"
+                  f" = ${r['all_in']:,.2f} all-in = {round(r['pct'] * 100)}% of market ${r['market']:,.2f}."
+                  f" PSA 9 ${r['psa9'] or 0:,.0f}, PSA 10 ${r['psa10'] or 0:,.0f}.")
+        md.append(f"  Seller {r['seller']} ({r['fb_pct']}%, {r['fb_score']}), listed {r['days_listed']} days"
+                  (f", {'takes offers' if r['offers_on'] else 'no Best Offer (message the seller)'}" if r['action'] == 'offer' else '')
+                  + (", NEW" if r["new"] else ""))
+        md.append(f"  {r['url']}")
+        if r.get("photos"):
+            md.append(f"  Photos: {', '.join(r['photos'])}")
+        if r["action"] == "offer":
+            md.append(f"  Message: \"{offer_message(r)}\"")
+    if not queue:
+        md.append("Nothing new to photo-check this scan.")
+    seen_path = DATA / "seen.json"
+    seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
+    for r in queue:
+        seen.setdefault(r["id"], now.isoformat())
+    cutoff = now.timestamp() - 60 * 86400
+    seen = {k: v for k, v in seen.items() if datetime.fromisoformat(v).timestamp() >= cutoff}
+    seen_path.write_text(json.dumps(seen, indent=0))
+    (REPORTS / "queue_latest.md").write_text("\n".join(md) + "\n")
+    (REPORTS / "queue_latest.json").write_text(json.dumps(dict(time=now.isoformat(), eligible=eligible,
+                                                               queue=queue), indent=1))
 
 
 def write_report(deals, bundle_list, items_scanned, calls, mode, sellers=(), movers=()):
@@ -200,7 +237,12 @@ def main(argv=None):
         d["fake_flags"] = fake_flags(d, copies)
         d["score"] = score(d)
     deals.sort(key=lambda d: -d["score"])
-    save_photos(deals)
+    seen_path = DATA / "seen.json"
+    seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
+    queue, eligible = build_queue(matched, seen)
+    save_photos(queue, limit=QUEUE["size"])
+    save_photos(deals, limit=10, per_listing=4, clear=False)
+    write_queue(queue, eligible)
     movers = [c for c in watchlist if c.get("prev_market") and c.get("market")
               and abs(c["market"] / c["prev_market"] - 1) >= 0.20]
     write_report(deals, bundles(matched), len(items), ebay.calls, mode, seller_board(matched), movers)
