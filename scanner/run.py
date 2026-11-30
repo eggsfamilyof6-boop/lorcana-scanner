@@ -122,8 +122,8 @@ def fmt(d):
 def write_queue(queue, eligible):
     """The photo-check list for the Morning brief: Steven's main buying rule."""
     now = datetime.now(PHOENIX)
-    md = [f"# Photo check queue - {now:%a %b %-d, %Y %-I:%M %p} AZ",
-          f"{eligible} raw watchlist listings fit the price band; {len(queue)} queued for a photo check "
+    md = [f"# Standing buy list - {now:%a %b %-d, %Y %-I:%M %p} AZ",
+          f"{eligible} raw watchlist listings fit the price band; top {len(queue)} listed for a photo check "
           f"(rule: ~95% PSA 9 from the photos, all-in at or under {round(QUEUE['target_pct'] * 100)}% of market).\n"]
     for r in queue:
         tag = "BUY if photos pass" if r["action"] == "buy" else f"OFFER ${r['offer']} if photos pass"
@@ -142,7 +142,7 @@ def write_queue(queue, eligible):
         if r["action"] == "offer":
             md.append(f"  Message: \"{offer_message(r)}\"")
     if not queue:
-        md.append("Nothing new to photo-check this scan.")
+        md.append("No raw watchlist listings fit the price band this scan.")
     seen_path = DATA / "seen.json"
     seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
     for r in queue:
@@ -242,11 +242,10 @@ def main(argv=None):
     seen_path = DATA / "seen.json"
     seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
     if mode != "broad":
-        # the photo-check queue is built on the 4:17 AM full scan (and seller tests) so the Morning brief
-        # grades every new listing once; quick daytime scans leave it alone
+        # the standing list is rebuilt on the 4:17 AM full scan (and seller tests), which searches every
+        # watchlist card; photos are not saved to the repo (they'd bloat it) - Steven's photo check
+        # happens in chat by opening each listing
         queue, eligible = build_queue(matched, seen)
-        save_photos(queue, limit=QUEUE["size"])
-        save_photos(deals, limit=10, per_listing=4, clear=False)
         write_queue(queue, eligible)
     movers = [c for c in watchlist if c.get("prev_market") and c.get("market")
               and abs(c["market"] / c["prev_market"] - 1) >= 0.20]

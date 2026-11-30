@@ -5,7 +5,7 @@ Buy any watchlist card whose photos say ~95% PSA 9 (with a shot at a 10) when th
 pristine, send the seller an offer that gets the all-in price to 15% under market.
 
 The scanner picks the raw listings worth a photo check and works out the numbers;
-the photo grading itself happens in the Morning brief.
+the photo grading happens in chat when Steven asks "what you got today".
 """
 import math
 
@@ -16,7 +16,7 @@ QUEUE = dict(
     great_pct=0.80,       # 80% or less = great buy
     max_ask_pct=1.30,     # don't bother with listings asking more than 130% of market
     min_photos=2,         # need at least front + back
-    size=15,              # photo checks per scan
+    size=40,              # listings kept on the standing list
     tax_rate=0.0,         # Steven's eBay sales tax rate; all-in = (price + shipping) * (1 + tax)
 )
 
@@ -58,10 +58,8 @@ def build_queue(matched, seen):
                          seller=s["seller"], fb_pct=s["fb_pct"], fb_score=s["fb_score"],
                          url=s["url"], images=s["images"], new=s["id"] not in seen, _rank=rank))
     rows.sort(key=lambda r: r["_rank"])
-    # photo-check new listings first, then any buys still up from earlier scans
-    new = [r for r in rows if r["new"]]
-    old_buys = [r for r in rows if not r["new"] and r["action"] == "buy"]
-    picked = (new + old_buys)[:QUEUE["size"]]
+    # standing list: every eligible listing that's live right now, buys first
+    picked = rows[:QUEUE["size"]]
     for r in picked:
         r.pop("_rank", None)
     return picked, len(rows)
