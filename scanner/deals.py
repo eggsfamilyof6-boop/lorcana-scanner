@@ -78,7 +78,8 @@ def classify(s, card, kind):
         return []
     out = []
     base = dict(card=card["card"], set=card["set"], rarity=card["rarity"], classic=card["classic"],
-                kind=kind, value=value, psa10=card.get("psa10"), gem_rate=card.get("gem_rate"), listing=s)
+                kind=kind, value=value, psa9=card.get("psa9"), psa10=card.get("psa10"), gem_rate=card.get("gem_rate"),
+                growth=card.get("growth", []), listing=s)
     flags = condition_flags(s["title"], s["condition"])
     weak_photos = len(s["images"]) < 2
 
@@ -156,15 +157,22 @@ def fake_flags(d, copies_by_seller):
 
 
 def score(d):
-    """Rank deals: bigger discount, classic character, PSA 10 upside, better deal type, fewer red flags."""
+    """Rank deals on what's safe and why it should grow; a PSA 10 is only a small bonus.
+
+    - discount vs value (biggest factor)
+    - PSA 9 floor: does a PSA 9 of this card cover what you'd pay?
+    - reasons to grow: classic character, upcoming movie, Iconic/Illustrious, limited promo, older set
+    - small bonus for PSA 10 upside, minus red flags
+    """
     pts = max(0.0, 1 - d["pct"]) * 50
-    if d.get("classic"):
-        pts += 15
-    if d["kind"] == "raw" and d.get("psa10") and d["total"]:
-        pts += min(d["psa10"] / d["total"], 8) * 3
-        if d.get("gem_rate"):
-            pts += d["gem_rate"] * 10
-    pts += {"steal": 10, "auction": 5, "lot": 5, "condition": 0, "haggle": -5}.get(d["type"], 0)
+    if d["kind"] == "raw" and d.get("psa9") and d["total"]:
+        pts += 15 if d["psa9"] >= d["total"] else (5 if d["psa9"] >= d["total"] * 0.85 else 0)
+    weights = {"Classic character": 12, "Iconic rarity": 8, "Illustrious rarity": 8, "Limited event promo": 6, "Older set": 3}
+    for t in d.get("growth", []):
+        pts += weights.get(t, 10 if "(" in t else 0)  # upcoming movie tags look like "Frozen 3 (Nov 2027)"
+    if d["kind"] == "raw" and d.get("psa10") and d.get("gem_rate") and d["total"]:
+        pts += min(d["gem_rate"] * d["psa10"] / d["total"], 3) * 2  # bonus only, max 6
+    pts += {"steal": 8, "auction": 5, "lot": 5, "condition": 0, "haggle": -3}.get(d["type"], 0)
     pts -= 20 * len(d.get("fake_flags", []))
     return round(pts, 1)
 

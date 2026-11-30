@@ -99,8 +99,11 @@ def fmt(d):
     if s["ends"]:
         end = datetime.fromisoformat(s["ends"].replace("Z", "+00:00")).astimezone(PHOENIX)
         when = f", ends {end:%a %b %-d %-I:%M %p} AZ"
-    line = (f"- **{d['card']}** ({d['set']}, {d['rarity']}{', classic' if d['classic'] else ''}) - "
+    why = [t for t in d.get("growth", []) if t != "Older set"]
+    line = (f"- **{d['card']}** ({d['set']}, {d['rarity']}{'; ' + ', '.join(why) if why else ''}) - "
             f"{d['kind'].upper()} ${d['total']:,.2f} total vs ${d['value']:,.2f} value ({d['note']}{when})")
+    if d["kind"] == "raw" and d.get("psa9"):
+        line += f" - PSA 9 ${d['psa9']:,.0f}" + (" covers it" if d["psa9"] >= d["total"] else "")
     if d.get("offer"):
         line += f" - suggested offer ${d['offer']}"
     if d.get("max_bid"):
