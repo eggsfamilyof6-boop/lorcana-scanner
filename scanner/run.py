@@ -149,6 +149,9 @@ def main(argv=None):
     ap.add_argument("--seller")
     ap.add_argument("--per-query", type=int, default=600)
     a = ap.parse_args(argv)
+    if not (os.environ.get("EBAY_CLIENT_ID") and os.environ.get("EBAY_CLIENT_SECRET")):
+        print("eBay keys not set yet (EBAY_CLIENT_ID / EBAY_CLIENT_SECRET) - skipping scan.")
+        return
     watchlist = json.loads((DATA / "watchlist.json").read_text())
     ebay = Ebay()
     if a.seller:
