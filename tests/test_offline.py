@@ -107,7 +107,7 @@ def test_queue():
     off = got["q2"]["offer"]
     assert abs((off + 5) - donald["market"] * QUEUE["target_pct"]) < 1.01, off
     assert abs(all_in(100, 5, tax=0.09) - 114.45) < 0.01
-    assert offer_for(100, 5, tax=0.08) == 73  # (100*0.85)/1.08 - 5 = 73.7 -> 73
+    assert offer_for(100, 5, tax=0.08) == int(100 * QUEUE["target_pct"] / 1.08 - 5)
 
 
 if __name__ == "__main__":

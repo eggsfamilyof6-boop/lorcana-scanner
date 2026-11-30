@@ -1,8 +1,8 @@
 """Steven's main buying rule.
 
 Buy any watchlist card whose photos say ~95% PSA 9 (with a shot at a 10) when the all-in price
-(item + shipping + sales tax) is at least 15% under market. If it's priced higher but looks
-pristine, send the seller an offer that gets the all-in price to 15% under market.
+(item + shipping + sales tax) is at least 10% under market. If it's priced higher but looks
+pristine, send the seller an offer that gets the all-in price to 10% under market.
 
 The scanner picks the raw listings worth a photo check and works out the numbers;
 the photo grading happens in chat when Steven asks "what you got today".
@@ -12,7 +12,7 @@ import math
 from .deals import seller_ok
 
 QUEUE = dict(
-    target_pct=0.85,      # all-in at or under 85% of market = buy
+    target_pct=0.90,      # all-in at or under 90% of market = buy
     great_pct=0.80,       # 80% or less = great buy
     max_ask_pct=1.30,     # don't bother with listings asking more than 130% of market
     min_photos=2,         # need at least front + back
