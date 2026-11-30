@@ -241,10 +241,13 @@ def main(argv=None):
     deals.sort(key=lambda d: -d["score"])
     seen_path = DATA / "seen.json"
     seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
-    queue, eligible = build_queue(matched, seen)
-    save_photos(queue, limit=QUEUE["size"])
-    save_photos(deals, limit=10, per_listing=4, clear=False)
-    write_queue(queue, eligible)
+    if mode != "broad":
+        # the photo-check queue is built on the 4:17 AM full scan (and seller tests) so the Morning brief
+        # grades every new listing once; quick daytime scans leave it alone
+        queue, eligible = build_queue(matched, seen)
+        save_photos(queue, limit=QUEUE["size"])
+        save_photos(deals, limit=10, per_listing=4, clear=False)
+        write_queue(queue, eligible)
     movers = [c for c in watchlist if c.get("prev_market") and c.get("market")
               and abs(c["market"] / c["prev_market"] - 1) >= 0.20]
     write_report(deals, bundles(matched), len(items), ebay.calls, mode, seller_board(matched), movers)
