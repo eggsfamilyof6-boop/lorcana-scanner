@@ -1,0 +1,44 @@
+# Daily photo grading (Claude)
+
+Every morning, after the 4:17 AM AZ full scan, Claude grades the photos of every listing on the
+buy list and writes Steven's final list. Steven reads it in chat by asking "what you got today".
+
+## Steps
+
+1. Clone this repo. Get today's photos:
+   `git fetch origin photos && git worktree add ../photos origin/photos`
+   The photos branch has `queue_latest.json` and `photos/<item id>/1.jpg, 2.jpg, ...`.
+2. Check `../photos/queue_latest.json` is from today's scan (its `time` is within the last 6 hours).
+   If not, stop: there's nothing new to grade.
+3. For every listing in `queue`, open every photo (Read tool) and grade it like a PSA grader:
+   - Centering front and back. PSA 9 needs about 60/40 or better; a 10 about 55/45 front, 75/25 back.
+   - All 8 corners (4 front, 4 back): rounding, whitening, dings.
+   - All 4 edges: whitening, chipping.
+   - Surface: scratches, print lines, dents, dimples, foil scuffs. Look hardest at the front foil.
+   - Flatness: curl or warp.
+   - Fakes: wrong or off-color back, flat foil with no texture, blurry text, a stock or digital image
+     instead of a photo of the real card, wrong card number or set symbol.
+4. Decide which of the 10 photos the listing already shows clearly, out of the sleeve:
+   front, back, and the 8 corners (front top-left, front top-right, front bottom-left,
+   front bottom-right, back top-left, back top-right, back bottom-left, back bottom-right).
+   - A card lying on a dark backer card or a stand is OUT of the sleeve.
+   - A card in a penny sleeve, toploader, or case is NOT out of the sleeve.
+   - A corner counts only if it's sharp and big enough to judge (a clear straight-on shot of the whole
+     card can count for its corners if they're easy to see; a tiny or glare-covered one doesn't).
+5. Give each listing a chance of PSA 9 or better (0 to 1). Be honest and conservative: a seller's
+   "LP" label, glare over the surface, or missing angles all lower it.
+6. Write `data/grades.json` (format at the top of `scanner/graded.py`), then run
+   `python -m scanner.graded`. It sorts every card into BUY / LOOK / ASK / OFFER / PASS and writes the
+   seller message (only asks for photos the listing doesn't already show).
+7. Commit `data/grades.json` and `reports/graded_latest.*` and push (`git pull --rebase` first).
+
+Do not message Steven. His Morning brief is his only daily message.
+
+## "What you got today" (in chat)
+
+Read `reports/graded_latest.md` from this repo and give Steven, best first:
+- BUY: card, chance of a 9, what the photos show, all-in price and % of market, link.
+- LOOK: same, flagged as his call.
+- ASK and OFFER: same, plus the ready-to-send message.
+Skip PASS unless he asks. Before Steven acts on one, re-open the listing to make sure it's still up
+and the price hasn't changed. Only send a message, make an offer, or buy after he says which ones.

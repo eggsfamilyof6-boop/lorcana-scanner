@@ -16,7 +16,7 @@ QUEUE = dict(
     great_pct=0.80,       # 80% or less = great buy
     max_ask_pct=1.30,     # don't bother with listings asking more than 130% of market
     min_photos=2,         # need at least front + back
-    size=40,              # listings kept on the standing list
+    size=25,              # listings photo-graded each morning
     tax_rate=0.09,        # Steven's eBay sales tax rate; all-in = (price + shipping) * (1 + tax)
 )
 

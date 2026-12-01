@@ -113,3 +113,17 @@ def test_queue():
 if __name__ == "__main__":
     test_queue()
     print("queue test passed")
+
+
+def test_graded_sorting():
+    from scanner.graded import sort_one
+    from scanner.queue import PHOTOS
+    base = dict(card="Mickey Mouse - Trumpeter", price=175.0, ship=0, offer=None, id="1", action="buy")
+    assert sort_one(base, {"chance_psa9": 0.9, "have_photos": PHOTOS})["verdict"] == "BUY"
+    assert sort_one(base, {"chance_psa9": 0.7, "have_photos": PHOTOS})["verdict"] == "LOOK"
+    r = sort_one(base, {"chance_psa9": 0.9, "have_photos": ["front", "back"]})
+    assert r["verdict"] == "ASK" and "8 corners" in r["message"]
+    assert sort_one(base, {"chance_psa9": 0.9, "have_photos": PHOTOS, "fake": True})["verdict"] == "PASS"
+    off = dict(base, action="offer", offer=156)
+    r = sort_one(off, {"chance_psa9": 0.8, "have_photos": PHOTOS})
+    assert r["verdict"] == "OFFER" and "$156" in r["message"] and "Could you send" not in r["message"]

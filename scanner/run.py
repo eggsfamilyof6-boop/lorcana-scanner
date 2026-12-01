@@ -7,6 +7,7 @@ Usage:
 """
 import argparse
 import json
+import re
 import os
 import shutil
 import sys
@@ -69,27 +70,35 @@ def find_deals(items, watchlist, now=None):
     return matched, deals
 
 
-def save_photos(rows, limit=25, per_listing=6, clear=True):
-    """rows: deals (with 'listing') or queue rows (with 'id' and 'images')."""
-    photo_dir = REPORTS / "photos"
-    if clear:
-        shutil.rmtree(photo_dir, ignore_errors=True)
-    photo_dir.mkdir(parents=True, exist_ok=True)
-    for d in rows[:limit]:
-        s = d.get("listing", d)
+def full_images(eb, rows):
+    """Search results only carry a few photos; ask eBay for the listing itself to get every photo."""
+    for r in rows:
+        try:
+            it = eb.item(r["id"])
+            imgs = [i.get("imageUrl") for i in ([it.get("image")] + (it.get("additionalImages") or [])) if i]
+            if imgs:
+                r["images"] = imgs
+        except Exception as e:
+            print(f"item lookup failed {r['id']}: {e}", file=sys.stderr)
+
+
+def save_photos(rows, per_listing=12):
+    """Download every photo for each queued listing into photos/<id>/ for the daily photo grading."""
+    photo_dir = ROOT / "photos"
+    shutil.rmtree(photo_dir, ignore_errors=True)
+    for s in rows:
         paths = []
-        for i, url in enumerate(s["images"][:per_listing]):
-            # ask eBay for a large version of the photo
-            big = url.replace("s-l225", "s-l1600").replace("s-l140", "s-l1600").replace("s-l500", "s-l1600")
+        for i, url in enumerate(s.get("images", [])[:per_listing]):
+            big = re.sub(r"s-l\d+", "s-l1200", url)
             p = photo_dir / s["id"].replace("|", "_") / f"{i + 1}.jpg"
             p.parent.mkdir(parents=True, exist_ok=True)
             try:
-                with urllib.request.urlopen(big, timeout=30) as r, open(p, "wb") as f:
-                    f.write(r.read())
+                with urllib.request.urlopen(big, timeout=30) as resp, open(p, "wb") as f:
+                    f.write(resp.read())
                 paths.append(str(p.relative_to(ROOT)))
             except Exception as e:
                 print(f"photo failed {url}: {e}", file=sys.stderr)
-        d["photos"] = paths
+        s["photos"] = paths
 
 
 LABELS = {"steal": "Possible steal", "auction": "Quiet auction", "condition": "Cheap - check condition",
@@ -139,8 +148,7 @@ def write_queue(queue, eligible):
         md.append(f"  {r['url']}")
         if r.get("photos"):
             md.append(f"  Photos: {', '.join(r['photos'])}")
-        if r["action"] == "offer":
-            md.append(f"  Message: \"{offer_message(r)}\"")
+        md.append(f"  Draft message (before the photo check): \"{offer_message(r)}\"")
     if not queue:
         md.append("No raw watchlist listings fit the price band this scan.")
     seen_path = DATA / "seen.json"
@@ -246,6 +254,8 @@ def main(argv=None):
         # watchlist card; photos are not saved to the repo (they'd bloat it) - Steven's photo check
         # happens in chat by opening each listing
         queue, eligible = build_queue(matched, seen)
+        full_images(ebay, queue)
+        save_photos(queue)
         write_queue(queue, eligible)
     movers = [c for c in watchlist if c.get("prev_market") and c.get("market")
               and abs(c["market"] / c["prev_market"] - 1) >= 0.20]
