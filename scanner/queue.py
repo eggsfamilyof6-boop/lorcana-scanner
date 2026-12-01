@@ -65,7 +65,7 @@ def build_queue(matched, seen):
     return picked, len(rows)
 
 
-def offer_message(r):
+def offer_message(r, needs_photos=True):
     """Steven's message to sellers. Same wording every time; the price is quoted either as one
     shipped total or as item price plus shipping (alternating by listing), so it reads like he typed it."""
     card = r["card"].split(" - ")[0]
@@ -78,6 +78,10 @@ def offer_message(r):
         price = f"${offer + math.ceil(ship)} shipped"
     else:
         price = f"${offer} plus shipping"
+    # Only ask for photos when the listing doesn't already show the card out of the sleeve, front and
+    # back, with the corners visible. That call is made when the photos are checked in chat.
+    needs_photos = r.get("needs_photos", needs_photos)
+    ask = (" If so, could you send a few pics out of the sleeve of the front and back, plus close-ups "
+           "of all 8 corners?" if needs_photos else "")
     return (f"Hi! I've been looking for a {card} and yours looks nice. Would you be open to {price}? "
-            f"That's about what I can do right now and I'd pay quickly. If so, could you send a couple "
-            f"close-ups out of the sleeve (front, back and the corners)? Appreciate it!")
+            f"That's about what I can do right now and I'd pay quickly.{ask} Appreciate it!")
