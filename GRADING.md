@@ -16,8 +16,9 @@ buy list and writes Steven's final list. Steven reads it in chat by asking "what
    - All 4 edges: whitening, chipping.
    - Surface: scratches, print lines, dents, dimples, foil scuffs. Look hardest at the front foil.
    - Flatness: curl or warp.
-   - Fakes: wrong or off-color back, flat foil with no texture, blurry text, a stock or digital image
-     instead of a photo of the real card, wrong card number or set symbol.
+   - Fakes: wrong or off-color back, flat foil with no texture, blurry text, wrong card number or set
+     symbol. A stock or digital image is NOT a fake sign by itself: it just means the listing shows
+     none of the 10 photos, so the message asks for all 10.
 4. Decide which of the 10 photos the listing already shows clearly, out of the sleeve:
    front, back, and the 8 corners (front top-left, front top-right, front bottom-left,
    front bottom-right, back top-left, back top-right, back bottom-left, back bottom-right).
@@ -35,7 +36,7 @@ buy list and writes Steven's final list. Steven reads it in chat by asking "what
    seller message (only asks for photos the listing doesn't already show).
 7. Commit `data/grades.json` and `reports/graded_latest.*` and push (`git pull --rebase` first).
 
-Do not message Steven. His Morning brief is his only daily message.
+Only skip a listing for a reason in RULES.md. Do not message Steven. His Morning brief is his only daily message.
 
 ## Price and shipping
 

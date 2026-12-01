@@ -94,7 +94,7 @@ def test_queue():
     for it in rows:
         s = summarize(it, NOW)
         c, _ = m.match(s["title"])
-        matched.append((s, c, "raw"))
+        matched.append((s, dict(c, psa9=c["market"] * 2), "raw"))   # PSA 9 rule isn't what this tests
     saved_tax = QUEUE["tax_rate"]
     QUEUE["tax_rate"] = 0.0  # numbers below are pre-tax
     try:
@@ -102,7 +102,7 @@ def test_queue():
     finally:
         QUEUE["tax_rate"] = saved_tax
     got = {r["id"]: r for r in q}
-    assert set(got) == {"q1", "q2"}, got.keys()
+    assert set(got) == {"q1", "q2", "q4"}, got.keys()  # one photo is no longer a reason to skip
     assert got["q1"]["action"] == "buy" and got["q2"]["action"] == "offer"
     off = got["q2"]["offer"]
     assert abs((off + 5) - donald["market"] * QUEUE["target_pct"]) < 1.01, off
@@ -127,3 +127,22 @@ def test_graded_sorting():
     off = dict(base, action="offer", offer=156)
     r = sort_one(off, {"chance_psa9": 0.8, "have_photos": PHOTOS})
     assert r["verdict"] == "OFFER" and "$156" in r["message"] and "Could you send" not in r["message"]
+
+
+def test_queue_rules():
+    """Rule 11 ($200 cap), rule 1 (characters only), rule 12 (PSA 9 covers the cost)."""
+    from scanner.queue import build_queue, QUEUE
+    from scanner.deals import summarize
+    from scanner.match import Matcher
+    m = Matcher(WATCH)
+    donald = card("Donald Duck - Flustered Sorcerer")
+    s = summarize(item("r1", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 0.8), NOW)
+    c, _ = m.match(s["title"])
+    low9 = dict(c, psa9=c["market"] * 0.5)
+    assert build_queue([(s, low9, "raw")], {})[0] == []
+    pricey = dict(c, market=500, psa9=2000)
+    assert build_queue([(s, pricey, "raw")], {})[0] == []
+    song = dict(c, card="Let It Go", psa9=c["market"] * 3)
+    assert build_queue([(s, song, "raw")], {})[0] == []
+    ok = dict(c, psa9=c["market"] * 3)
+    assert len(build_queue([(s, ok, "raw")], {})[0]) == 1

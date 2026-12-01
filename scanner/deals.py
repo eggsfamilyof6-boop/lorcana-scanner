@@ -151,8 +151,6 @@ def fake_flags(d, copies_by_seller):
     n = copies_by_seller.get((s["seller"], d["card"]), 0)
     if n >= 3 and d["rarity"] in ("Enchanted", "Iconic"):
         flags.append(f"seller has {n} copies of this {d['rarity']}")
-    if d["kind"] == "raw" and len(s["images"]) < 2 and d["value"] >= 100:
-        flags.append("only one photo")
     return flags
 
 

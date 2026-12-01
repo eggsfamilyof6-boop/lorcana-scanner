@@ -15,7 +15,8 @@ It writes reports/graded_latest.md and .json with each card sorted into:
   LOOK  - at or under the price line, all 10 photos shown, chance 60-85%: Steven's call, nothing to ask
   ASK   - at or under the price line, but photos are missing (message asks for just those)
   OFFER - over the price line, no visible problem (message makes the offer, asks for missing photos)
-  PASS  - a flaw that keeps it under a 9, signs of a fake, or chance of a 9 under 60%
+  PASS  - a visible flaw that keeps it under a 9, signs of a fake, or chance of a 9 under 60%
+          (a listing with few or stock photos is never a PASS for that alone: it's an ASK or OFFER)
 """
 import json
 from datetime import datetime

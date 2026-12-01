@@ -15,8 +15,10 @@ QUEUE = dict(
     target_pct=0.90,      # all-in at or under 90% of market = buy
     great_pct=0.80,       # 80% or less = great buy
     max_ask_pct=1.30,     # don't bother with listings asking more than 130% of market
-    min_photos=2,         # need at least front + back
+    min_photos=0,         # never skip for few photos: the message asks for what's missing
     size=25,              # listings photo-graded each morning
+    max_market=200,       # Steven's cap: cards worth up to $200
+    grading_cost=25,      # rough PSA cost per card for the PSA 9 check
     tax_rate=0.09,        # Steven's eBay sales tax rate; all-in = (price + shipping) * (1 + tax)
 )
 
@@ -40,6 +42,8 @@ def build_queue(matched, seen):
             continue
         if len(s["images"]) < QUEUE["min_photos"]:
             continue
+        if market > QUEUE["max_market"] or " - " not in card["card"]:   # rule 11; rule 1 (characters only)
+            continue
         total = all_in(s["price"], s["ship"])
         pct = total / market
         if pct > QUEUE["max_ask_pct"]:
@@ -47,6 +51,10 @@ def build_queue(matched, seen):
         action = "buy" if pct <= QUEUE["target_pct"] else "offer"
         offer = None if action == "buy" else offer_for(market, s["ship"])
         if offer is not None and offer <= 0:
+            continue
+        pay = total if action == "buy" else all_in(offer, s["ship"])
+        psa9 = card.get("psa9")
+        if psa9 and psa9 < pay + QUEUE["grading_cost"]:                    # rule 12
             continue
         growth = [t for t in card.get("growth", []) if t != "Older set"]
         rank = (0 if action == "buy" else 1, -len(growth), pct)
