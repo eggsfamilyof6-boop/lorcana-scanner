@@ -66,5 +66,9 @@ def build_queue(matched, seen):
 
 
 def offer_message(r):
-    return (f"Hi! I'm interested in your {r['card']}. Would you take ${r['offer']} plus shipping? "
-            f"I can pay right away. Thanks!")
+    # one friendly template for every seller; only the card name and price change
+    card = r["card"].split(" - ")[0]
+    return (f"Hey! I really like your {card}, it's just a little over what I can spend right now. "
+            f"If you're able to come down a bit, I'd happily do ${r['offer']} plus shipping and pay right away. "
+            f"If that works, could you send a couple close-ups out of the sleeve (front, back and the corners)? "
+            f"Just want to make sure of the condition before I buy. Thanks either way, appreciate it!")
