@@ -26,8 +26,7 @@ changing it here and in the code at the same time.
     grading. A PSA 10 is only a bonus. If there's no PSA 9 sales data for a card, it stays on the list.
 
 ## Seller
-13. **Seller feedback: at least 98% positive and at least 10 ratings.** *(Set by Claude, waiting on
-    Steven's OK.)*
+13. **Seller feedback: at least 95% positive and at least 5 ratings.** (Steven, Dec 1, 2026)
 
 ## Photos
 14. **Never skip a listing for too few photos or stock photos.** The message asks for what's missing.

@@ -11,8 +11,8 @@ RULES = dict(
     auction_hours=24,        # auctions ending within this many hours
     auction_max_bids=2,
     lot_pct=0.60,            # lot priced at or under 60% of the watchlist cards it names
-    min_feedback_pct=98.0,
-    min_feedback_score=10,
+    min_feedback_pct=95.0,
+    min_feedback_score=5,
 )
 
 
