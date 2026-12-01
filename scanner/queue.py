@@ -107,7 +107,9 @@ def offer_message(r, missing_photos=None):
     10 photos the listing doesn't already show. The photo check in chat fills in missing_photos;
     until then it asks for all 10."""
     card = r["card"].split(" - ")[0]
-    offer = r["offer"]
+    buying = r.get("action") == "buy" or r.get("offer") is None
+    # already at or under the line: the price we'll pay is the asking price
+    offer = math.floor(r["price"]) if buying and float(r["price"]).is_integer() else (r["price"] if buying else r["offer"])
     ship = r.get("ship") or 0
     key = sum(ord(c) for c in str(r.get("id", card)))
     if not ship:
@@ -119,5 +121,11 @@ def offer_message(r, missing_photos=None):
     missing = r.get("missing_photos", missing_photos)
     if missing is None:
         missing = PHOTOS
-    return (f"Hi! I've been looking for a {card} and yours looks great. Would you be open to {price}? "
+    a = "an" if card[:1].upper() in "AEIOU" else "a"
+    fmt = lambda v: f"{v:.2f}" if isinstance(v, float) and not float(v).is_integer() else f"{int(v)}"
+    price = price.replace(f"${offer}", f"${fmt(offer)}")
+    if buying:
+        return (f"Hi! I've been looking for {a} {card} and yours looks great. I'd pay {price} right away."
+                f"{_photo_ask(missing).replace(' If so,', ' Before I buy,')} Appreciate it!")
+    return (f"Hi! I've been looking for {a} {card} and yours looks great. Would you be open to {price}? "
             f"That's about what I can do right now and I'd pay right away.{_photo_ask(missing)} Appreciate it!")
