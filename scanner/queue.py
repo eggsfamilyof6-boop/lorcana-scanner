@@ -80,8 +80,10 @@ def _photo_ask(missing):
     front_c = [m for m in missing if m.startswith("front ") and "corner" in m]
     back_c = [m for m in missing if m.startswith("back ") and "corner" in m]
     parts = []
-    if whole:
-        parts.append(" and ".join(whole))
+    if len(whole) == 2:
+        parts.append("pics of the front and back")
+    elif whole:
+        parts.append(f"a pic of the {whole[0]}")
     if len(front_c) + len(back_c) == 8:
         parts.append("close-ups of all 8 corners")
     else:
