@@ -15,7 +15,7 @@ CONDITION_WORDS = ["damaged", "damage", "crease", "creased", "bent", "curl", "cu
                    "lightly played", "as is", "as-is", "scratch", "scratched", "dent", "ding",
                    "whitening", "wear", "worn", "flaw", "miscut", "off center", "off-center"]
 LOT_WORDS = ["lot", "binder", "collection", "bundle", "bulk", "x2", "x3", "x4", "playset"]
-OTHER_GRADERS = ["cgc", "bgs", "beckett", "tag ", "tag grading", "sgc", "ace grading", "ags", "hga", "ccc"]
+OTHER_GRADERS = ["cgc", "bgs", "beckett", "tag ", "tag grading", "sgc", "ace grading", "ags", "hga", "ccc", "pcg ", "pcg9", "pcg 9", "pcg 10", "mnt grading", "gma"]
 
 SET_WORDS = {
     1: ["first chapter", "chapter 1", "set 1"], 2: ["floodborn"], 3: ["inklands"],

@@ -93,7 +93,8 @@ def _photo_ask(missing):
             elif c:
                 names = [m.replace(f"{side} ", "").replace(" corner", "") for m in c]
                 label = "corner" if len(names) == 1 else "corners"
-                parts.append(f"a close-up of the {side} " + " and ".join(names) + f" {label}")
+                lead = "a close-up" if len(names) == 1 else "close-ups"
+                parts.append(f"{lead} of the {side} " + " and ".join(names) + f" {label}")
     if len(parts) > 1:
         wanted = ", ".join(parts[:-1]) + " and " + parts[-1]
     else:
@@ -112,7 +113,9 @@ def offer_message(r, missing_photos=None):
     offer = math.floor(r["price"]) if buying and float(r["price"]).is_integer() else (r["price"] if buying else r["offer"])
     ship = r.get("ship") or 0
     key = sum(ord(c) for c in str(r.get("id", card)))
-    if not ship:
+    if not r.get("ship_known", True):
+        price = f"${offer} shipped"          # shipping not shown on the listing: quote one total
+    elif not ship:
         price = f"${offer} with the free shipping"
     elif key % 2:
         price = f"${offer + math.ceil(ship)} shipped"
