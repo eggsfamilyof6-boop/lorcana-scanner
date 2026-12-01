@@ -23,8 +23,10 @@ buy list and writes Steven's final list. Steven reads it in chat by asking "what
    front bottom-right, back top-left, back top-right, back bottom-left, back bottom-right).
    - A card lying on a dark backer card or a stand is OUT of the sleeve.
    - A card in a penny sleeve, toploader, or case is NOT out of the sleeve.
-   - A corner counts only if it's sharp and big enough to judge (a clear straight-on shot of the whole
-     card can count for its corners if they're easy to see; a tiny or glare-covered one doesn't).
+   - A corner counts ONLY if the listing has a close-up photo of that corner. A full shot of the front
+     or back, however sharp, counts for "front" or "back" but never for its corners.
+   - Count exactly. In data/grades.json list every photo the listing has; anything not listed gets
+     asked for. Never skip the photo request because the card "looks fine".
 5. Give each listing a chance of PSA 9 or better (0 to 1). Be honest and conservative: a seller's
    "LP" label, glare over the surface, or missing angles all lower it.
 6. Write `data/grades.json` (format at the top of `scanner/graded.py`), then run
@@ -34,11 +36,24 @@ buy list and writes Steven's final list. Steven reads it in chat by asking "what
 
 Do not message Steven. His Morning brief is his only daily message.
 
+## Price and shipping
+
+The all-in price must use the real shipping. The scanner asks eBay for shipping to Queen Creek, AZ
+(85142). If a listing's shipping still shows as unknown, open the listing in the browser and read the
+shipping line (or "See details" for the ZIP); if it still can't be found, the message quotes one
+"shipped" total.
+
+## The message
+
+There is exactly one message, built by `scanner.queue.offer_message`. Never write a message by hand.
+Only three things change: the card name, the price (item price plus shipping, one shipped total, or
+"with the free shipping"), and which of the 10 photos to ask for (none if the listing has them all).
+
 ## "What you got today" (in chat)
 
 Read `reports/graded_latest.md` from this repo and give Steven, best first:
 - BUY: card, chance of a 9, what the photos show, all-in price and % of market, link.
 - LOOK: same, flagged as his call.
-- ASK and OFFER: same, plus the ready-to-send message.
+- ASK and OFFER: same, plus the ready-to-send message, copied exactly from graded_latest.md.
 Skip PASS unless he asks. Before Steven acts on one, re-open the listing to make sure it's still up
 and the price hasn't changed. Only send a message, make an offer, or buy after he says which ones.

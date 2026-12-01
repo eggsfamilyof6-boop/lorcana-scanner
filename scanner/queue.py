@@ -110,7 +110,12 @@ def offer_message(r, missing_photos=None):
     card = r["card"].split(" - ")[0]
     buying = r.get("action") == "buy" or r.get("offer") is None
     # already at or under the line: the price we'll pay is the asking price
-    offer = math.floor(r["price"]) if buying and float(r["price"]).is_integer() else (r["price"] if buying else r["offer"])
+    if buying:
+        line = offer_for(r["market"], r.get("ship") or 0) if r.get("market") else r["price"]
+        offer = min(r["price"], line)
+        offer = int(offer) if float(offer).is_integer() else offer
+    else:
+        offer = r["offer"]
     ship = r.get("ship") or 0
     key = sum(ord(c) for c in str(r.get("id", card)))
     if not r.get("ship_known", True):
@@ -127,10 +132,8 @@ def offer_message(r, missing_photos=None):
     a = "an" if card[:1].upper() in "AEIOU" else "a"
     fmt = lambda v: f"{v:.2f}" if isinstance(v, float) and not float(v).is_integer() else f"{int(v)}"
     price = price.replace(f"${offer}", f"${fmt(offer)}")
-    ask = _photo_ask(missing).replace(" If so, could you", " Could you")
-    close = (f" If everything looks good in the pictures, I'll buy it right away at {price}. Appreciate it!"
-             if ask else f" I'll buy it right away at {price}. Appreciate it!")
-    if buying:
-        return f"Hi! I've been looking for {a} {card} and yours looks great.{ask}{close}"
+    ask = _photo_ask(missing)                      # "" when the listing already shows all 10
+    close = (" If we can agree on a price and the pictures look good, I'll buy it right away."
+             if ask else " If we can agree on a price, I'll buy it right away.")
     return (f"Hi! I've been looking for {a} {card} and yours looks great. Would you be open to {price}? "
-            f"That's about what I can do right now.{ask} If everything looks good in the pictures, I'll buy it right away. Appreciate it!")
+            f"That's about what I can do right now.{ask}{close} Appreciate it!")

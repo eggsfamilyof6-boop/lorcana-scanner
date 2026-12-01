@@ -6,6 +6,8 @@ import time
 import urllib.parse
 import urllib.request
 
+SHIP_TO_ZIP = "85142"  # Queen Creek, AZ
+
 TOKEN_URL = "https://api.ebay.com/identity/v1/oauth2/token"
 SEARCH_URL = "https://api.ebay.com/buy/browse/v1/item_summary/search"
 ITEM_URL = "https://api.ebay.com/buy/browse/v1/item/"
@@ -38,7 +40,9 @@ class Ebay:
     def _get(self, url):
         req = urllib.request.Request(url, headers={
             "Authorization": f"Bearer {self._get_token()}",
-            "X-EBAY-C-MARKETPLACE-ID": "EBAY_US"})
+            "X-EBAY-C-MARKETPLACE-ID": "EBAY_US",
+            # quote shipping to Steven's area so calculated shipping comes back as a real number
+            "X-EBAY-C-ENDUSERCTX": "contextualLocation=country%3DUS%2Czip%3D" + SHIP_TO_ZIP})
         for attempt in range(3):
             try:
                 with urllib.request.urlopen(req, timeout=30) as r:
