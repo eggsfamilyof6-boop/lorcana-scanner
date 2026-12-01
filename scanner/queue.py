@@ -65,9 +65,45 @@ def build_queue(matched, seen):
     return picked, len(rows)
 
 
-def offer_message(r, needs_photos=True):
-    """Steven's message to sellers. Same wording every time; the price is quoted either as one
-    shipped total or as item price plus shipping (alternating by listing), so it reads like he typed it."""
+# The 10 photos we want for every card: front and back out of the sleeve, plus all 8 corners.
+PHOTOS = ["front", "back",
+          "front top-left corner", "front top-right corner", "front bottom-left corner", "front bottom-right corner",
+          "back top-left corner", "back top-right corner", "back bottom-left corner", "back bottom-right corner"]
+
+
+def _photo_ask(missing):
+    """Turn the list of photos the listing doesn't already show into one natural sentence."""
+    if not missing:
+        return ""
+    missing = [m for m in PHOTOS if m in missing]           # keep a sensible order
+    whole = [m for m in missing if "corner" not in m]
+    front_c = [m for m in missing if m.startswith("front ") and "corner" in m]
+    back_c = [m for m in missing if m.startswith("back ") and "corner" in m]
+    parts = []
+    if whole:
+        parts.append(" and ".join(whole))
+    if len(front_c) + len(back_c) == 8:
+        parts.append("close-ups of all 8 corners")
+    else:
+        for side, c in (("front", front_c), ("back", back_c)):
+            if len(c) == 4:
+                parts.append(f"close-ups of all 4 {side} corners")
+            elif c:
+                names = [m.replace(f"{side} ", "").replace(" corner", "") for m in c]
+                label = "corner" if len(names) == 1 else "corners"
+                parts.append(f"a close-up of the {side} " + " and ".join(names) + f" {label}")
+    if len(parts) > 1:
+        wanted = ", ".join(parts[:-1]) + " and " + parts[-1]
+    else:
+        wanted = parts[0]
+    return f" If so, could you send {wanted}, out of the sleeve?"
+
+
+def offer_message(r, missing_photos=None):
+    """Steven's one message for every seller. What changes each time: the card name, the price
+    (one shipped total, or item price plus his shipping, or with free shipping), and which of the
+    10 photos the listing doesn't already show. The photo check in chat fills in missing_photos;
+    until then it asks for all 10."""
     card = r["card"].split(" - ")[0]
     offer = r["offer"]
     ship = r.get("ship") or 0
@@ -77,11 +113,9 @@ def offer_message(r, needs_photos=True):
     elif key % 2:
         price = f"${offer + math.ceil(ship)} shipped"
     else:
-        price = f"${offer} plus shipping"
-    # Only ask for photos when the listing doesn't already show the card out of the sleeve, front and
-    # back, with the corners visible. That call is made when the photos are checked in chat.
-    needs_photos = r.get("needs_photos", needs_photos)
-    ask = (" If so, could you send a few pics out of the sleeve of the front and back, plus close-ups "
-           "of all 8 corners?" if needs_photos else "")
-    return (f"Hi! I've been looking for a {card} and yours looks nice. Would you be open to {price}? "
-            f"That's about what I can do right now and I'd pay quickly.{ask} Appreciate it!")
+        price = f"${offer} plus ${ship:.2f} shipping"
+    missing = r.get("missing_photos", missing_photos)
+    if missing is None:
+        missing = PHOTOS
+    return (f"Hi! I've been looking for a {card} and yours looks great. Would you be open to {price}? "
+            f"That's about what I can do right now and I'd pay right away.{_photo_ask(missing)} Appreciate it!")
