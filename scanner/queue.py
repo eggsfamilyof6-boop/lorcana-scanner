@@ -27,7 +27,7 @@ def all_in(price, ship, tax=None):
 
 
 def offer_for(market, ship, tax=None):
-    """Item price to offer so price + shipping + tax lands at 85% of market (rounded down to the dollar)."""
+    """Item price to offer so price + shipping + tax lands at the target % of market (rounded down to the dollar)."""
     tax = QUEUE["tax_rate"] if tax is None else tax
     return math.floor(market * QUEUE["target_pct"] / (1 + tax) - ship)
 
@@ -66,9 +66,24 @@ def build_queue(matched, seen):
 
 
 def offer_message(r):
-    # one friendly template for every seller; only the card name and price change
+    """Friendly note to the seller. Several wordings, some quoting the item price "plus shipping" and
+    some quoting one shipped total, so messages don't read like a copy-paste. The same listing always
+    gets the same wording (picked from its item id)."""
     card = r["card"].split(" - ")[0]
-    return (f"Hey! I really like your {card}, it's just a little over what I can spend right now. "
-            f"If you're able to come down a bit, I'd happily do ${r['offer']} plus shipping and pay right away. "
-            f"If that works, could you send a couple close-ups out of the sleeve (front, back and the corners)? "
-            f"Just want to make sure of the condition before I buy. Thanks either way, appreciate it!")
+    offer = r["offer"]
+    ship = r.get("ship") or 0
+    shipped = offer + math.ceil(ship)          # same money, quoted as one number
+    plus = f"${offer} plus shipping"
+    total = f"${shipped} shipped" if ship else f"${offer} (free shipping)"
+    photos_a = "could you send a couple close-ups out of the sleeve (front, back and the corners)?"
+    photos_b = "would you mind snapping a few close-ups without the sleeve, front, back and corners?"
+    photos_c = "could I get a few quick pics out of the sleeve? Front, back and corners is perfect."
+    variants = [
+        f"Hey! I really like your {card}, it's just a little over what I can spend right now. If you're able to come down a bit, I'd happily do {plus} and pay right away. If that works, {photos_a} Just want to make sure of the condition before I buy. Thanks either way, appreciate it!",
+        f"Hi there! Love this {card}. It's a bit above my budget at the moment, but I could do {total} and pay today. If that's an option, {photos_b} Just want to check the condition. Thanks so much!",
+        f"Hey, great looking {card}! It's just a touch more than I can swing right now. Any chance you'd take {plus}? I'd pay right away. And if that works, {photos_c} Thanks either way!",
+        f"Hi! I've been looking for a {card} and yours looks nice. Would you be open to {total}? That's about what I can do right now and I'd pay quickly. If so, {photos_a} Appreciate it!",
+        f"Hey! Really like this {card}. It's a little over what I'd planned to spend, but I could do {total} if you're able to come down. If that works, {photos_b} Thanks, have a good one!",
+    ]
+    key = sum(ord(c) for c in str(r.get("id", card)))
+    return variants[key % len(variants)]
