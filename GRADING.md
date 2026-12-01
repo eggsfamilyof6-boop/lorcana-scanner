@@ -23,10 +23,11 @@ buy list and writes Steven's final list. Steven reads it in chat by asking "what
    front bottom-right, back top-left, back top-right, back bottom-left, back bottom-right).
    - A card lying on a dark backer card or a stand is OUT of the sleeve.
    - A card in a penny sleeve, toploader, or case is NOT out of the sleeve.
-   - A corner counts ONLY if the listing has a close-up photo of that corner. A full shot of the front
-     or back, however sharp, counts for "front" or "back" but never for its corners.
-   - Count exactly. In data/grades.json list every photo the listing has; anything not listed gets
-     asked for. Never skip the photo request because the card "looks fine".
+   - A corner counts if there's a close-up of it, OR if a sharp, high-resolution full shot of that side
+     (out of the sleeve, no glare on the corners) shows it clearly enough to judge. A small, blurry,
+     angled or glare-covered shot does not count for its corners.
+   - Count exactly. In data/grades.json list every photo the listing covers; anything not listed gets
+     asked for. If the listing covers all 10, the message asks for no photos and doesn't mention them.
 5. Give each listing a chance of PSA 9 or better (0 to 1). Be honest and conservative: a seller's
    "LP" label, glare over the surface, or missing angles all lower it.
 6. Write `data/grades.json` (format at the top of `scanner/graded.py`), then run
