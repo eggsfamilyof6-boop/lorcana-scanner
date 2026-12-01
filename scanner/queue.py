@@ -117,7 +117,7 @@ def offer_message(r, missing_photos=None):
     elif key % 2:
         price = f"${offer + math.ceil(ship)} shipped"
     else:
-        price = f"${offer} plus ${ship:.2f} shipping"
+        price = f"${offer} plus ${ship:.2f}".replace(".00", "") + " shipping"
     missing = r.get("missing_photos", missing_photos)
     if missing is None:
         missing = PHOTOS
@@ -129,4 +129,4 @@ def offer_message(r, missing_photos=None):
     if buying:
         return f"Hi! I've been looking for {a} {card} and yours looks great.{ask}{close}"
     return (f"Hi! I've been looking for {a} {card} and yours looks great. Would you be open to {price}? "
-            f"That's about what I can do right now.{ask}{close}")
+            f"That's about what I can do right now.{ask} I'd pay right away if the pictures look good. Appreciate it!")
