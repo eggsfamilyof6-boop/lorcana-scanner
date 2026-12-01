@@ -124,8 +124,9 @@ def offer_message(r, missing_photos=None):
     a = "an" if card[:1].upper() in "AEIOU" else "a"
     fmt = lambda v: f"{v:.2f}" if isinstance(v, float) and not float(v).is_integer() else f"{int(v)}"
     price = price.replace(f"${offer}", f"${fmt(offer)}")
+    ask = _photo_ask(missing).replace(" If so, could you", " Could you")
+    close = f" I'd pay {price} right away if the pictures look good. Appreciate it!"
     if buying:
-        return (f"Hi! I've been looking for {a} {card} and yours looks great. I'd pay {price} right away."
-                f"{_photo_ask(missing).replace(' If so,', ' Before I buy,')} Appreciate it!")
+        return f"Hi! I've been looking for {a} {card} and yours looks great.{ask}{close}"
     return (f"Hi! I've been looking for {a} {card} and yours looks great. Would you be open to {price}? "
-            f"That's about what I can do right now and I'd pay right away.{_photo_ask(missing)} Appreciate it!")
+            f"That's about what I can do right now.{ask}{close}")
