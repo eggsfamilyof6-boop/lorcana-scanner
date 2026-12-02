@@ -18,7 +18,7 @@ QUEUE = dict(
     min_photos=0,         # never skip for few photos: the message asks for what's missing
     size=25,              # listings photo-graded each morning
     max_market=200,       # Steven's cap: cards worth up to $200
-    grading_cost=25,      # rough PSA cost per card for the PSA 9 check
+    grading_cost=40,      # PSA grading per card (Steven, Dec 1 2026)
     tax_rate=0.09,        # Steven's eBay sales tax rate; all-in = (price + shipping) * (1 + tax)
 )
 

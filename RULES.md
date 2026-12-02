@@ -22,8 +22,8 @@ changing it here and in the code at the same time.
 9. **Over the line: offer** the price that brings the all-in to 90% of market.
 10. **Skip listings asking more than 130% of market** (an offer of 70% of their price won't happen).
 11. **Max $200 market value per card.**
-12. **A PSA 9 has to cover the cost:** PSA 9 value at least the all-in price (at our offer) + about $25
-    grading. A PSA 10 is only a bonus. If there's no PSA 9 sales data for a card, it stays on the list.
+12. **A PSA 9 has to cover the cost:** PSA 9 value at least the all-in price (at our offer) + $40
+    grading (PSA, $40 a card; any upcharge on a 10 is fine). A PSA 10 is only a bonus. If there's no PSA 9 sales data for a card, it stays on the list.
 
 ## Seller
 13. **Seller feedback: at least 95% positive and at least 5 ratings.** (Steven, Dec 1, 2026)
