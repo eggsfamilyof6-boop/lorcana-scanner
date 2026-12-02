@@ -1,0 +1,44 @@
+name: listing-photos
+
+# Downloads every full-size photo of one eBay listing to the "listing-photos" branch,
+# so Claude can grade a listing Steven sends in chat. Replaced on each run (keeps the repo small).
+on:
+  workflow_dispatch:
+    inputs:
+      item:
+        description: "eBay item number"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Download photos
+        env:
+          ITEM: ${{ inputs.item }}
+        run: |
+          case "$ITEM" in (*[!0-9]*|'') echo "item must be digits"; exit 1;; esac
+          mkdir -p out && cd out
+          curl -sSL -A "Mozilla/5.0" "https://www.ebay.com/itm/$ITEM" -o page.html
+          # the listing's own gallery: image ids that appear at the 1600px size
+          grep -oE 'https://i\.ebayimg\.com/images/g/[A-Za-z0-9~_-]+/s-l1600\.(jpg|webp|png)' page.html \
+            | sed -E 's#/s-l1600\.(webp|png)#/s-l1600.jpg#' | awk '!seen[$0]++' > urls.txt
+          n=0
+          while read -r u; do n=$((n+1)); curl -sSL "$u" -o "$(printf '%02d' $n).jpg"; done < urls.txt
+          rm page.html
+          echo "$ITEM" > item.txt
+          ls -la
+      - name: Publish to listing-photos branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd out
+          git init -q -b listing-photos
+          git config user.name "lorcana-scanner"
+          git config user.email "actions@users.noreply.github.com"
+          git add . && git commit -qm "photos for ${{ inputs.item }}"
+          git push -fq "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" listing-photos
