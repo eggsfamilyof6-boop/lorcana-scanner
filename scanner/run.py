@@ -212,6 +212,29 @@ def write_report(deals, bundle_list, items_scanned, calls, mode, sellers=(), mov
         indent=1, default=str))
 
 
+def watch_report(matched):
+    """Every watchlist card a watched seller has listed, with the total for buying them together."""
+    watched = json.loads((DATA / "watch_sellers.json").read_text())
+    md = ["# Watched sellers", ""]
+    for w in watched:
+        rows = [(s, c) for s, c, kind in matched if kind == "raw" and s["seller"].lower() == w["seller"].lower()
+                and " - " in c["card"]]
+        rows.sort(key=lambda sc: sc[1].get("market") or 0, reverse=True)
+        md.append(f"## {w['name']} ({w['seller']}): {len(rows)} watchlist characters listed")
+        md.append(f"Why we watch: {w['why']}")
+        total = mkt = 0.0
+        for s, c in rows:
+            total += s["price"] or 0
+            mkt += c.get("market") or 0
+            md.append(f"- {c['card']} ({c['rarity']}) - ${s['price']:,.2f}, market ${c.get('market') or 0:,.2f}, "
+                      f"PSA 9 ${c.get('psa9') or 0:,.0f} - {s['url']}")
+        if rows:
+            md.append(f"Together: ${total:,.2f} asking vs ${mkt:,.2f} market ({round(total * 1.09 / mkt * 100) if mkt else 0}% "
+                      f"with tax, before their combined shipping).")
+        md.append("")
+    (ROOT / "reports" / "watched_sellers.md").write_text("\n".join(md) + "\n")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true")
@@ -238,6 +261,13 @@ def main(argv=None):
             queries += list(card_queries(watchlist))
             mode = "full"
         items = collect(ebay, queries, a.per_query if not a.full else 200)
+        if a.full:   # sellers Steven is watching: pull everything Lorcana they have
+            for w in json.loads((DATA / "watch_sellers.json").read_text()):
+                try:
+                    items += list(ebay.search("lorcana", max_items=1000, filters=[f"sellers:{{{w['seller']}}}"]))
+                except Exception as e:
+                    print(f"watched seller {w['seller']} failed: {e}", file=sys.stderr)
+            items = list({i["itemId"]: i for i in items}.values())
     matched, deals = find_deals(items, watchlist)
     copies = {}
     for s, card, kind in matched:
@@ -261,6 +291,7 @@ def main(argv=None):
               and abs(c["market"] / c["prev_market"] - 1) >= 0.20]
     write_report(deals, bundles(matched), len(items), ebay.calls, mode, seller_board(matched), movers)
     print((REPORTS / "deals_latest.md").read_text())
+    watch_report(matched)
     if a.seller:
         # also list every watchlist card this seller has, deal or not
         lines = [f"\n## Everything from {a.seller} on your watchlist ({len(matched)})"]

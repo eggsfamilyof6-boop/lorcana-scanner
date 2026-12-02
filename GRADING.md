@@ -57,5 +57,6 @@ Read `reports/graded_latest.md` from this repo and give Steven, best first:
 - BUY: card, chance of a 9, what the photos show, all-in price and % of market, link.
 - LOOK: same, flagged as his call.
 - ASK and OFFER: same, plus the ready-to-send message, copied exactly from graded_latest.md.
-Skip PASS unless he asks. Before Steven acts on one, re-open the listing to make sure it's still up
+Skip PASS unless he asks. Also check reports/watched_sellers.md and tell him if a watched seller
+has listed something new (e.g. a 3rd Enchanted at First Born Collectibles). Before Steven acts on one, re-open the listing to make sure it's still up
 and the price hasn't changed. Only send a message, make an offer, or buy after he says which ones.
