@@ -53,17 +53,7 @@ def refresh(watchlist, prices=None):
     main, promo = _index(prices)
     changed = 0
     for c in watchlist:
-        head = c["set"].split(" - ")[0]
-        if not head.isdigit() or not c.get("number"):
-            continue
-        s, num = int(head), c["number"].lstrip("0")
-        if c["rarity"].startswith("Promo"):
-            code = promo_code(c["rarity"])
-            pr = promo.get((s, code, num), {})
-            new = max(pr.values()) if pr else None
-        else:
-            pr = main.get((s, num), {})
-            new = pr.get("Holofoil") or pr.get("foil") or pr.get("Normal")
+        new = card_price(c, main, promo)
         if new and new != c.get("market"):
             c["prev_market"] = c.get("market")
             c["market"] = round(new, 2)
@@ -71,3 +61,16 @@ def refresh(watchlist, prices=None):
             c["priced_on"] = date.today().isoformat()
             changed += 1
     return changed
+
+
+def card_price(c, main, promo):
+    """Today's TCGplayer market price for one watchlist card, or None."""
+    head = c["set"].split(" - ")[0]
+    if not head.isdigit() or not c.get("number"):
+        return None
+    s, num = int(head), c["number"].lstrip("0")
+    if c["rarity"].startswith("Promo"):
+        pr = promo.get((s, promo_code(c["rarity"]), num), {})
+        return max(pr.values()) if pr else None
+    pr = main.get((s, num), {})
+    return pr.get("Holofoil") or pr.get("foil") or pr.get("Normal")

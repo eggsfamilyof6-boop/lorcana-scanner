@@ -26,6 +26,12 @@ Each run also: refreshes every card's value from a daily TCGplayer price file, r
 reasons to grow - classic character, upcoming Disney movie, Iconic/Illustrious, limited promo, older set - with only a small PSA 10 bonus, minus red flags), flags possible fakes (too-cheap Buy It Nows, new sellers, one seller
 with many copies of the same Enchanted), lists sellers with 3+ watchlist cards ("Sellers worth knowing"), and notes 20%+ price moves.
 
+## Market tracker
+`scanner/market.py` runs before the 4:17 AM scan (even without eBay keys) and writes `reports/market_latest.md` for the Morning brief:
+- **Watchlist index**: the median % change of every priced watchlist card over 7 and 30 days, with how many went up vs down.
+- **Booster boxes**: each set's booster box TCGplayer market price (from tcgcsv.com), week and month change, and how far it is under its 90-day high. **DIP** = 10%+ under the 90-day high (`DIP_PCT`).
+Daily prices are kept in `data/price_history.json` (400 days). Past days can be filled once from clegault/lorcana-json's git history: Actions -> scan -> Run workflow -> tick "backfill".
+
 ## How it runs
 - `.github/workflows/scan.yml` runs on GitHub Actions: a full scan at 4:17 AM Arizona time (one search per watchlist card), and broad scans at 11:17 AM, 5:17 PM and 10:17 PM.
 - Results go to `reports/deals_latest.md` and `.json`, with listing photos in `reports/photos/` for the Morning brief to grade.

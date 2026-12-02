@@ -146,3 +146,19 @@ def test_queue_rules():
     assert build_queue([(s, song, "raw")], {})[0] == []
     ok = dict(c, psa9=c["market"] * 3)
     assert len(build_queue([(s, ok, "raw")], {})[0]) == 1
+
+
+def test_market_index_and_box_dip():
+    from datetime import date, timedelta
+    from scanner import market
+    today = date(2026, 12, 2)
+    cards = [{"card": f"Card {i} - X", "rarity": "Enchanted", "set": "9 - Fabled", "number": str(i)} for i in range(3)]
+    hist = {"cards": {}, "boxes": {}}
+    for i, (old, new) in enumerate([(100, 110), (100, 90), (100, 105)]):
+        hist["cards"][market.card_key(cards[i])] = {(today - timedelta(days=7)).isoformat(): old, today.isoformat(): new}
+    hist["boxes"]["14"] = {(today - timedelta(days=40)).isoformat(): 200, (today - timedelta(days=7)).isoformat(): 180,
+                           today.isoformat(): 170}
+    idx = market.index(hist, cards, today)
+    assert round(idx[7]["median"], 3) == 0.05 and idx[7]["up"] == 2 and idx[7]["down"] == 1
+    row = market.box_rows(hist, {}, today)[0]
+    assert row["name"] == "Hyperia City" and row["dip"] and round(row["d7"], 3) == -0.056

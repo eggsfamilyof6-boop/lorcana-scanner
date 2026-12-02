@@ -16,6 +16,10 @@ on:
         description: "Full scan (one search per watchlist card)"
         type: boolean
         default: false
+      backfill:
+        description: "Market tracker: fill past days of card and booster box prices (one-time)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,6 +37,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Market tracker (watchlist index + booster box prices, for the Morning brief)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 11 * * *'
+        env:
+          BACKFILL: ${{ inputs.backfill }}
+        run: |
+          if [ "$BACKFILL" = "true" ]; then
+            git clone -q --filter=blob:none --no-checkout https://github.com/clegault/lorcana-json /tmp/lorcana-json
+            python -m scanner.market --backfill /tmp/lorcana-json
+          else python -m scanner.market; fi
       - name: Run scanner
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
@@ -45,10 +58,11 @@ jobs:
           elif [ "$FULL" = "true" ] || [ "$SCHEDULE" = "17 11 * * *" ]; then python -m scanner.run --full
           else python -m scanner.run; fi
       - name: Save report
+        if: always()
         run: |
           git config user.name "lorcana-scanner"
           git config user.email "actions@users.noreply.github.com"
-          git add reports data/seen.json data/watchlist.json
+          git add reports data/seen.json data/watchlist.json data/price_history.json data/sealed_map.json 2>/dev/null || git add reports data/seen.json data/watchlist.json
           git commit -m "scan $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
           git pull --rebase
           git push
