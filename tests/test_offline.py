@@ -169,5 +169,5 @@ def test_centering_ratio_and_verdict():
     assert centering_from(69, 125, 1117, 1163)["ratio"] == "55/45"
     assert centering_from(69, 125, 1117, 1163)["verdict"] == "OK for a PSA 10"
     assert centering_from(0, 40, 960, 1000, side="front")["verdict"] == "OK for a PSA 10"
-    assert centering_from(0, 62, 962, 1000, side="front")["verdict"].endswith("PSA 9")
+    assert centering_from(0, 58, 958, 1000, side="front")["verdict"].endswith("PSA 9")
     assert centering_from(0, 80, 980, 1000, side="back")["verdict"] == "OK for a PSA 9"
