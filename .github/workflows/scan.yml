@@ -3,7 +3,7 @@ name: scan
 on:
   schedule:
     # times are UTC; Arizona is UTC-7 all year
-    - cron: "17 11 * * *"   # 4:17 AM AZ - full scan (every watchlist card), ready for the 5:51 AM brief
+    - cron: "17 9 * * *"    # 2:17 AM AZ - full scan (every watchlist card), ready for the 5:51 AM brief
     - cron: "17 18 * * *"   # 11:17 AM AZ - broad scan
     - cron: "17 0 * * *"    # 5:17 PM AZ - broad scan
     - cron: "17 5 * * *"    # 10:17 PM AZ - broad scan
