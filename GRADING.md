@@ -12,6 +12,13 @@ buy list and writes Steven's final list. Steven reads it in chat by asking "what
    If not, stop: there's nothing new to grade.
 3. For every listing in `queue`, open every photo (Read tool) and grade it like a PSA grader:
    - Centering front and back. PSA 9 needs about 60/40 or better; a 10 about 55/45 front, 75/25 back.
+     Measure it, don't eyeball it, with `scanner/centering.py` (`pip install opencv-python-headless`):
+     `--grid` to find rows/columns, `--strip-y ROW --range A,B --out f.jpg` (or `--strip-x`) for a
+     magnified strip with a 1 px ruler, then `--ratio EDGE,PRINT_START,PRINT_END,EDGE --side front|back`.
+     Front (full-art, no border): measure left/right along the bottom text row (card edge -> artist pen
+     icon, "Disney Lorcana" text end -> card edge); top/bottom can't be measured on a full-art front.
+     Back: card edge -> gold frame line on all 4 sides, away from the corner ornaments and center notches.
+     If a photo is angled, sleeved or blurry at the edges, say centering is unmeasured rather than guess.
    - All 8 corners (4 front, 4 back): rounding, whitening, dings.
    - All 4 edges: whitening, chipping.
    - Surface: scratches, print lines, dents, dimples, foil scuffs. Look hardest at the front foil.

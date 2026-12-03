@@ -162,3 +162,12 @@ def test_market_index_and_box_dip():
     assert round(idx[7]["median"], 3) == 0.05 and idx[7]["up"] == 2 and idx[7]["down"] == 1
     row = market.box_rows(hist, {}, today)[0]
     assert row["name"] == "Hyperia City" and row["dip"] and round(row["d7"], 3) == -0.056
+
+
+def test_centering_ratio_and_verdict():
+    from scanner.centering import centering_from
+    assert centering_from(69, 125, 1117, 1163)["ratio"] == "55/45"
+    assert centering_from(69, 125, 1117, 1163)["verdict"] == "OK for a PSA 10"
+    assert centering_from(0, 40, 960, 1000, side="front")["verdict"] == "OK for a PSA 10"
+    assert centering_from(0, 62, 962, 1000, side="front")["verdict"].endswith("PSA 9")
+    assert centering_from(0, 80, 980, 1000, side="back")["verdict"] == "OK for a PSA 9"
