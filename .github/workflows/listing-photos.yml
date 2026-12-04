@@ -11,6 +11,9 @@ on:
       images:
         description: "Optional: eBay photo ids (space-separated) if the page can't be read"
         required: false
+      batch:
+        description: "Optional: several listings at once, 'ITEM:id id id;ITEM:id id' (saved as ITEM/NN.jpg)"
+        required: false
 
 permissions:
   contents: write
@@ -24,7 +27,22 @@ jobs:
         env:
           ITEM: ${{ inputs.item }}
           IMAGES: ${{ inputs.images }}
+          BATCH: ${{ inputs.batch }}
         run: |
+          if [ -n "$BATCH" ]; then
+            mkdir -p out && cd out
+            echo "$BATCH" | tr ';' '\n' | while IFS=: read -r it ids; do
+              case "$it" in (*[!0-9]*|'') echo "bad item $it"; exit 1;; esac
+              mkdir -p "$it"; n=0
+              for id in $ids; do
+                case "$id" in (*[!A-Za-z0-9~_-]*) echo "bad image id"; exit 1;; esac
+                n=$((n+1)); curl -sSL "https://i.ebayimg.com/images/g/$id/s-l1600.jpg" -o "$it/$(printf '%02d' $n).jpg"
+              done
+              echo "$it: $n photos"
+            done
+            echo "batch" > item.txt
+            exit 0
+          fi
           case "$ITEM" in (*[!0-9]*|'') echo "item must be digits"; exit 1;; esac
           mkdir -p out && cd out
           if [ -n "$IMAGES" ]; then
