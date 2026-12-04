@@ -86,7 +86,7 @@ def report(a):
         f"Listed {money(a.price)}" + (f" + {money(a.ship)} ship" if a.ship else " shipped")
         + f" = **{money(cost)} all-in** with tax.",
         "",
-        f"**PSA odds:** 10: **{p10:.0%}** · 9: **{p9:.0%}** · 8 or lower: **{p8:.0%}**"
+        f"**PSA 9 or better: {p10 + p9:.0%}** (10: {p10:.0%} · exactly 9: {p9:.0%} · 8 or lower: {p8:.0%})"
         + (f"  (this card grades a 10 about {gem:.0%} of the time overall)" if gem else ""),
     ]
     if a.front or a.back:
@@ -100,8 +100,8 @@ def report(a):
         lines.append(f"**Not fixable:** {a.not_fixable}")
     if fix:
         f8 = max(0.0, 1 - a.fix_p10 - a.fix_p9)
-        lines.append(f"**PSA odds after you clean & press it:** 10: **{a.fix_p10:.0%}** · 9: **{a.fix_p9:.0%}**"
-                     f" · 8 or lower: **{f8:.0%}**")
+        lines.append(f"**After you clean & press it: 9 or better {a.fix_p10 + a.fix_p9:.0%}**"
+                     f" (10: {a.fix_p10:.0%} · exactly 9: {a.fix_p9:.0%} · 8 or lower: {f8:.0%})")
     lines += [
         "",
         f"**What it's worth:** raw {money(raw)} · PSA 8 ~{money(psa8)} · PSA 9 {money(psa9)} · PSA 10 {money(psa10)}",
