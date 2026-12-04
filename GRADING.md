@@ -36,6 +36,9 @@ buy list and writes Steven's final list. Steven reads it in chat by asking "what
      angled or glare-covered shot does not count for its corners.
    - Count exactly. In data/grades.json list every photo the listing covers; anything not listed gets
      asked for. If the listing covers all 10, the message asks for no photos and doesn't mention them.
+   - Sort every flaw into fixable (dirt, haze, fingerprints, curl/warp, small dents, a light bend;
+     Steven cleans and presses cards, never recolors or trims) and not fixable (whitening, chips, sharp
+     creases, off-centering). Cards whose only flaws are fixable are Steven's best buys.
 5. Give each listing a chance of PSA 9 or better (0 to 1). Be honest and conservative: a seller's
    "LP" label, glare over the surface, or missing angles all lower it.
 6. Write `data/grades.json` (format at the top of `scanner/graded.py`), then run

@@ -10,6 +10,10 @@ what each grade would be worth, the expected value, the most he should pay, and 
       --item 147651533328 --seller jessbrrr --notes "8 clean corners; surface unseen (no angled light)"
 
 Odds: --p10 is the chance of a PSA 10, --p9 of exactly a 9; the rest is "8 or lower".
+Steven cleans and presses cards (no recoloring, no trimming). Split the flaws into --fixable (dirt, haze,
+fingerprints, curl/warp, small dents, a light bend) and --not-fixable (whitening, chips, sharp creases,
+off-centering), and give --fix-p10/--fix-p9: the odds after cleaning and pressing. The max price stays on
+the as-is odds; the after-fix numbers show the upside.
 Prices come from data/watchlist.json (TCGplayer market, eBay raw, PSA 9, PSA 10); override any with
 --market/--psa9/--psa10/--psa8. A PSA 8 price, when not given, is estimated (see PSA8_OF_RAW).
 
@@ -56,6 +60,9 @@ def report(a):
     p8 = max(0.0, 1 - p10 - p9)
     if p10 + p9 > 1.0001:
         sys.exit("--p10 + --p9 can't be over 1")
+    fix = a.fix_p10 is not None and a.fix_p9 is not None
+    if fix and a.fix_p10 + a.fix_p9 > 1.0001:
+        sys.exit("--fix-p10 + --fix-p9 can't be over 1")
 
     tax, grading = QUEUE["tax_rate"], QUEUE["grading_cost"]
     cost = all_in(a.price, a.ship)                  # what Steven pays, tax included
@@ -87,6 +94,14 @@ def report(a):
             f"front {a.front}" if a.front else "", f"back {a.back}" if a.back else "") if x))
     if a.notes:
         lines.append(f"**Condition:** {a.notes}")
+    if a.fixable:
+        lines.append(f"**Fixable (clean/press):** {a.fixable}")
+    if a.not_fixable:
+        lines.append(f"**Not fixable:** {a.not_fixable}")
+    if fix:
+        f8 = max(0.0, 1 - a.fix_p10 - a.fix_p9)
+        lines.append(f"**PSA odds after you clean & press it:** 10: **{a.fix_p10:.0%}** · 9: **{a.fix_p9:.0%}**"
+                     f" · 8 or lower: **{f8:.0%}**")
     lines += [
         "",
         f"**What it's worth:** raw {money(raw)} · PSA 8 ~{money(psa8)} · PSA 9 {money(psa9)} · PSA 10 {money(psa10)}",
@@ -105,6 +120,13 @@ def report(a):
         ev_at = ev - at
         lines.append(f"At {money(max_offer)} the expected result is {'+' if ev_at >= 0 else '-'}{money(abs(ev_at))}; "
                      f"a 9 would {'gain' if psa9 >= at else 'lose'} {money(abs(psa9 - at))}.")
+    if fix:
+        f8 = max(0.0, 1 - a.fix_p10 - a.fix_p9)
+        ev_fix = a.fix_p10 * psa10 + a.fix_p9 * psa9 + f8 * psa8
+        be_fix = (ev_fix - grading) / (1 + tax) - a.ship
+        lines.append(f"**If you clean & press it:** expected {'+' if ev_fix - cost_graded >= 0 else '-'}"
+                     f"{money(abs(ev_fix - cost_graded))} at the listed price; break-even rises to "
+                     f"{money(max(0, be_fix))}. The upside if the fix works, not counted in the max price.")
     text = "\n".join(lines)
 
     if not a.no_log:
@@ -113,9 +135,10 @@ def report(a):
             w = csv.writer(f)
             if new:
                 w.writerow(["date", "item", "seller", "card", "price", "ship", "p10", "p9", "p8",
-                            "front", "back", "max_offer", "call", "bought", "psa_grade"])
+                            "front", "back", "max_offer", "call", "bought", "psa_grade", "fix_p10", "fix_p9"])
             w.writerow([date.today().isoformat(), a.item or "", a.seller or "", name, a.price, a.ship,
-                        p10, p9, round(p8, 2), a.front or "", a.back or "", max_offer, verdict, "", ""])
+                        p10, p9, round(p8, 2), a.front or "", a.back or "", max_offer, verdict, "", "",
+                        a.fix_p10 if fix else "", a.fix_p9 if fix else ""])
     return text
 
 
@@ -128,6 +151,8 @@ def main(argv=None):
     ap.add_argument("--p10", type=float, required=True)
     ap.add_argument("--p9", type=float, required=True)
     ap.add_argument("--front"); ap.add_argument("--back"); ap.add_argument("--notes")
+    ap.add_argument("--fixable"); ap.add_argument("--not-fixable")
+    ap.add_argument("--fix-p10", type=float); ap.add_argument("--fix-p9", type=float)
     ap.add_argument("--item"); ap.add_argument("--seller")
     ap.add_argument("--market", type=float); ap.add_argument("--psa8", type=float)
     ap.add_argument("--psa9", type=float); ap.add_argument("--psa10", type=float)
