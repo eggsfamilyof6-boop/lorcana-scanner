@@ -1,9 +1,9 @@
 # Lorcana market - Mon Dec 7, 2026
 
 ## Watchlist index
-**Lorcana index: ▼0.8% this week, ▼4.9% this month** (289 watchlist cards; 25 up, 125 down this week)
+**Lorcana index: ▼0.8% this week, ▼5.4% this month** (227 watchlist cards; 18 up, 102 down this week)
 
-Biggest moves this week: A Whole New World (Promo - Challenge prize (C1)) ▲17.8%; Belle's House - Maurice's Workshop (Enchanted) ▲4.9%; Pocahontas - Peacekeeper (Iconic) ▲4.8%; Ursula - Deceiver (Promo - D23 event) ▼33.3%; Mr. Incredible - Taking Out the Trash (Promo - D23 event) ▼30.5%; Cinderella - Stouthearted (Promo - D23 event) ▼16.9%
+Biggest moves this week: Pocahontas - Peacekeeper (Iconic) ▲4.8%; Cinderella - Stouthearted (Promo - Challenge prize (C1)) ▲4.5%; Marie - Caught in the Act (Enchanted) ▲3.9%; Ursula - Deceiver (Promo - D23 event) ▼33.3%; Mr. Incredible - Taking Out the Trash (Promo - D23 event) ▼30.5%; Cinderella - Stouthearted (Promo - D23 event) ▼16.9%
 
 ## Booster boxes (TCGplayer market)
 Price, week, month, and vs its 90-day high. DIP = 10%+ under its 90-day high.

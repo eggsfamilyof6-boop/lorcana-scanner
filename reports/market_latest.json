@@ -2,25 +2,25 @@
  "date": "2026-12-07",
  "index": {
   "1": {
-   "median": 0.0,
-   "cards": 289,
-   "up": 16,
-   "down": 87,
+   "median": -0.0008516851198441255,
+   "cards": 227,
+   "up": 12,
+   "down": 69,
    "top": [
-    [
-     "Belle's House - Maurice's Workshop",
-     "Enchanted",
-     0.04929275610801542
-    ],
     [
      "Pocahontas - Peacekeeper",
      "Iconic",
      0.03538744246129233
     ],
     [
-     "A Whole New World",
+     "Cinderella - Stouthearted",
      "Promo - Challenge prize (C1)",
-     0.028921023359288034
+     0.02539824326336171
+    ],
+    [
+     "Tinker Bell - Giant Fairy",
+     "Promo - Disney Cruise",
+     0.021732429099876827
     ]
    ],
    "bottom": [
@@ -42,25 +42,25 @@
    ]
   },
   "7": {
-   "median": -0.007839127471029328,
-   "cards": 289,
-   "up": 25,
-   "down": 125,
+   "median": -0.008250191864927037,
+   "cards": 227,
+   "up": 18,
+   "down": 102,
    "top": [
-    [
-     "A Whole New World",
-     "Promo - Challenge prize (C1)",
-     0.17834394904458595
-    ],
-    [
-     "Belle's House - Maurice's Workshop",
-     "Enchanted",
-     0.04929275610801542
-    ],
     [
      "Pocahontas - Peacekeeper",
      "Iconic",
      0.048328712615940184
+    ],
+    [
+     "Cinderella - Stouthearted",
+     "Promo - Challenge prize (C1)",
+     0.04544488631189103
+    ],
+    [
+     "Marie - Caught in the Act",
+     "Enchanted",
+     0.039104358256697225
     ]
    ],
    "bottom": [
@@ -82,10 +82,10 @@
    ]
   },
   "30": {
-   "median": -0.049447598588307606,
-   "cards": 289,
-   "up": 53,
-   "down": 208,
+   "median": -0.053989913972115056,
+   "cards": 227,
+   "up": 40,
+   "down": 165,
    "top": [
     [
      "Ursula - Deceiver",
@@ -93,14 +93,14 @@
      5.112469437652812
     ],
     [
-     "A Whole New World",
-     "Promo - Challenge prize (C1)",
-     0.26538987688098503
+     "Winnie the Pooh - Hunny Wizard",
+     "Enchanted",
+     0.11196474666775624
     ],
     [
-     "Belle's House - Maurice's Workshop",
-     "Enchanted",
-     0.113739763421292
+     "Cinderella - Stouthearted",
+     "Promo - Challenge prize (C1)",
+     0.08640651124641163
     ]
    ],
    "bottom": [
