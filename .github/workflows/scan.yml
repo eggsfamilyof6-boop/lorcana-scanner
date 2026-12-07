@@ -3,7 +3,7 @@ name: scan
 on:
   schedule:
     # times are UTC; Arizona is UTC-7 all year
-    - cron: "17 9 * * *"    # 2:17 AM AZ - full scan (every watchlist card), ready for the 5:51 AM brief
+    - cron: "17 9 * * *"    # 2:17 AM AZ - prices + full scan (every card on the list), before the 4:47 AM grading
     - cron: "17 18 * * *"   # 11:17 AM AZ - broad scan
     - cron: "17 0 * * *"    # 5:17 PM AZ - broad scan
     - cron: "17 5 * * *"    # 10:17 PM AZ - broad scan
@@ -37,8 +37,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Refresh market prices (rule 4, daily, runs even without eBay keys)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 9 * * *'
+        run: python -m scanner.prices
       - name: Market tracker (watchlist index + booster box prices, for the Morning brief)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 11 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 9 * * *'
         env:
           BACKFILL: ${{ inputs.backfill }}
         run: |
@@ -55,14 +58,14 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
         run: |
           if [ -n "$SELLER" ]; then python -m scanner.run --seller "$SELLER"
-          elif [ "$FULL" = "true" ] || [ "$SCHEDULE" = "17 11 * * *" ]; then python -m scanner.run --full
+          elif [ "$FULL" = "true" ] || [ "$SCHEDULE" = "17 9 * * *" ]; then python -m scanner.run --full
           else python -m scanner.run; fi
       - name: Save report
         if: always()
         run: |
           git config user.name "lorcana-scanner"
           git config user.email "actions@users.noreply.github.com"
-          git add reports data/seen.json data/watchlist.json data/price_history.json data/sealed_map.json 2>/dev/null || git add reports data/seen.json data/watchlist.json
+          git add reports data/seen.json data/watchlist.json data/master.json data/price_history.json data/sealed_map.json 2>/dev/null || git add reports data/seen.json data/watchlist.json data/master.json
           git commit -m "scan $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
           git pull --rebase
           git push
@@ -73,7 +76,7 @@ jobs:
         run: |
           tmp=$(mktemp -d)
           cp -r photos "$tmp/"
-          cp reports/queue_latest.json "$tmp/"
+          cp reports/to_grade.json "$tmp/"
           cd "$tmp"
           git init -q -b photos
           git config user.name "lorcana-scanner"

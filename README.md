@@ -1,30 +1,20 @@
 # lorcana-scanner
 
-**Main rule:** buy any watchlist card whose photos say ~95% PSA 9 (with a shot at a 10) when the all-in price
-(item + shipping + tax) is at least 15% under market. If it's priced higher but looks pristine, offer the seller a price
-that gets the all-in to 15% under market. Each scan writes `reports/queue_latest.md`: up to 15 new raw listings worth a
-photo check, each marked BUY or OFFER $X with a ready-to-send message. The Morning brief grades the photos and reports
-only the cards that pass. Settings are in `scanner/queue.py` (`QUEUE`), including `tax_rate`.
+Built from **docs/Lorcana_Buying_Plan.pdf** (rules in RULES.md). Six steps:
 
-Secondary signals:
+1. **Card list** - `data/watchlist.json`: every Iconic, Enchanted and best promo; scans use characters only
+   (`type`). Market prices refresh daily (`python -m scanner.prices`, runs even without eBay keys).
+2. **Find** - `python -m scanner.run --full` (2:17 AM AZ daily) searches eBay for every card: raw, English,
+   US sellers with 95%+ / 5+ feedback, one card per listing, no price limits.
+3. **Grade and rank** - every eligible listing goes on the Master List (`data/master.json`,
+   `reports/master_latest.md`). Claude grades the photos each morning (GRADING.md), each listing once;
+   regraded only when the price or photos change. Nothing is cut; ranking decides the order.
+4-6. **Watch, Negotiate, Buy** - in Steven's Chrome, on request (STEPS_4_TO_6.md).
+   `python -m scanner.negotiate ITEM PRICE` applies the 90% all-in table and writes the one message.
+   Nothing is sent or bought without Steven's OK.
 
-Scans eBay for Disney Lorcana cards on Steven's watchlist (Iconic, Enchanted, scarce promos) and flags four kinds of deals:
-
-| Type | What it means |
-|---|---|
-| Possible steal | Buy It Now total (with shipping) at or under 85% of the card's value |
-| Quiet auction | Ends within 24 hours, 0-2 bids, current bid under 85% of value. Gives a max bid. |
-| Cheap - check condition | 25%+ under value with condition words ("curl", "played"...) or only one photo |
-| Make an offer | Listed 30+ days, takes offers, within 15% of market. Gives a suggested offer. |
-| Lot | A lot/binder whose named watchlist cards are worth much more than the price |
-| Bundle offers | One seller with 2+ watchlist cards that take offers |
-
-"Value" is the TCGplayer market price for raw cards, and the PriceCharting PSA 9 / PSA 10 price for graded copies.
-Listings from sellers under 98% feedback, foreign-language cards, other graders, and fakes/accessories ("proxy", "orica", "custom", "case"...) are skipped.
-
-Each run also: refreshes every card's value from a daily TCGplayer price file, ranks deals (discount, whether a PSA 9 covers the price,
-reasons to grow - classic character, upcoming Disney movie, Iconic/Illustrious, limited promo, older set - with only a small PSA 10 bonus, minus red flags), flags possible fakes (too-cheap Buy It Nows, new sellers, one seller
-with many copies of the same Enchanted), lists sellers with 3+ watchlist cards ("Sellers worth knowing"), and notes 20%+ price moves.
+Not built yet: the weekly PSA 9/PSA 10 price update (rule 4) - waiting on Steven's choice of source.
+The older deal report (`reports/deals_latest.md`) still runs alongside but isn't part of the plan.
 
 ## Market tracker
 `scanner/market.py` runs before the 4:17 AM scan (even without eBay keys) and writes `reports/market_latest.md` for the Morning brief:

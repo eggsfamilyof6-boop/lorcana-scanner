@@ -1,25 +1,15 @@
-"""Steven's main buying rule.
+"""Prices and the one seller message (plan step 5, rules 21-23 of Lorcana_Buying_Plan.pdf).
 
-Buy any watchlist card whose photos say ~95% PSA 9 (with a shot at a 10) when the all-in price
-(item + shipping + sales tax) is at least 10% under market. If it's priced higher but looks
-pristine, send the seller an offer that gets the all-in price to 10% under market.
-
-The scanner picks the raw listings worth a photo check and works out the numbers;
-the photo grading happens in chat when Steven asks "what you got today".
+Target: 90% of market, all-in. All-in = (price + shipping to Queen Creek 85142) x 1.09 sales tax.
+Price never removes a card from the Master List (rule 11); these numbers are only used to decide
+what to ask a seller once they've sent an offer or dropped the price (the Negotiation List).
 """
 import math
 
-from .deals import seller_ok
-
 QUEUE = dict(
-    target_pct=0.90,      # all-in at or under 90% of market = buy
-    great_pct=0.80,       # 80% or less = great buy
-    max_ask_pct=1.30,     # don't bother with listings asking more than 130% of market
-    min_photos=0,         # never skip for few photos: the message asks for what's missing
-    size=25,              # listings photo-graded each morning
-    max_market=200,       # Steven's cap: cards worth up to $200
-    grading_cost=40,      # PSA grading per card (Steven, Dec 1 2026)
-    tax_rate=0.09,        # Steven's eBay sales tax rate; all-in = (price + shipping) * (1 + tax)
+    target_pct=0.90,      # rule 21: 90% of market, all-in
+    grading_cost=40,      # PSA grading per card (Steven, Dec 1 2026); used by the single-card report
+    tax_rate=0.09,        # Steven's eBay sales tax rate
 )
 
 
@@ -32,45 +22,6 @@ def offer_for(market, ship, tax=None):
     """Item price to offer so price + shipping + tax lands at the target % of market (rounded down to the dollar)."""
     tax = QUEUE["tax_rate"] if tax is None else tax
     return math.floor(market * QUEUE["target_pct"] / (1 + tax) - ship)
-
-
-def build_queue(matched, seen):
-    rows = []
-    for s, card, kind in matched:
-        market = card.get("market")
-        if kind != "raw" or not market or s["price"] is None or not s["bin"] or not seller_ok(s):
-            continue
-        if len(s["images"]) < QUEUE["min_photos"]:
-            continue
-        if market > QUEUE["max_market"] or " - " not in card["card"]:   # rule 11; rule 1 (characters only)
-            continue
-        total = all_in(s["price"], s["ship"])
-        pct = total / market
-        if pct > QUEUE["max_ask_pct"]:
-            continue
-        action = "buy" if pct <= QUEUE["target_pct"] else "offer"
-        offer = None if action == "buy" else offer_for(market, s["ship"])
-        if offer is not None and offer <= 0:
-            continue
-        pay = total if action == "buy" else all_in(offer, s["ship"])
-        psa9 = card.get("psa9")
-        if psa9 and psa9 < pay + QUEUE["grading_cost"]:                    # rule 12
-            continue
-        growth = [t for t in card.get("growth", []) if t != "Older set"]
-        rank = (0 if action == "buy" else 1, -len(growth), pct)
-        rows.append(dict(id=s["id"], card=card["card"], set=card["set"], rarity=card["rarity"],
-                         growth=growth, market=market, psa9=card.get("psa9"), psa10=card.get("psa10"),
-                         gem_rate=card.get("gem_rate"), price=s["price"], ship=s["ship"],
-                         ship_known=s["ship_known"], all_in=total, pct=round(pct, 3), action=action,
-                         offer=offer, offers_on=s["offers"], days_listed=s["days_listed"],
-                         seller=s["seller"], fb_pct=s["fb_pct"], fb_score=s["fb_score"],
-                         url=s["url"], images=s["images"], new=s["id"] not in seen, _rank=rank))
-    rows.sort(key=lambda r: r["_rank"])
-    # standing list: every eligible listing that's live right now, buys first
-    picked = rows[:QUEUE["size"]]
-    for r in picked:
-        r.pop("_rank", None)
-    return picked, len(rows)
 
 
 # The 10 photos we want for every card: front and back out of the sleeve, plus all 8 corners.
@@ -110,38 +61,62 @@ def _photo_ask(missing):
     return f" If so, could you send {wanted}, out of the sleeve?"
 
 
+def _money(v):
+    return f"{v:.2f}" if not float(v).is_integer() else f"{int(v)}"
+
+
 def offer_message(r, missing_photos=None):
-    """Steven's one message for every seller. What changes each time: the card name, the price
-    (one shipped total, or item price plus his shipping, or with free shipping), and which of the
-    10 photos the listing doesn't already show. The photo check in chat fills in missing_photos;
-    until then it asks for all 10."""
+    """The one message for every seller (rules 22-23). Only three things change: the card name, the
+    price, and which of the 10 photos the listing doesn't already show.
+
+    r needs: card, id, ship, ship_known, and either offer (the 90% price to ask for) or offer=None when
+    the price is already at or under 90% all-in, in which case price isn't mentioned (rule 22)."""
     card = r["card"].split(" - ")[0]
-    buying = r.get("action") == "buy" or r.get("offer") is None
-    # already at or under the line: the price we'll pay is the asking price
-    if buying:
-        line = offer_for(r["market"], r.get("ship") or 0) if r.get("market") else r["price"]
-        offer = min(r["price"], line)
-        offer = int(offer) if float(offer).is_integer() else offer
-    else:
-        offer = r["offer"]
-    ship = r.get("ship") or 0
-    key = sum(ord(c) for c in str(r.get("id", card)))
-    if not r.get("ship_known", True):
-        price = f"${offer} shipped"          # shipping not shown on the listing: quote one total
-    elif not ship:
-        price = f"${offer} with the free shipping"
-    elif key % 2:
-        price = f"${offer + math.ceil(ship)} shipped"
-    else:
-        price = f"${offer} plus ${ship:.2f}".replace(".00", "") + " shipping"
+    a = "an" if card[:1].upper() in "AEIOU" else "a"
     missing = r.get("missing_photos", missing_photos)
     if missing is None:
         missing = PHOTOS
-    a = "an" if card[:1].upper() in "AEIOU" else "a"
-    fmt = lambda v: f"{v:.2f}" if isinstance(v, float) and not float(v).is_integer() else f"{int(v)}"
-    price = price.replace(f"${offer}", f"${fmt(offer)}")
     ask = _photo_ask(missing)                      # "" when the listing already shows all 10
+    if r.get("offer") is None:                     # at or under 90%: only ask for the missing photos
+        if not ask:
+            return ""                              # nothing to ask: just buy it (rule 22)
+        want = ask.replace(" If so, could you send ", "").rstrip("?")
+        return (f"Hi! I've been looking for {a} {card} and yours looks great. Could you send {want}? "
+                f"If the pictures look good, I'll buy it right away at your price. Appreciate it!")
+    offer = r["offer"]
+    ship = r.get("ship") or 0
+    key = sum(ord(c) for c in str(r.get("id", card)))
+    if not r.get("ship_known", True):
+        price = f"${_money(offer)} shipped"          # shipping not shown on the listing: quote one total
+    elif not ship:
+        price = f"${_money(offer)} with the free shipping"
+    elif key % 2:
+        price = f"${_money(offer + math.ceil(ship))} shipped"
+    else:
+        price = f"${_money(offer)} plus ${_money(round(ship, 2))} shipping"
     close = (" If we can agree on a price and the pictures look good, I'll buy it right away."
              if ask else " If we can agree on a price, I'll buy it right away.")
     return (f"Hi! I've been looking for {a} {card} and yours looks great. Would you be open to {price}? "
             f"That's about what I can do right now.{ask}{close} Appreciate it!")
+
+
+def negotiate(r):
+    """Rule 21-23 and the four-case table. r needs: card, id, market, price (the seller's new price),
+    ship, ship_known, missing_photos (from the photo grade). Returns the case, the 90% offer and the
+    message ('' when it's a straight buy)."""
+    ship = r.get("ship") or 0
+    total = all_in(r["price"], ship)
+    pct = total / r["market"]
+    under = pct <= QUEUE["target_pct"]
+    missing = r.get("missing_photos", PHOTOS)
+    if under:
+        case = "Buy it. Accept the offer, no message." if not missing else "Ask only for the missing photos."
+        offer = None
+    else:
+        case = "Ask for the 90% price only." if not missing else "Ask for the 90% price and the missing photos."
+        if r.get("ship_known", True):
+            offer = offer_for(r["market"], ship)
+        else:                                      # one shipped total that lands at 90% all-in
+            offer = math.floor(r["market"] * QUEUE["target_pct"] / (1 + QUEUE["tax_rate"]))
+    msg = offer_message(dict(r, offer=offer, missing_photos=missing))
+    return dict(all_in=total, pct=round(pct, 3), under=under, case=case, offer=offer, message=msg)

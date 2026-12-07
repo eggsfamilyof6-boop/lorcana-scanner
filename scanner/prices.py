@@ -52,8 +52,11 @@ def refresh(watchlist, prices=None):
         return 0
     main, promo = _index(prices)
     changed = 0
+    today = date.today().isoformat()
     for c in watchlist:
         new = card_price(c, main, promo)
+        if new:
+            c["checked_on"] = today          # the date this card's market price was last confirmed
         if new and new != c.get("market"):
             c["prev_market"] = c.get("market")
             c["market"] = round(new, 2)
@@ -74,3 +77,18 @@ def card_price(c, main, promo):
         return max(pr.values()) if pr else None
     pr = main.get((s, num), {})
     return pr.get("Holofoil") or pr.get("foil") or pr.get("Normal")
+
+
+def main():
+    """Rule 4: refresh every card's market price once a day, whether or not the eBay scan runs."""
+    import json
+    from pathlib import Path
+    path = Path(__file__).resolve().parent.parent / "data" / "watchlist.json"
+    watchlist = json.loads(path.read_text())
+    changed = refresh(watchlist)
+    path.write_text(json.dumps(watchlist, indent=1, ensure_ascii=False))
+    print(f"market prices refreshed: {changed} of {len(watchlist)} cards changed")
+
+
+if __name__ == "__main__":
+    main()

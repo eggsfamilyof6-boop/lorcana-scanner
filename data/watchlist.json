@@ -16,7 +16,8 @@
    "Classic character",
    "Iconic rarity",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Buzz Lightyear - Jungle Ranger",
@@ -32,7 +33,8 @@
   "growth": [
    "Classic character",
    "Iconic rarity"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Minnie Mouse - Sweetheart Princess",
@@ -51,7 +53,8 @@
    "Classic character",
    "Iconic rarity",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mickey Mouse - Best in Town",
@@ -67,7 +70,8 @@
   "growth": [
    "Classic character",
    "Iconic rarity"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Belle & Beast - Certain as the Sun",
@@ -83,7 +87,8 @@
   "growth": [
    "Classic character",
    "Iconic rarity"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Ariel - Ethereal Voice",
@@ -100,7 +105,8 @@
    "Classic character",
    "Iconic rarity",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Merida - Formidable Archer",
@@ -116,7 +122,8 @@
   "growth": [
    "Classic character",
    "Iconic rarity"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Lilo & Stitch - Fun-Loving Friends",
@@ -133,7 +140,8 @@
    "Classic character",
    "Lilo & Stitch 2 (May 2028)",
    "Iconic rarity"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Moana - Curious Explorer",
@@ -149,7 +157,8 @@
   "growth": [
    "Classic character",
    "Iconic rarity"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Pocahontas - Peacekeeper",
@@ -165,7 +174,8 @@
   "growth": [
    "Classic character",
    "Iconic rarity"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Hades - Looking for a Deal",
@@ -182,7 +192,8 @@
    "Classic character",
    "Iconic rarity",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Cinderella - Unintentional Icon",
@@ -198,7 +209,8 @@
   "growth": [
    "Classic character",
    "Iconic rarity"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Winnie the Pooh - Hunny Wizard",
@@ -216,7 +228,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Elsa - Spirit of Winter",
@@ -235,7 +248,8 @@
    "Classic character",
    "Frozen 3 (Nov 2027)",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Ariel - Adventurous Collector",
@@ -253,7 +267,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Spooky Sight",
@@ -268,7 +283,8 @@
   "psa10": 1602.5,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Mickey Mouse - Steamboat Pilot",
@@ -286,7 +302,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Elsa - Ice Artisan",
@@ -302,7 +319,8 @@
   "growth": [
    "Classic character",
    "Frozen 3 (Nov 2027)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Circle of Life",
@@ -320,7 +338,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "I2I",
@@ -337,7 +356,8 @@
   "gem_rate": 0.792,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Winnie the Pooh & Piglet - Hunny Mages",
@@ -352,7 +372,8 @@
   "psa10": 955.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Dumbo - Ninth Wonder of the Universe",
@@ -370,7 +391,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Stitch - Experiment 626",
@@ -389,7 +411,8 @@
    "Classic character",
    "Lilo & Stitch 2 (May 2028)",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mickey Mouse - Inspirational Warrior",
@@ -407,7 +430,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Cinderella - Dream Come True",
@@ -423,7 +447,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Eeyore - In the Way",
@@ -438,7 +463,8 @@
   "psa10": 686.76,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Scar - Finally King",
@@ -456,7 +482,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "It Means No Worries",
@@ -474,7 +501,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Mickey Mouse - Wayward Sorcerer",
@@ -492,7 +520,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Into the Unknown",
@@ -511,7 +540,8 @@
    "Classic character",
    "Frozen 3 (Nov 2027)",
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Ohana Means Family",
@@ -529,7 +559,8 @@
   "growth": [
    "Classic character",
    "Lilo & Stitch 2 (May 2028)"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Belle - Accomplished Mystic",
@@ -547,7 +578,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Rapunzel - High Climber",
@@ -565,7 +597,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Pongo - Determined Father",
@@ -582,7 +615,8 @@
   "gem_rate": 0.582,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Ariel - Collector of Oddities",
@@ -597,7 +631,8 @@
   "psa10": 1062.5,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mickey Mouse & Minnie Mouse - Adventuring Duo",
@@ -612,7 +647,8 @@
   "psa10": 705.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mufasa - Ruler of Pride Rock",
@@ -630,7 +666,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Alien - True Believer",
@@ -643,7 +680,8 @@
   "raw_ebay": 277.84,
   "psa9": 277.0,
   "psa10": 575.57,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "All Is Found",
@@ -660,7 +698,8 @@
   "gem_rate": 0.345,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Woody & Buzz Lightyear - Best Buddies",
@@ -675,7 +714,8 @@
   "psa10": 710.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Can't Hold It Back Anymore",
@@ -690,7 +730,8 @@
   "psa10": 681.86,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "The Cold Never Bothered Me",
@@ -705,7 +746,8 @@
   "psa10": 530.0,
   "graded_pop": 29,
   "gem_rate": 0.414,
-  "growth": []
+  "growth": [],
+  "type": "Action"
  },
  {
   "card": "Hades - Infernal Schemer",
@@ -723,7 +765,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Aurora - Waking Beauty",
@@ -741,7 +784,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Angel - Experiment 624",
@@ -756,7 +800,8 @@
   "psa10": 505.0,
   "growth": [
    "Lilo & Stitch 2 (May 2028)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Cinderella - Ballroom Sensation",
@@ -774,7 +819,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Max Goof - Chart Topper",
@@ -791,7 +837,8 @@
   "gem_rate": 0.582,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Stitch - Carefree Surfer",
@@ -810,7 +857,8 @@
    "Classic character",
    "Lilo & Stitch 2 (May 2028)",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Anna - Soothing Sister",
@@ -826,7 +874,8 @@
   "growth": [
    "Classic character",
    "Frozen 3 (Nov 2027)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Bambi - Little Prince",
@@ -844,7 +893,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Beast - Gracious Prince",
@@ -862,7 +912,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Demona - Scourge of the Wyvern Clan",
@@ -877,7 +928,8 @@
   "psa10": 350.0,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Belle - Snowfield Strategist",
@@ -892,7 +944,8 @@
   "psa10": 388.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Jasmine - Fearless Princess",
@@ -910,7 +963,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Powerline - World's Greatest Rock Star",
@@ -927,7 +981,8 @@
   "gem_rate": 0.755,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Belle - Exceptional Writer",
@@ -942,7 +997,8 @@
   "psa10": 652.33,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Colors of the Wind",
@@ -957,7 +1013,8 @@
   "psa10": 367.5,
   "graded_pop": 22,
   "gem_rate": 0.409,
-  "growth": []
+  "growth": [],
+  "type": "Action"
  },
  {
   "card": "Raging Storm",
@@ -970,7 +1027,8 @@
   "raw_ebay": 201.77,
   "psa9": 195.0,
   "psa10": 412.82,
-  "growth": []
+  "growth": [],
+  "type": "Action"
  },
  {
   "card": "Mickey Mouse - Artful Rogue",
@@ -988,7 +1046,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mickey Mouse - Trumpeter",
@@ -1004,7 +1063,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "You've Got a Friend in Me",
@@ -1019,7 +1079,8 @@
   "psa10": 570.5,
   "graded_pop": 37,
   "gem_rate": 0.459,
-  "growth": []
+  "growth": [],
+  "type": "Action"
  },
  {
   "card": "Max Goof - Karaoke Star",
@@ -1032,7 +1093,8 @@
   "raw_ebay": 180.0,
   "psa9": null,
   "psa10": 515.0,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Lilo - Best Explorer Ever",
@@ -1051,7 +1113,8 @@
    "Classic character",
    "Lilo & Stitch 2 (May 2028)",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Cruella De Vil - Style Icon",
@@ -1068,7 +1131,8 @@
   "gem_rate": 0.761,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Simba - Returned King",
@@ -1086,7 +1150,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Scrooge McDuck - Reformed Ebenezer",
@@ -1099,7 +1164,8 @@
   "raw_ebay": 176.47,
   "psa9": 199.99,
   "psa10": 456.5,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Belle - Strange but Special",
@@ -1117,7 +1183,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Simba - King in the Making",
@@ -1133,7 +1200,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Tinker Bell - Giant Fairy",
@@ -1151,7 +1219,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mulan - Considerate Diplomat",
@@ -1169,7 +1238,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Nick Wilde - Persistent Investigator",
@@ -1184,7 +1254,8 @@
   "psa10": 275.97,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Aurora - Dreaming Guardian",
@@ -1202,7 +1273,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Jasmine - Steady Strategist",
@@ -1220,7 +1292,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Donald Duck - Flustered Sorcerer",
@@ -1238,7 +1311,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "The Headless Horseman - Terror of Sleepy Hollow",
@@ -1253,7 +1327,8 @@
   "psa10": 497.43,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Genie - Of the Lamp",
@@ -1271,7 +1346,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Aurora - Delightful Musician",
@@ -1286,7 +1362,8 @@
   "psa10": 631.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Belle - Mechanic Extraordinaire",
@@ -1304,7 +1381,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Lady - Decisive Dog",
@@ -1321,7 +1399,8 @@
   "gem_rate": 0.41,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Snow White - Fair-Hearted",
@@ -1339,7 +1418,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Freeze the Vine",
@@ -1356,7 +1436,8 @@
   "gem_rate": 0.435,
   "growth": [
    "Frozen 3 (Nov 2027)"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Tigger - In the Crow's Nest",
@@ -1374,7 +1455,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Alice - Growing Girl",
@@ -1391,7 +1473,8 @@
   "gem_rate": 0.524,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Genie - On the Job",
@@ -1409,7 +1492,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Ariel - Sonic Warrior",
@@ -1427,7 +1511,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Rapunzel - Outgoing Artist",
@@ -1442,7 +1527,8 @@
   "psa10": 415.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Perdita - Determined Mother",
@@ -1459,7 +1545,8 @@
   "gem_rate": 0.388,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Judy Hopps - Lead Detective",
@@ -1474,7 +1561,8 @@
   "psa10": 302.08,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Tod - Knows All the Tricks",
@@ -1487,7 +1575,8 @@
   "raw_ebay": 101.47,
   "psa9": 131.57,
   "psa10": 326.47,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Lilo - Rock Star",
@@ -1503,7 +1592,8 @@
   "growth": [
    "Classic character",
    "Lilo & Stitch 2 (May 2028)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Peter Pan & Tinker Bell - Fast Friends",
@@ -1518,7 +1608,8 @@
   "psa10": null,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Jessie - Lively Cowgirl",
@@ -1531,7 +1622,8 @@
   "raw_ebay": 128.28,
   "psa9": 122.3,
   "psa10": 398.98,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Minnie Mouse - Musketeer Champion",
@@ -1549,7 +1641,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Malicious, Mean, and Scary",
@@ -1564,7 +1657,8 @@
   "psa10": 320.0,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Aladdin & Genie - Mischievous Pals",
@@ -1579,7 +1673,8 @@
   "psa10": 325.64,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mad Hatter - Unruly Eccentric",
@@ -1596,7 +1691,8 @@
   "gem_rate": 0.372,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Marie - Caught in the Act",
@@ -1609,7 +1705,8 @@
   "raw_ebay": 130.01,
   "psa9": null,
   "psa10": 411.0,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Mulan - Resourceful Recruit",
@@ -1624,7 +1721,8 @@
   "psa10": 343.71,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Rapunzel & Flynn Rider - Unlikely Pair",
@@ -1639,7 +1737,8 @@
   "psa10": 293.32,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Donald Duck - Pie Slinger",
@@ -1657,7 +1756,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Snow White - Well Wisher",
@@ -1675,7 +1775,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Goliath - Clan Leader",
@@ -1690,7 +1791,8 @@
   "psa10": 308.0,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Kuzco - Impulsive Llama",
@@ -1707,7 +1809,8 @@
   "gem_rate": 0.364,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Sulley & Boo - Scare Buddies",
@@ -1720,7 +1823,8 @@
   "raw_ebay": 125.37,
   "psa9": 148.75,
   "psa10": 369.78,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Captain Hook - The Pirate King",
@@ -1737,7 +1841,8 @@
   "gem_rate": 0.414,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mushu - Your Worst Nightmare",
@@ -1754,7 +1859,8 @@
   "gem_rate": 0.426,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Baymax - Personal Healthcare Companion",
@@ -1772,7 +1878,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Tamatoa - Happy as a Clam",
@@ -1789,7 +1896,8 @@
   "gem_rate": 0.385,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Lilo - Causing an Uproar",
@@ -1808,7 +1916,8 @@
    "Classic character",
    "Lilo & Stitch 2 (May 2028)",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Aladdin - Heroic Outlaw",
@@ -1826,7 +1935,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Goofy - Galumphing Gumshoe",
@@ -1842,7 +1952,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Ursula - Deceiver of All",
@@ -1858,7 +1969,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Merlin - Profoundly Curious",
@@ -1871,7 +1983,8 @@
   "raw_ebay": 96.9,
   "psa9": null,
   "psa10": 196.5,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Scar - Vengeful Lion",
@@ -1889,7 +2002,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "You Came Back",
@@ -1907,7 +2021,8 @@
   "growth": [
    "Lilo & Stitch 2 (May 2028)",
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Tramp - Enterprising Dog",
@@ -1924,7 +2039,8 @@
   "gem_rate": 0.304,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Remember Me",
@@ -1940,7 +2056,8 @@
   "growth": [
    "Classic character",
    "Coco 2 (Nov 2029)"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Milo Thatch - Getting His Hands Dirty",
@@ -1953,7 +2070,8 @@
   "raw_ebay": 94.99,
   "psa9": 66.95,
   "psa10": 233.06,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Hades - King of Olympus",
@@ -1971,7 +2089,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mike Wazowski - Heroic Climber",
@@ -1984,7 +2103,8 @@
   "raw_ebay": 100.93,
   "psa9": 99.53,
   "psa10": 350.0,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Darkwing Duck - Cool Under Pressure",
@@ -1997,7 +2117,8 @@
   "raw_ebay": 90.95,
   "psa9": 106.57,
   "psa10": 380.0,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Tod & Copper - Best of Friends",
@@ -2010,7 +2131,8 @@
   "raw_ebay": 99.31,
   "psa9": 94.5,
   "psa10": 336.64,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Cinderella - Melody Weaver",
@@ -2028,7 +2150,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Jafar - Newly Crowned",
@@ -2046,7 +2169,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Jasmine - Desert Warrior",
@@ -2064,7 +2188,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mulan - Martial Arts Master",
@@ -2079,7 +2204,8 @@
   "psa10": 487.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Tamatoa - Seeker of Shine",
@@ -2092,7 +2218,8 @@
   "raw_ebay": 87.53,
   "psa9": 63.0,
   "psa10": 318.22,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Robin Hood - Champion of Sherwood",
@@ -2107,7 +2234,8 @@
   "psa10": 253.9,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Let's Get Dangerous",
@@ -2120,7 +2248,8 @@
   "raw_ebay": 93.99,
   "psa9": 86.0,
   "psa10": 321.5,
-  "growth": []
+  "growth": [],
+  "type": "Action"
  },
  {
   "card": "Robin Hood - Sharpshooter",
@@ -2137,7 +2266,8 @@
   "gem_rate": 0.496,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Miguel Rivera - Street Musician",
@@ -2152,7 +2282,8 @@
   "psa10": null,
   "growth": [
    "Coco 2 (Nov 2029)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "The Black Cauldron",
@@ -2167,7 +2298,8 @@
   "psa10": 204.21,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Item"
  },
  {
   "card": "Olaf - Happy Passenger",
@@ -2186,7 +2318,8 @@
    "Classic character",
    "Frozen 3 (Nov 2027)",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Maleficent & Diablo - Evil Incarnate",
@@ -2201,7 +2334,8 @@
   "psa10": 350.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Bolt - Superdog",
@@ -2218,7 +2352,8 @@
   "gem_rate": 0.301,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Scrooge McDuck - Richest Duck in the World",
@@ -2233,7 +2368,8 @@
   "psa10": 449.93,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Maui - Hero to All",
@@ -2250,7 +2386,8 @@
   "gem_rate": 0.572,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Show Me More!",
@@ -2267,7 +2404,8 @@
   "gem_rate": 0.423,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Pocahontas & Meeko - Adventurous Friends",
@@ -2282,7 +2420,8 @@
   "psa10": 323.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Look at This Family",
@@ -2299,7 +2438,8 @@
   "gem_rate": 0.517,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Negaduck - Public Enemy Number One",
@@ -2312,7 +2452,8 @@
   "raw_ebay": 77.75,
   "psa9": 68.5,
   "psa10": 313.25,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Mr. Incredible - Super Strong",
@@ -2327,7 +2468,8 @@
   "psa10": 273.0,
   "growth": [
    "Incredibles 3 (Jun 2028)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Tiana - Restaurant Owner",
@@ -2345,7 +2487,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Baloo - Carefree Bear",
@@ -2360,7 +2503,8 @@
   "psa10": 315.0,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "The Horned King - Wicked Ruler",
@@ -2375,7 +2519,8 @@
   "psa10": 285.5,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "We Could Be Immortals",
@@ -2392,7 +2537,8 @@
   "gem_rate": 0.566,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Piglet - Sturdy Swordsman",
@@ -2410,7 +2556,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Jack-Jack Parr - Incredible Potential",
@@ -2425,7 +2572,8 @@
   "psa10": 271.35,
   "growth": [
    "Incredibles 3 (Jun 2028)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Fantastical and Magical",
@@ -2442,7 +2590,8 @@
   "gem_rate": 0.479,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Carl Fredricksen & Russell - Intrepid Explorers",
@@ -2455,7 +2604,8 @@
   "raw_ebay": 79.99,
   "psa9": 57.79,
   "psa10": 213.58,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "The Glass Slipper",
@@ -2472,7 +2622,8 @@
   "gem_rate": 0.435,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Item"
  },
  {
   "card": "Mrs. Incredible - Determined Rescuer",
@@ -2487,7 +2638,8 @@
   "psa10": 291.05,
   "growth": [
    "Incredibles 3 (Jun 2028)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Tiana - Party Hostess",
@@ -2502,7 +2654,8 @@
   "psa10": 342.0,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Scar - Created by the Vine",
@@ -2517,7 +2670,8 @@
   "psa10": 294.77,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Baymax - Amped Up",
@@ -2532,7 +2686,8 @@
   "psa10": null,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Wreck-It Ralph - Big Lug",
@@ -2549,7 +2704,8 @@
   "gem_rate": 0.348,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Hiro Hamada - Armor Designer",
@@ -2566,7 +2722,8 @@
   "gem_rate": 0.418,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Wrong Lever!",
@@ -2583,7 +2740,8 @@
   "gem_rate": 0.485,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "The Sorcerer's Hat",
@@ -2600,7 +2758,8 @@
   "gem_rate": 0.5,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Item"
  },
  {
   "card": "Chip 'n' Dale - Recovery Rangers",
@@ -2617,7 +2776,8 @@
   "gem_rate": 0.733,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Diablo - Devoted Herald",
@@ -2634,7 +2794,8 @@
   "gem_rate": 0.495,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Beast - Relentless",
@@ -2652,7 +2813,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Maleficent - Mistress of All Evil",
@@ -2668,7 +2830,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mirabel Madrigal - Musically Talented",
@@ -2685,7 +2848,8 @@
   "gem_rate": 0.304,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Webby Vanderquack - Junior Prospector",
@@ -2700,7 +2864,8 @@
   "psa10": 239.52,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Rafiki - Ethereal Guide",
@@ -2717,7 +2882,8 @@
   "gem_rate": 0.603,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Next Stop, Olympus",
@@ -2732,7 +2898,8 @@
   "psa10": 244.92,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "The Leviathan - Guardian of Atlantis",
@@ -2745,7 +2912,8 @@
   "raw_ebay": 63.15,
   "psa9": 49.67,
   "psa10": 254.25,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Goofy - Super Goof",
@@ -2763,7 +2931,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "And Then Along Came Zeus",
@@ -2780,7 +2949,8 @@
   "gem_rate": 0.596,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Mother Gothel - Knows What's Best",
@@ -2797,7 +2967,8 @@
   "gem_rate": 0.523,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "You're Welcome",
@@ -2815,7 +2986,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Merida - Wisp Conjurer",
@@ -2830,7 +3002,8 @@
   "psa10": 202.5,
   "growth": [
    "Classic character"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Jafar - Striking Illusionist",
@@ -2846,7 +3019,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Darkwing Duck & Launchpad - St. Canard's Finest",
@@ -2859,7 +3033,8 @@
   "raw_ebay": 65.69,
   "psa9": 87.88,
   "psa10": 343.53,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Frozone - Super Cool",
@@ -2874,7 +3049,8 @@
   "psa10": 305.0,
   "growth": [
    "Incredibles 3 (Jun 2028)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Luisa Madrigal - Confident Climber",
@@ -2887,7 +3063,8 @@
   "raw_ebay": 64.88,
   "psa9": 58.26,
   "psa10": 188.5,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Thomas O'Malley - Savvy Vagabond",
@@ -2900,7 +3077,8 @@
   "raw_ebay": 65.02,
   "psa9": null,
   "psa10": null,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "The Return of Hercules",
@@ -2917,7 +3095,8 @@
   "gem_rate": 0.369,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Vanellope von Schweetz - Sugar Rush Princess",
@@ -2934,7 +3113,8 @@
   "gem_rate": 0.605,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Anna - True-Hearted",
@@ -2953,7 +3133,8 @@
    "Classic character",
    "Frozen 3 (Nov 2027)",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Captain Hook - Master Swordsman",
@@ -2968,7 +3149,8 @@
   "psa10": 239.99,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Raya - Determined Explorer",
@@ -2981,7 +3163,8 @@
   "raw_ebay": 58.58,
   "psa9": null,
   "psa10": null,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Pepita - Imelda's Right Hand",
@@ -2996,7 +3179,8 @@
   "psa10": 213.5,
   "growth": [
    "Coco 2 (Nov 2029)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Daisy Duck - Pirate Captain",
@@ -3014,7 +3198,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Touch the Sky",
@@ -3027,7 +3212,8 @@
   "raw_ebay": 57.02,
   "psa9": 76.0,
   "psa10": 309.0,
-  "growth": []
+  "growth": [],
+  "type": "Action"
  },
  {
   "card": "Hercules - Divine Hero",
@@ -3044,7 +3230,8 @@
   "gem_rate": 0.484,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Arthur - King Victorious",
@@ -3061,7 +3248,8 @@
   "gem_rate": 0.479,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Second Star to the Right",
@@ -3078,7 +3266,8 @@
   "gem_rate": 0.422,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Syndrome - Out for Revenge",
@@ -3093,7 +3282,8 @@
   "psa10": 260.0,
   "growth": [
    "Incredibles 3 (Jun 2028)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Kida - Crystal Scion",
@@ -3106,7 +3296,8 @@
   "raw_ebay": 50.0,
   "psa9": 52.93,
   "psa10": 207.5,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Dash Parr & Violet Parr - Super Siblings",
@@ -3121,7 +3312,8 @@
   "psa10": 238.26,
   "growth": [
    "Incredibles 3 (Jun 2028)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "The Madrigal Family - Every Generation",
@@ -3134,7 +3326,8 @@
   "raw_ebay": 54.96,
   "psa9": 65.36,
   "psa10": 210.46,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Morph - Space Goo",
@@ -3149,7 +3342,8 @@
   "psa10": 135.46,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Shere Khan - Menacing Predator",
@@ -3166,7 +3360,8 @@
   "gem_rate": 0.619,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Peter Pan - Pirate's Bane",
@@ -3182,7 +3377,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Chernabog - Evildoer",
@@ -3197,7 +3393,8 @@
   "psa10": 226.46,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "DunBroch Family Tapestry",
@@ -3210,7 +3407,8 @@
   "raw_ebay": 47.67,
   "psa9": 55.0,
   "psa10": 171.5,
-  "growth": []
+  "growth": [],
+  "type": "Item"
  },
  {
   "card": "Gadget Hackwrench - Brilliant Bosun",
@@ -3227,7 +3425,8 @@
   "gem_rate": 0.657,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "The Sword of Shan-Yu",
@@ -3244,7 +3443,8 @@
   "gem_rate": 0.387,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Item"
  },
  {
   "card": "Captain Amelia - Commander of the Legacy",
@@ -3261,7 +3461,8 @@
   "gem_rate": 0.598,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Archimedes - Electrified Owl",
@@ -3278,7 +3479,8 @@
   "gem_rate": 0.517,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Yen Sid - Powerful Sorcerer",
@@ -3295,7 +3497,8 @@
   "gem_rate": 0.346,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "The Islands I Pulled from the Sea",
@@ -3310,7 +3513,8 @@
   "psa10": 250.0,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Wreck-It Ralph - Ham Hands",
@@ -3327,7 +3531,8 @@
   "gem_rate": 0.642,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Pete - Bad Guy",
@@ -3344,7 +3549,8 @@
   "gem_rate": 0.651,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Kida - Protector of Atlantis",
@@ -3359,7 +3565,8 @@
   "psa10": 180.46,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Lady Tremaine - Sinister Socialite",
@@ -3374,7 +3581,8 @@
   "psa10": 256.13,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Héctor Rivera - Worldwide Sensation",
@@ -3389,7 +3597,8 @@
   "psa10": null,
   "growth": [
    "Coco 2 (Nov 2029)"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Ursula - Sea Witch Queen",
@@ -3407,7 +3616,8 @@
   "growth": [
    "Classic character",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "What Else Can I Do?",
@@ -3422,7 +3632,8 @@
   "psa10": 131.25,
   "graded_pop": 20,
   "gem_rate": 0.6,
-  "growth": []
+  "growth": [],
+  "type": "Action"
  },
  {
   "card": "Clarabelle - Light on Her Hooves",
@@ -3439,7 +3650,8 @@
   "gem_rate": 0.345,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Yzma - Conniving Chemist",
@@ -3456,7 +3668,8 @@
   "gem_rate": 0.598,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Shere Khan - Ruthless Entrepreneur",
@@ -3469,7 +3682,8 @@
   "raw_ebay": 47.49,
   "psa9": null,
   "psa10": null,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "The Sword of Hercules",
@@ -3484,7 +3698,8 @@
   "psa10": 241.0,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Item"
  },
  {
   "card": "Madam Mim - Purple Dragon",
@@ -3501,7 +3716,8 @@
   "gem_rate": 0.548,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "The Queen - Diviner",
@@ -3518,7 +3734,8 @@
   "gem_rate": 0.432,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Restoring Atlantis",
@@ -3535,7 +3752,8 @@
   "gem_rate": 0.324,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Zipper - Big Helper",
@@ -3548,7 +3766,8 @@
   "raw_ebay": 42.76,
   "psa9": 47.0,
   "psa10": 155.78,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Raya - Kumandran Rider",
@@ -3565,7 +3784,8 @@
   "gem_rate": 0.621,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Sisu - Divine Water Dragon",
@@ -3582,7 +3802,8 @@
   "gem_rate": 0.588,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Arthur - Wizard's Apprentice",
@@ -3599,7 +3820,8 @@
   "gem_rate": 0.61,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Un Poco Loco",
@@ -3614,7 +3836,8 @@
   "psa10": null,
   "growth": [
    "Coco 2 (Nov 2029)"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Sisu - Empowered Sibling",
@@ -3631,7 +3854,8 @@
   "gem_rate": 0.329,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Meilin Lee - Popular Red Panda",
@@ -3644,7 +3868,8 @@
   "raw_ebay": 47.93,
   "psa9": 46.63,
   "psa10": 164.48,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Royal Tantrum",
@@ -3661,7 +3886,8 @@
   "gem_rate": 0.584,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Finders Keepers",
@@ -3678,7 +3904,8 @@
   "gem_rate": 0.527,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "King Candy - Sweet Abomination",
@@ -3695,7 +3922,8 @@
   "gem_rate": 0.646,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Isabela Madrigal - Caring Cultivator",
@@ -3708,7 +3936,8 @@
   "raw_ebay": 45.01,
   "psa9": 55.0,
   "psa10": 158.5,
-  "growth": []
+  "growth": [],
+  "type": "Character"
  },
  {
   "card": "Prince Naveen - Ukulele Player",
@@ -3725,7 +3954,8 @@
   "gem_rate": 0.543,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Desperate Plan",
@@ -3742,7 +3972,8 @@
   "gem_rate": 0.364,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "The Family Scattered",
@@ -3755,7 +3986,8 @@
   "raw_ebay": 37.59,
   "psa9": 53.48,
   "psa10": 152.75,
-  "growth": []
+  "growth": [],
+  "type": "Action"
  },
  {
   "card": "Ratigan - Nefarious Criminal",
@@ -3772,7 +4004,8 @@
   "gem_rate": 0.321,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Basil - Disguised Detective",
@@ -3789,7 +4022,8 @@
   "gem_rate": 0.574,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Devil's Eye Diamond",
@@ -3806,7 +4040,8 @@
   "gem_rate": 0.32,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Item"
  },
  {
   "card": "Lady Tremaine - Imperious Queen",
@@ -3823,7 +4058,8 @@
   "gem_rate": 0.474,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Revive",
@@ -3840,7 +4076,8 @@
   "gem_rate": 0.49,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Gramma Tala - Spirit of the Ocean",
@@ -3855,7 +4092,8 @@
   "psa10": 145.5,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Namaari - Morning Mist",
@@ -3872,7 +4110,8 @@
   "gem_rate": 0.438,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "We Don’t Talk About Bruno",
@@ -3889,7 +4128,8 @@
   "gem_rate": 0.443,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Action"
  },
  {
   "card": "Sugar Rush Speedway - Finish Line",
@@ -3906,7 +4146,8 @@
   "gem_rate": 0.6,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "Pride Lands - Pride Rock",
@@ -3921,7 +4162,8 @@
   "psa10": 150.0,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "Maleficent's Staff",
@@ -3936,7 +4178,8 @@
   "psa10": 181.36,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Item"
  },
  {
   "card": "Ariel’s Grotto - A Secret Place",
@@ -3953,7 +4196,8 @@
   "gem_rate": 0.545,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "Snuggly Duckling - Disreputable Pub",
@@ -3970,7 +4214,8 @@
   "gem_rate": 0.448,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "RLS Legacy - Solar Galleon",
@@ -3985,7 +4230,8 @@
   "psa10": 59.04,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "Bad-Anon - Villain Support Center",
@@ -4002,7 +4248,8 @@
   "gem_rate": 0.427,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "Kuzco's Palace - Home of the Emperor",
@@ -4017,7 +4264,8 @@
   "psa10": null,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "Belle's House - Maurice's Workshop",
@@ -4032,7 +4280,8 @@
   "psa10": 60.34,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "Treasure Mountain - Azurite Sea Island",
@@ -4049,7 +4298,8 @@
   "gem_rate": 0.504,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "The Wall - Border Fortress",
@@ -4066,7 +4316,8 @@
   "gem_rate": 0.475,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "Ratigan's Party - Seedy Back Room",
@@ -4083,7 +4334,8 @@
   "gem_rate": 0.578,
   "growth": [
    "Older set"
-  ]
+  ],
+  "type": "Location"
  },
  {
   "card": "Elsa - Ice Maker",
@@ -4101,7 +4353,8 @@
    "Frozen 3 (Nov 2027)",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Let It Go",
@@ -4119,7 +4372,8 @@
    "Frozen 3 (Nov 2027)",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Other"
  },
  {
   "card": "Simba - Pride Protector",
@@ -4136,7 +4390,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Cinderella - Stouthearted",
@@ -4153,7 +4408,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Ursula - Deceiver",
@@ -4170,7 +4426,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mickey Mouse - Playful Sorcerer",
@@ -4187,7 +4444,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Ariel - Spectacular Singer",
@@ -4204,7 +4462,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Rapunzel - Gifted with Healing",
@@ -4221,7 +4480,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Elsa - Ice Maker",
@@ -4239,7 +4499,8 @@
    "Frozen 3 (Nov 2027)",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Elsa - Trusted Sister",
@@ -4257,7 +4518,8 @@
    "Frozen 3 (Nov 2027)",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Pegasus - Gift for Hercules",
@@ -4273,7 +4535,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Woody - Leader of the Toys",
@@ -4289,7 +4552,8 @@
   "growth": [
    "Classic character",
    "Limited event promo"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Let It Go",
@@ -4307,7 +4571,8 @@
    "Frozen 3 (Nov 2027)",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Other"
  },
  {
   "card": "Oswald - The Lucky Rabbit",
@@ -4323,7 +4588,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Tinker Bell - Giant Fairy",
@@ -4340,7 +4606,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mulan - Elite Archer",
@@ -4357,7 +4624,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Baymax - Armored Companion",
@@ -4374,7 +4642,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Simba - Pride Protector",
@@ -4391,7 +4660,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Jasmine - Royal Seafarer",
@@ -4408,7 +4678,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Cinderella - Stouthearted",
@@ -4425,7 +4696,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Iago - Out of Reach",
@@ -4441,7 +4713,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Judy Hopps - Uncovering Clues",
@@ -4457,7 +4730,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Kuzco - Temperamental Emperor",
@@ -4473,7 +4747,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Angel - Siren Singer",
@@ -4489,7 +4764,8 @@
   "growth": [
    "Lilo & Stitch 2 (May 2028)",
    "Limited event promo"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Anna - Trusting Sister",
@@ -4507,7 +4783,8 @@
    "Frozen 3 (Nov 2027)",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Vanellope von Schweetz - Sugar Rush Princess",
@@ -4523,7 +4800,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mulan - Charging Ahead",
@@ -4540,7 +4818,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mushu - Stealthy Dragon",
@@ -4555,7 +4834,8 @@
   "psa10": null,
   "growth": [
    "Limited event promo"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mad Hatter - Unruly Eccentric",
@@ -4571,7 +4851,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Dragon Fire",
@@ -4587,7 +4868,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Other"
  },
  {
   "card": "Bruno Madrigal - Undetected Uncle",
@@ -4603,7 +4885,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Dragon Fire",
@@ -4619,7 +4902,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Other"
  },
  {
   "card": "Pegasus - Gift for Hercules",
@@ -4635,7 +4919,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Pocahontas - Following the Wind",
@@ -4651,7 +4936,8 @@
   "growth": [
    "Classic character",
    "Limited event promo"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mulan - Charging Ahead",
@@ -4668,7 +4954,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Mr. Incredible - Taking Out the Trash",
@@ -4684,7 +4971,8 @@
   "growth": [
    "Incredibles 3 (Jun 2028)",
    "Limited event promo"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "A Whole New World",
@@ -4701,7 +4989,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Other"
  },
  {
   "card": "Elsa's Ice Palace - Place of Solitude",
@@ -4718,7 +5007,8 @@
    "Frozen 3 (Nov 2027)",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Héctor Rivera - Gone to Pieces",
@@ -4734,7 +5024,8 @@
   "growth": [
    "Coco 2 (Nov 2029)",
    "Limited event promo"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Invited to the Ball",
@@ -4750,7 +5041,8 @@
   "growth": [
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Other"
  },
  {
   "card": "Mickey Mouse - Brave Little Tailor",
@@ -4767,7 +5059,8 @@
    "Classic character",
    "Limited event promo",
    "Older set"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "Maleficent - Biding Her Time",
@@ -4783,7 +5076,8 @@
   "growth": [
    "Classic character",
    "Illustrious rarity"
-  ]
+  ],
+  "type": "Character"
  },
  {
   "card": "The Evil Queen - Commanding Presence",
@@ -4798,6 +5092,7 @@
   "psa10": null,
   "growth": [
    "Illustrious rarity"
-  ]
+  ],
+  "type": "Character"
  }
 ]

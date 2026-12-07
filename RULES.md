@@ -1,56 +1,58 @@
-# Steven's buying rules
+# Rules
 
-Every rule the scanner and the photo grading use. If a listing gets skipped, it's for a reason on this
-list, and the reason is named. Nothing gets skipped for a reason that isn't here. Changing a rule means
-changing it here and in the code at the same time.
+Copied from docs/Lorcana_Buying_Plan.pdf (Dec 4, 2026). The PDF is the source of truth: these change only when Steven says "change", and then the PDF changes first.
 
-## What we look for
-1. **Cards:** only cards on the watchlist (Iconic, Enchanted, Illustrious, serialized, and the scarce
-   promos: Challenge C1/C2, D23, Disney Cruise). **Characters only**: no songs, actions, items or locations.
-2. **Raw cards only.** Skip anything already graded (PSA, CGC, BGS, TAG, SGC, PCG, Beckett, ACE, AGS, HGA,
-   CCC, MNT, GMA).
-3. **English, US sellers only.** Skip Japanese, German, French and other non-English copies.
-4. **No fakes.** Skip listings that say proxy, orica, custom, replica, metal, art card.
-5. **One card per listing.** Lots and bundles are reported separately, not on the buy list.
-6. **Buy It Now listings** for the buy list. Quiet auctions (ending within 24 hours, 2 bids or fewer)
-   are reported separately.
+## Step 1: The card list
+1. Track every Iconic, every Enchanted, and the best promos (Challenge C1 and C2, D23, Disney Cruise). Characters only: no songs, actions, items or locations.
+2. Add new cards of the same kind as each new set comes out.
+3. For every card, keep the market price (TCGplayer), the PSA 9 price and the PSA 10 price.
+4. Market prices update every day. PSA 9 and PSA 10 prices update once a week.
 
-## Price
-7. **All-in price** = item price + shipping + 9% sales tax. Shipping is quoted to Queen Creek, AZ (85142).
-   If shipping can't be found, the offer is quoted as one "shipped" total.
-8. **BUY line: all-in at or under 90% of market** (TCGplayer market price).
-9. **Over the line: offer** the price that brings the all-in to 90% of market.
-10. **Skip listings asking more than 130% of market** (an offer of 70% of their price won't happen).
-11. **Max $200 market value per card.**
-12. **A PSA 9 has to cover the cost:** PSA 9 value at least the all-in price (at our offer) + $40
-    grading (PSA, $40 a card; any upcharge on a 10 is fine). A PSA 10 is only a bonus. If there's no PSA 9 sales data for a card, it stays on the list.
+## Step 2: Find
+5. Search eBay every day for every card on the list, so nothing good gets missed.
+6. Raw cards only. Skip cards already graded by PSA, CGC, BGS, TAG, SGC, PCG, Beckett, ACE, AGS, HGA, CCC, MNT or GMA.
+7. English cards from US sellers only.
+8. Skip listings that call themselves a proxy, orica, custom, replica, metal card or art card.
+9. One card per listing. Lots are left out for now.
+10. Seller feedback: at least 95% positive and at least 5 ratings.
+11. Price never removes a card. No price ceiling and no price cut-offs. We negotiate, so the asking price doesn't matter here.
 
-## Seller
-13. **Seller feedback: at least 95% positive and at least 5 ratings.** (Steven, Dec 1, 2026)
+## Step 3: Grade and rank (the Master List)
+12. Grade every listing's photos the way PSA would: centering front and back, all 8 corners, all 4 edges, the surface (front foil most of all), flatness, and signs of a fake (wrong back, flat foil, blurry text, wrong number or set symbol).
+13. Give every card a chance of a PSA 9 or 10. Be honest and conservative: a seller's "Light Play" label, glare or missing angles lower it.
+14. The 10 photos are the front, the back, and all 8 corners (4 front, 4 back), out of the sleeve. A card on a backer card or a stand is out of the sleeve. A penny sleeve, toploader or case is not. A sharp, high-resolution full shot of one side, with no glare on the corners, counts for that side's 4 corners.
+15. Never cut a card. Every card found goes on the Master List. Ranking decides the order, highest first, by:
+   - chance of a 9 or 10 (75% or better goes to the top)
+   - photo quality (cards whose photos are too poor to judge still make the list, lower down, marked "needs photos")
+   - classic Disney character
+   - big gap between the raw price and the PSA 9 or 10 price
+   - asking price compared with market
+16. Grade each listing once. Grade it again only if the seller adds photos or changes the price. New listings are marked NEW. Listings that sell or end drop off the list.
 
-## Photos
-14. **Never skip a listing for too few photos or stock photos.** The message asks for what's missing.
-15. **The 10 photos:** front, back, and all 8 corners, out of the sleeve. A card on a backer card or a
-    stand is out of the sleeve; a penny sleeve, toploader or case is not. A sharp, high-res full shot of
-    a side (no glare on the corners) covers that side's 4 corners.
-16. **Chance of a PSA 9** from the photos, honest and conservative. A seller's "LP" label, glare, or
-    missing angles lower it.
+## Step 4: Watch
+17. Add the Master List cards to your eBay watchlist, best-ranked first. Watching is what makes sellers send offers and price-drop emails.
+18. This is done through your Chrome, so it runs when your computer is on with Chrome open.
+19. Remove cards that sell or end. If the watchlist hits eBay's limit, remove cards with no offer after about a week to make room.
 
-## Sorting
-17. **BUY:** at or under the line, all 10 photos covered, 85%+ chance of a 9. No message; just buy.
-18. **LOOK:** at or under the line, all 10 covered, 60-85% chance. Steven's call.
-19. **ASK:** at or under the line, photos missing. Message asks for just those.
-20. **OFFER:** over the line. Message makes the offer (and asks for missing photos).
-21. **PASS:** a visible flaw that keeps it under a 9, real signs of a fake (wrong back, flat foil, blurry
-    text, wrong number or set symbol), or under 60% chance of a 9 from clear photos.
+## Step 5: Negotiate (the Negotiation List)
+20. A card goes on the Negotiation List when its seller sends you an offer or drops the price. These are read from the Offers page in My eBay and the price-drop alerts.
+21. Target price: 90% of market, all-in. All-in means price + shipping + 9% sales tax, with shipping to Queen Creek, AZ (85142). If the shipping isn't shown, the offer is one "shipped" total.
+22. Only ask for what's needed. If the price is already at or under 90% all-in, don't ask about price. If the listing already shows a photo, don't ask for it.
+23. Every message ends by saying you'll buy right away if the card checks out and you agree on the price.
 
-## The message
-22. One message, built by the scanner, never by hand. Only the card name, the price and the photo
-    request change:
-    "Hi! I've been looking for a [card] and yours looks great. Would you be open to [price]? That's
-    about what I can do right now. [If so, could you send [missing photos], out of the sleeve?] If we
-    can agree on a price [and the pictures look good], I'll buy it right away. Appreciate it!"
-    Price is written as "$X plus $Y shipping", "$X shipped", or "$X with the free shipping".
+| Price | Photos | What happens |
+|---|---|---|
+| At or under 90% | All 10 shown | Buy it. Accept the offer, no message. |
+| At or under 90% | Some missing | Ask only for the missing photos. |
+| Over 90% | All 10 shown | Ask for the 90% price only. |
+| Over 90% | Some missing | Ask for the 90% price and the missing photos. |
 
-## Hands off
-23. Nothing gets sent, offered or bought until Steven says which ones.
+**The message.** One message for every seller. Only the card, the price and the photo request change:
+
+> Hi! I've been looking for a [card] and yours looks great. Would you be open to [price]? That's about what I can do right now. [If so, could you send (only the missing photos), out of the sleeve?] If we can agree on a price [and the pictures look good], I'll buy it right away. Appreciate it!
+
+The price is written as "$X plus $Y shipping", "$X shipped" or "$X with the free shipping". When the price is already at or under 90%, the message only asks for the missing photos and says you'll buy at their price if they check out.
+
+## Step 6: Buy
+24. Buy the cards whose sellers say yes and whose photos check out.
+25. Nothing is sent, offered or bought until you say which ones. You make the final call on every purchase.

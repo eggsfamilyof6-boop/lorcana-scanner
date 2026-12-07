@@ -17,8 +17,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from .deals import bundles, classify, classify_lot, fake_flags, score, seller_board, summarize
-from .prices import refresh
-from .queue import QUEUE, build_queue, offer_message
+from . import master as ml
 from .ebay import Ebay
 from .match import Matcher, listing_kind
 
@@ -35,7 +34,10 @@ US_FILTERS = ["itemLocationCountry:US", "deliveryCountry:US"]
 
 
 def card_queries(watchlist):
+    """Rule 5: one search per card on the list, every day. Characters only (rule 1)."""
     for c in watchlist:
+        if c.get("type", "Character") != "Character":
+            continue
         name, _, version = c["card"].partition(" - ")
         yield f'lorcana {name} {version}'.strip()
 
@@ -128,41 +130,6 @@ def fmt(d):
     return line
 
 
-def write_queue(queue, eligible):
-    """The photo-check list for the Morning brief: Steven's main buying rule."""
-    now = datetime.now(PHOENIX)
-    md = [f"# Standing buy list - {now:%a %b %-d, %Y %-I:%M %p} AZ",
-          f"{eligible} raw watchlist listings fit the price band; top {len(queue)} listed for a photo check "
-          f"(rule: ~95% PSA 9 from the photos, all-in at or under {round(QUEUE['target_pct'] * 100)}% of market).\n"]
-    for r in queue:
-        tag = "BUY if photos pass" if r["action"] == "buy" else f"OFFER ${r['offer']} if photos pass"
-        md.append(f"- **{r['card']}** ({r['set']}, {r['rarity']}{'; ' + ', '.join(r['growth']) if r['growth'] else ''})")
-        md.append(f"  {tag}. Asking ${r['price']:,.2f} + ${r['ship']:,.2f} ship{'' if r['ship_known'] else ' (shipping unknown)'}"
-                  f" = ${r['all_in']:,.2f} all-in = {round(r['pct'] * 100)}% of market ${r['market']:,.2f}."
-                  f" PSA 9 ${r['psa9'] or 0:,.0f}, PSA 10 ${r['psa10'] or 0:,.0f}.")
-        offers = ""
-        if r["action"] == "offer":
-            offers = ", takes offers" if r["offers_on"] else ", no Best Offer (message the seller)"
-        md.append(f"  Seller {r['seller']} ({r['fb_pct']}%, {r['fb_score']}), listed {r['days_listed']} days"
-                  + offers + (", NEW" if r["new"] else ""))
-        md.append(f"  {r['url']}")
-        if r.get("photos"):
-            md.append(f"  Photos: {', '.join(r['photos'])}")
-        md.append(f"  Draft message (before the photo check): \"{offer_message(r)}\"")
-    if not queue:
-        md.append("No raw watchlist listings fit the price band this scan.")
-    seen_path = DATA / "seen.json"
-    seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
-    for r in queue:
-        seen.setdefault(r["id"], now.isoformat())
-    cutoff = now.timestamp() - 60 * 86400
-    seen = {k: v for k, v in seen.items() if datetime.fromisoformat(v).timestamp() >= cutoff}
-    seen_path.write_text(json.dumps(seen, indent=0))
-    (REPORTS / "queue_latest.md").write_text("\n".join(md) + "\n")
-    (REPORTS / "queue_latest.json").write_text(json.dumps(dict(time=now.isoformat(), eligible=eligible,
-                                                               queue=queue), indent=1))
-
-
 def write_report(deals, bundle_list, items_scanned, calls, mode, sellers=(), movers=()):
     REPORTS.mkdir(exist_ok=True)
     now = datetime.now(PHOENIX)
@@ -244,10 +211,7 @@ def main(argv=None):
     if not (os.environ.get("EBAY_CLIENT_ID") and os.environ.get("EBAY_CLIENT_SECRET")):
         print("eBay keys not set yet (EBAY_CLIENT_ID / EBAY_CLIENT_SECRET) - skipping scan.")
         return
-    watchlist = json.loads((DATA / "watchlist.json").read_text())
-    changed = refresh(watchlist)
-    (DATA / "watchlist.json").write_text(json.dumps(watchlist, indent=1, ensure_ascii=False))
-    print(f"prices refreshed: {changed} cards changed")
+    watchlist = json.loads((DATA / "watchlist.json").read_text())   # prices refreshed daily by scanner.prices
     ebay = Ebay()
     if a.seller:
         items, mode = [], f"seller {a.seller}"
@@ -277,16 +241,30 @@ def main(argv=None):
         d["fake_flags"] = fake_flags(d, copies)
         d["score"] = score(d)
     deals.sort(key=lambda d: -d["score"])
-    seen_path = DATA / "seen.json"
-    seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
-    if mode != "broad":
-        # the standing list is rebuilt on the 4:17 AM full scan (and seller tests), which searches every
-        # watchlist card; photos are not saved to the repo (they'd bloat it) - Steven's photo check
-        # happens in chat by opening each listing
-        queue, eligible = build_queue(matched, seen)
-        full_images(ebay, queue)
-        save_photos(queue)
-        write_queue(queue, eligible)
+    # Master List (rules 11-16): every eligible listing, nothing cut, each graded once
+    now = datetime.now(PHOENIX)
+    master = ml.load()
+
+    def still_live(iid):
+        try:
+            it = ebay.item(iid)
+        except Exception as e:
+            return "404" not in str(e) and "410" not in str(e)   # keep it unless eBay says it's gone
+        end = it.get("itemEndDate")
+        return not (end and datetime.fromisoformat(end.replace("Z", "+00:00")) < datetime.now(timezone.utc))
+
+    found, dropped = ml.update(master, matched, now, full=(mode == "full"), still_live=still_live)
+    # every photo of each listing waiting for a grade (search results only carry a few). The daily
+    # grading pass takes up to GRADE_PER_DAY listings, best-ranked first; the rest wait their turn.
+    waiting = [v["id"] for v in ml.ranked(master, now) if master[v["id"]].get("needs_grade")]
+    to_photo = [dict(id=i, images=master[i]["images"]) for i in waiting[:ml.GRADE_PER_DAY]]
+    full_images(ebay, [t for t in to_photo if not master[t["id"]].get("full_photos")])
+    for t in to_photo:
+        master[t["id"]].update(images=t["images"], full_photos=True)
+    save_photos(to_photo)
+    ml.save(master)
+    ml.write_reports(master, now, [t["id"] for t in to_photo], f"{mode} scan: {len(found)} eligible listings found"
+                     + (f", {len(dropped)} sold or ended and dropped" if dropped else "") + ".")
     movers = [c for c in watchlist if c.get("prev_market") and c.get("market")
               and abs(c["market"] / c["prev_market"] - 1) >= 0.20]
     write_report(deals, bundles(matched), len(items), ebay.calls, mode, seller_board(matched), movers)

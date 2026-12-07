@@ -79,73 +79,70 @@ if __name__ == "__main__":
     print("all offline tests passed")
 
 
-def test_queue():
-    from scanner.queue import build_queue, offer_for, all_in, QUEUE
+def _matched(rows):
     from scanner.deals import summarize
-    from scanner.match import Matcher
     m = Matcher(WATCH)
-    donald = card("Donald Duck - Flustered Sorcerer")
-    rows = [item("q1", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 0.78, ship=5),
-            item("q2", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 1.05, ship=5,
-                 opts=("FIXED_PRICE", "BEST_OFFER"), seller="s2"),
-            item("q3", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 1.6, seller="s3"),
-            item("q4", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 0.7, images=1, seller="s4")]
-    matched = []
+    out = []
     for it in rows:
         s = summarize(it, NOW)
         c, _ = m.match(s["title"])
-        matched.append((s, dict(c, psa9=c["market"] * 2), "raw"))   # PSA 9 rule isn't what this tests
-    saved_tax = QUEUE["tax_rate"]
-    QUEUE["tax_rate"] = 0.0  # numbers below are pre-tax
-    try:
-        q, n = build_queue(matched, {})
-    finally:
-        QUEUE["tax_rate"] = saved_tax
-    got = {r["id"]: r for r in q}
-    assert set(got) == {"q1", "q2", "q4"}, got.keys()  # one photo is no longer a reason to skip
-    assert got["q1"]["action"] == "buy" and got["q2"]["action"] == "offer"
-    off = got["q2"]["offer"]
-    assert abs((off + 5) - donald["market"] * QUEUE["target_pct"]) < 1.01, off
-    assert abs(all_in(100, 5, tax=0.09) - 114.45) < 0.01
-    assert offer_for(100, 5, tax=0.08) == int(100 * QUEUE["target_pct"] / 1.08 - 5)
+        out.append((s, c, listing_kind(s["title"])))
+    return out
 
 
-if __name__ == "__main__":
-    test_queue()
-    print("queue test passed")
-
-
-def test_graded_sorting():
-    from scanner.graded import sort_one
-    from scanner.queue import PHOTOS
-    base = dict(card="Mickey Mouse - Trumpeter", price=175.0, ship=0, offer=None, id="1", action="buy")
-    assert sort_one(base, {"chance_psa9": 0.9, "have_photos": PHOTOS})["verdict"] == "BUY"
-    assert sort_one(base, {"chance_psa9": 0.7, "have_photos": PHOTOS})["verdict"] == "LOOK"
-    r = sort_one(base, {"chance_psa9": 0.9, "have_photos": ["front", "back"]})
-    assert r["verdict"] == "ASK" and "8 corners" in r["message"]
-    assert sort_one(base, {"chance_psa9": 0.9, "have_photos": PHOTOS, "fake": True})["verdict"] == "PASS"
-    off = dict(base, action="offer", offer=156)
-    r = sort_one(off, {"chance_psa9": 0.8, "have_photos": PHOTOS})
-    assert r["verdict"] == "OFFER" and "$156" in r["message"] and "Could you send" not in r["message"]
-
-
-def test_queue_rules():
-    """Rule 11 ($200 cap), rule 1 (characters only), rule 12 (PSA 9 covers the cost)."""
-    from scanner.queue import build_queue, QUEUE
-    from scanner.deals import summarize
-    from scanner.match import Matcher
-    m = Matcher(WATCH)
+def test_master_list_keeps_every_price():
+    """Rules 1, 10, 11, 15: no price cut-offs, characters only, seller rule, nothing cut."""
+    from scanner import master as ml
     donald = card("Donald Duck - Flustered Sorcerer")
-    s = summarize(item("r1", "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted", donald["market"] * 0.8), NOW)
-    c, _ = m.match(s["title"])
-    low9 = dict(c, psa9=c["market"] * 0.5)
-    assert build_queue([(s, low9, "raw")], {})[0] == []
-    pricey = dict(c, market=500, psa9=2000)
-    assert build_queue([(s, pricey, "raw")], {})[0] == []
-    song = dict(c, card="Let It Go", psa9=c["market"] * 3)
-    assert build_queue([(s, song, "raw")], {})[0] == []
-    ok = dict(c, psa9=c["market"] * 3)
-    assert len(build_queue([(s, ok, "raw")], {})[0]) == 1
+    t = "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted"
+    rows = _matched([item("m1", t, donald["market"] * 0.7), item("m2", t, donald["market"] * 3, seller="s2"),
+                     item("m3", t, donald["market"] * 0.9, fb=90.0, seller="s3"),       # seller under 95%
+                     item("m4", t, donald["market"] * 0.9, opts=("AUCTION",), seller="s4")])
+    rows.append((rows[0][0] | {"id": "m5"}, dict(rows[0][1], type="Action"), "raw"))  # a song: not a character
+    master = {}
+    found, _ = ml.update(master, rows, NOW, full=True)
+    assert set(master) == {"m1", "m2"}, master.keys()     # 3x market stays on (rule 11)
+    assert all(r["needs_grade"] for r in master.values())
+
+
+def test_master_grades_once_and_ranks():
+    """Rules 15-16: graded once, regraded on a price or photo change, NEW, ended listings drop off."""
+    from scanner import master as ml
+    donald = card("Donald Duck - Flustered Sorcerer")
+    t = "Lorcana Donald Duck Flustered Sorcerer 209/204 Enchanted"
+    rows = _matched([item("g1", t, 100), item("g2", t, 120, seller="s2"), item("g3", t, 90, seller="s3")])
+    master = {}
+    ml.update(master, rows, NOW)
+    ml.apply_grades(master, {"g1": {"chance_psa9": 0.6, "have_photos": ["front"]},
+                             "g2": {"chance_psa9": 0.9, "have_photos": ["front", "back"]},
+                             "g3": {"chance_psa9": 0.95, "fake": True}}, NOW)
+    order = [v["id"] for v in ml.ranked(master, NOW)]
+    assert order == ["g2", "g1", "g3"], order               # 75%+ on top, fake last
+    later = NOW + timedelta(days=3)
+    ml.update(master, rows, later)
+    assert not any(r["needs_grade"] for r in master.values())          # same price and photos: no regrade
+    assert not any(v["new"] for v in ml.ranked(master, later))
+    moved = _matched([item("g1", t, 95), item("g2", t, 120, seller="s2", images=5)])
+    _, dropped = ml.update(master, moved, later, full=True, still_live=lambda i: False)
+    assert master["g1"]["needs_grade"] and master["g2"]["needs_grade"]   # new price; new photos
+    assert "g3" not in master and dropped == [donald["card"]]           # sold or ended (rule 16)
+
+
+def test_negotiation_table_and_message():
+    """Rules 21-23: 90% all-in, only ask for what's needed, one message."""
+    from scanner.queue import negotiate, all_in, offer_for, PHOTOS
+    base = dict(card="Olaf - Happy Passenger", id="1", market=100.0, ship=5.0, ship_known=True)
+    r = negotiate(dict(base, price=75, missing_photos=[]))
+    assert r["under"] and r["message"] == "" and r["case"].startswith("Buy it")
+    r = negotiate(dict(base, price=75, missing_photos=PHOTOS[2:]))
+    assert "8 corners" in r["message"] and "open to" not in r["message"] and "at your price" in r["message"]
+    r = negotiate(dict(base, price=95, missing_photos=[]))
+    assert r["offer"] == offer_for(100, 5) and "could you send" not in r["message"] and "right away" in r["message"]
+    assert abs(all_in(r["offer"], 5) - 90) < 1.1
+    r = negotiate(dict(base, price=95, missing_photos=PHOTOS))
+    assert "front and back" in r["message"] and "pictures look good" in r["message"]
+    r = negotiate(dict(base, price=95, ship_known=False, missing_photos=[]))
+    assert f"${r['offer']} shipped" in r["message"]
 
 
 def test_market_index_and_box_dip():

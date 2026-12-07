@@ -1,16 +1,19 @@
 # Daily photo grading (Claude)
 
-Every morning, after the 4:17 AM AZ full scan, Claude grades the photos of every listing on the
-buy list and writes Steven's final list. Steven reads it in chat by asking "what you got today".
+Plan step 3 (rules 12-16 of docs/Lorcana_Buying_Plan.pdf). Every morning at 4:47 AM AZ, after the
+2:17 AM full scan, Claude grades the photos of the Master List listings waiting for a grade and
+re-ranks the list. Steven reads it in chat by asking "what you got today".
 
 ## Steps
 
 1. Clone this repo. Get today's photos:
    `git fetch origin photos && git worktree add ../photos origin/photos`
-   The photos branch has `queue_latest.json` and `photos/<item id>/1.jpg, 2.jpg, ...`.
-2. Check `../photos/queue_latest.json` is from today's scan (its `time` is within the last 6 hours).
-   If not, stop: there's nothing new to grade.
-3. For every listing in `queue`, open every photo (Read tool) and grade it like a PSA grader:
+   The photos branch has `to_grade.json` and `photos/<item id>/1.jpg, 2.jpg, ...`.
+2. Check `../photos/to_grade.json` is from today's scan (its `time` is within the last 6 hours).
+   If not, stop: there's nothing new to grade. These are the Master List listings that have never been
+   graded, or whose seller changed the price or the photos (rule 16). Up to 60 a day, best-ranked first;
+   the rest wait for the next day. Nothing is skipped for its price (rule 11).
+3. For every listing in `listings`, open every photo (Read tool) and grade it like a PSA grader (rule 12):
    - Centering front and back. PSA 9 needs about 60/40 or better; a 10 about 55/45 front, 75/25 back.
      Measure it, don't eyeball it, with `scanner/centering.py` (`pip install opencv-python-headless`):
      `--grid` to find rows/columns, `--strip-y ROW --range A,B --out f.jpg` (or `--strip-x`) for a
@@ -39,14 +42,15 @@ buy list and writes Steven's final list. Steven reads it in chat by asking "what
    - Sort every flaw into fixable (dirt, haze, fingerprints, curl/warp, small dents, a light bend;
      Steven cleans and presses cards, never recolors or trims) and not fixable (whitening, chips, sharp
      creases, off-centering). Cards whose only flaws are fixable are Steven's best buys.
-5. Give each listing a chance of PSA 9 or better (0 to 1). Be honest and conservative: a seller's
-   "LP" label, glare over the surface, or missing angles all lower it.
-6. Write `data/grades.json` (format at the top of `scanner/graded.py`), then run
-   `python -m scanner.graded`. It sorts every card into BUY / LOOK / ASK / OFFER / PASS and writes the
-   seller message (only asks for photos the listing doesn't already show).
-7. Commit `data/grades.json` and `reports/graded_latest.*` and push (`git pull --rebase` first).
+5. Give each listing a chance of a PSA 9 or 10 (0 to 1, rule 13). Be honest and conservative: a
+   seller's "LP" label, glare over the surface, or missing angles all lower it. If the photos are too
+   poor to judge at all, set `needs_photos: true` (rule 15: it stays on the list, lower down).
+6. Write `data/grades.json` (format at the top of `scanner/master.py`), then run
+   `python -m scanner.master --apply-grades`. It stores each grade with the price and photos it was
+   given for and re-ranks the Master List (`reports/master_latest.md`).
+7. Commit `data/grades.json`, `data/master.json` and `reports/master_latest.*` and push (`git pull --rebase` first).
 
-Only skip a listing for a reason in RULES.md. Do not message Steven. His Morning brief is his only daily message.
+Never remove a listing (rule 15). Do not message Steven. His Morning brief is his only daily message.
 
 ## Price and shipping
 
@@ -55,18 +59,7 @@ The all-in price must use the real shipping. The scanner asks eBay for shipping 
 shipping line (or "See details" for the ZIP); if it still can't be found, the message quotes one
 "shipped" total.
 
-## The message
+## The message and steps 4-6
 
-There is exactly one message, built by `scanner.queue.offer_message`. Never write a message by hand.
-Only three things change: the card name, the price (item price plus shipping, one shipped total, or
-"with the free shipping"), and which of the 10 photos to ask for (none if the listing has them all).
-
-## "What you got today" (in chat)
-
-Read `reports/graded_latest.md` from this repo and give Steven, best first:
-- BUY: card, chance of a 9, what the photos show, all-in price and % of market, link.
-- LOOK: same, flagged as his call.
-- ASK and OFFER: same, plus the ready-to-send message, copied exactly from graded_latest.md.
-Skip PASS unless he asks. Also check reports/watched_sellers.md and tell him if a watched seller
-has listed something new (e.g. a 3rd Enchanted at First Born Collectibles). Before Steven acts on one, re-open the listing to make sure it's still up
-and the price hasn't changed. Only send a message, make an offer, or buy after he says which ones.
+The Master List has no messages. Messages belong to the Negotiation List (step 5): see STEPS_4_TO_6.md.
+There is exactly one message, built by `scanner.queue.offer_message` / `negotiate`. Never write one by hand.
