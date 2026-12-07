@@ -1,91 +1,91 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-07",
  "index": {
   "1": {
    "median": 0.0,
    "cards": 289,
-   "up": 6,
-   "down": 46,
+   "up": 16,
+   "down": 87,
    "top": [
+    [
+     "Belle's House - Maurice's Workshop",
+     "Enchanted",
+     0.04929275610801542
+    ],
+    [
+     "Pocahontas - Peacekeeper",
+     "Iconic",
+     0.03538744246129233
+    ],
     [
      "A Whole New World",
      "Promo - Challenge prize (C1)",
-     0.11124845488257118
-    ],
-    [
-     "Buzz Lightyear - Jungle Ranger",
-     "Iconic",
-     0.01527118780372927
-    ],
-    [
-     "Dragon Fire",
-     "Promo - Challenge prize (C1)",
-     0.015030674846625791
+     0.028921023359288034
     ]
    ],
    "bottom": [
     [
-     "Mr. Incredible - Taking Out the Trash",
+     "Angel - Siren Singer",
      "Promo - D23 event",
-     -0.14878268710550047
+     -0.12741046831955927
     ],
     [
-     "Ursula - Deceiver",
+     "Vanellope von Schweetz - Sugar Rush Princess",
      "Promo - D23 event",
-     -0.1428571428571429
+     -0.10021474588403712
     ],
     [
-     "Tod - Knows All the Tricks",
+     "Wreck-It Ralph - Big Lug",
      "Enchanted",
-     -0.07236890490549386
+     -0.09145607701564384
     ]
    ]
   },
   "7": {
-   "median": -0.021594684385381924,
+   "median": -0.007839127471029328,
    "cards": 289,
-   "up": 42,
-   "down": 171,
+   "up": 25,
+   "down": 125,
    "top": [
     [
      "A Whole New World",
      "Promo - Challenge prize (C1)",
-     0.304789550072569
+     0.17834394904458595
     ],
     [
-     "Ariel - Adventurous Collector",
+     "Belle's House - Maurice's Workshop",
      "Enchanted",
-     0.07097203047502165
+     0.04929275610801542
     ],
     [
-     "Show Me More!",
-     "Enchanted",
-     0.05739152371342082
+     "Pocahontas - Peacekeeper",
+     "Iconic",
+     0.048328712615940184
     ]
    ],
    "bottom": [
-    [
-     "Mr. Incredible - Taking Out the Trash",
-     "Promo - D23 event",
-     -0.39949109414758277
-    ],
     [
      "Ursula - Deceiver",
      "Promo - D23 event",
      -0.33333333333333337
     ],
     [
-     "Pocahontas - Following the Wind",
+     "Mr. Incredible - Taking Out the Trash",
      "Promo - D23 event",
-     -0.2694541231126596
+     -0.3048411497730712
+    ],
+    [
+     "Cinderella - Stouthearted",
+     "Promo - D23 event",
+     -0.16863905325443784
     ]
    ]
   },
   "30": {
-   "median": -0.046866678501686465,
+   "median": -0.049447598588307606,
    "cards": 289,
-   "up": 54,
-   "down": 198,
+   "up": 53,
+   "down": 208,
    "top": [
     [
      "Ursula - Deceiver",
@@ -95,29 +95,29 @@
     [
      "A Whole New World",
      "Promo - Challenge prize (C1)",
-     0.16753246753246764
+     0.26538987688098503
     ],
     [
-     "Winnie the Pooh - Hunny Wizard",
+     "Belle's House - Maurice's Workshop",
      "Enchanted",
-     0.14037151746670729
+     0.113739763421292
     ]
    ],
    "bottom": [
     [
      "Mr. Incredible - Taking Out the Trash",
      "Promo - D23 event",
-     -0.47584675180455305
+     -0.49142224681793034
+    ],
+    [
+     "Anna - Trusting Sister",
+     "Promo - Disney Cruise",
+     -0.41623231571109454
     ],
     [
      "Pocahontas - Following the Wind",
      "Promo - D23 event",
-     -0.4165120593692022
-    ],
-    [
-     "Shere Khan - Ruthless Entrepreneur",
-     "Enchanted",
-     -0.39810938555030384
+     -0.3980083520719564
     ]
    ]
   }
@@ -126,171 +126,171 @@
   {
    "set": 15,
    "name": "Into the Inkdark",
-   "price": 283.99,
+   "price": 276.9,
    "presale": true,
-   "d7": -0.03421186872980786,
-   "d30": -0.05099415204678359,
+   "d7": -0.03232570330246376,
+   "d30": -0.0728277247614264,
    "high90": 299.99,
-   "low90": 283.99,
-   "off_high": -0.053335111170372373,
+   "low90": 276.9,
+   "off_high": -0.07696923230774366,
    "dip": false,
-   "days": 39
+   "days": 40
   },
   {
    "set": 14,
    "name": "Hyperia City",
-   "price": 123.87,
+   "price": 123.01,
    "presale": false,
    "d7": null,
    "d30": null,
    "high90": 133.92,
-   "low90": 123.87,
-   "off_high": -0.07504480286738335,
+   "low90": 123.01,
+   "off_high": -0.08146654719235347,
    "dip": false,
-   "days": 2
+   "days": 3
   },
   {
    "set": 13,
    "name": "Attack of the Vine!",
-   "price": 176.94,
+   "price": 176.86,
    "presale": false,
-   "d7": 0.019357068786726606,
-   "d30": 0.0033456195066630112,
-   "high90": 217.7,
+   "d7": 0.0009621370762353809,
+   "d30": 0.006258534365043422,
+   "high90": 216.31,
    "low90": 171.24,
-   "off_high": -0.1872301332108406,
+   "off_high": -0.1823771439138273,
    "dip": true,
-   "days": 125
+   "days": 126
   },
   {
    "set": 12,
    "name": "Wilds Unknown",
-   "price": 220.75,
+   "price": 220.92,
    "presale": false,
-   "d7": 0.027174165929924277,
-   "d30": -0.04009218593729613,
+   "d7": 0.019050694220213105,
+   "d30": -0.013265442851400189,
    "high90": 241.68,
    "low90": 213.91,
-   "off_high": -0.08660211850380672,
+   "off_high": -0.0858987090367429,
    "dip": false,
-   "days": 206
+   "days": 207
   },
   {
    "set": 11,
    "name": "Winterspell",
-   "price": 223.18,
+   "price": 224.27,
    "presale": false,
-   "d7": -0.02647764449291168,
-   "d30": -0.08088295857013417,
+   "d7": 0.01227713834348898,
+   "d30": -0.05359328185002321,
    "high90": 268.13,
    "low90": 220.32,
-   "off_high": -0.16764256144407563,
+   "off_high": -0.1635773691865885,
    "dip": true,
-   "days": 206
+   "days": 207
   },
   {
    "set": 10,
    "name": "Whispers in the Well",
-   "price": 233.28,
+   "price": 238.53,
    "presale": false,
-   "d7": 0.04731974499416358,
-   "d30": 0.08694436678781092,
+   "d7": 0.03376094305278654,
+   "d30": 0.11975401370763294,
    "high90": 244.78,
-   "low90": 199.04,
-   "off_high": -0.04698096249693606,
+   "low90": 205.58,
+   "off_high": -0.025533131791813046,
    "dip": false,
-   "days": 206
+   "days": 207
   },
   {
    "set": 9,
    "name": "Fabled",
-   "price": 804.75,
+   "price": 802.43,
    "presale": false,
    "d7": null,
    "d30": null,
    "high90": 804.75,
-   "low90": 804.75,
-   "off_high": 0.0,
+   "low90": 802.43,
+   "off_high": -0.0028828828828829645,
    "dip": false,
-   "days": 2
+   "days": 3
   },
   {
    "set": 8,
    "name": "Reign of Jafar",
-   "price": 155.54,
+   "price": 156.94,
    "presale": false,
-   "d7": 0.01078762672212119,
-   "d30": -0.004225352112676051,
-   "high90": 156.2,
-   "low90": 137.02,
-   "off_high": -0.004225352112676051,
+   "d7": 0.017307318337978828,
+   "d30": 0.0047375160051217335,
+   "high90": 156.94,
+   "low90": 141.42,
+   "off_high": 0.0,
    "dip": false,
-   "days": 206
+   "days": 207
   },
   {
    "set": 7,
    "name": "Archazia's Island",
-   "price": 132.81,
+   "price": 132.71,
    "presale": false,
-   "d7": -0.05453121662988536,
-   "d30": -0.10384615384615381,
+   "d7": -0.009626865671641727,
+   "d30": -0.0941296928327644,
    "high90": 149.24,
    "low90": 131.19,
-   "off_high": -0.1100911283838113,
+   "off_high": -0.1107611900294827,
    "dip": true,
-   "days": 206
+   "days": 207
   },
   {
    "set": 6,
    "name": "Azurite Sea",
-   "price": 119.11,
+   "price": 118.71,
    "presale": false,
-   "d7": 0.0015977127480659714,
-   "d30": -0.014968574263976242,
+   "d7": -0.002772177419354982,
+   "d30": -0.01362692147901956,
    "high90": 121.74,
-   "low90": 113.75,
-   "off_high": -0.021603417118449153,
+   "low90": 115.22,
+   "off_high": -0.024889107934943366,
    "dip": false,
-   "days": 206
+   "days": 207
   },
   {
    "set": 5,
    "name": "Shimmering Skies",
-   "price": 144.97,
+   "price": 144.39,
    "presale": false,
-   "d7": -0.018416954431579646,
-   "d30": -0.02000946393564529,
+   "d7": -0.022542648253452535,
+   "d30": -0.03145961899651206,
    "high90": 150.01,
-   "low90": 136.1,
-   "off_high": -0.033597760149323364,
+   "low90": 136.38,
+   "off_high": -0.03746416905539629,
    "dip": false,
-   "days": 206
+   "days": 207
   },
   {
    "set": 4,
    "name": "Ursula's Return",
-   "price": 127.24,
+   "price": 127.49,
    "presale": false,
-   "d7": -0.023858841580360557,
-   "d30": -0.02198308993082243,
+   "d7": -0.0035172737220572348,
+   "d30": -0.025156751796910903,
    "high90": 133.38,
    "low90": 119.72,
-   "off_high": -0.046033888139151324,
+   "off_high": -0.04415954415954415,
    "dip": false,
-   "days": 206
+   "days": 207
   },
   {
    "set": 3,
    "name": "Into the Inklands",
-   "price": 115.77,
+   "price": 114.83,
    "presale": false,
-   "d7": -0.026815736381977096,
-   "d30": -0.04488078541374474,
+   "d7": -0.013403213334478914,
+   "d30": -0.0416458020363879,
    "high90": 128.64,
-   "low90": 115.77,
-   "off_high": -0.10004664179104472,
+   "low90": 114.83,
+   "off_high": -0.107353855721393,
    "dip": true,
-   "days": 206
+   "days": 207
   },
   {
    "set": 2,
@@ -303,20 +303,20 @@
    "low90": 172.45,
    "off_high": -0.0034672060098238644,
    "dip": false,
-   "days": 2
+   "days": 3
   },
   {
    "set": 1,
    "name": "The First Chapter",
-   "price": 416.72,
+   "price": 417.99,
    "presale": false,
    "d7": null,
    "d30": null,
-   "high90": 416.72,
+   "high90": 417.99,
    "low90": 415.31,
    "off_high": 0.0,
    "dip": false,
-   "days": 2
+   "days": 3
   }
  ]
 }
