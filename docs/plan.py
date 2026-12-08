@@ -108,6 +108,19 @@ h("Step 6: Buy")
 rule("Buy the cards whose sellers say yes and whose photos check out.")
 rule("<b>Nothing is sent, offered or bought until you say which ones.</b> You make the final call on every purchase.")
 
+h("The daily dashboard (added Dec 7, 2026)")
+p("One page to check each morning, refreshed after the 2:17 AM scan and the 4:47 AM grading. It only shows numbers and "
+  "the to-do list; it never buys, offers or messages anyone (rule 25 still holds).")
+for t in ["<b>Today:</b> a one- or two-screen summary: what to do today, the watchlist's direction this week, the biggest movers, boxes on a dip.",
+          "<b>Booster boxes:</b> every set's box price and its day, week and month change, plus <b>Box EV</b> (what the cards in an average box "
+          "are worth at TCGplayer market), <b>Base EV</b> (the same without Enchanted and Iconic) and the return per $1. Pull rates come from "
+          "The Deck Box's opening counts; cards under $0.35 count as $0.",
+          "<b>Card prices:</b> every watchlist card's TCGplayer market price, its day, week and month change, how far under its 90-day high "
+          "(DIP = 10%+), and the 90% all-in buy price.",
+          "<b>eBay prices:</b> every watchlist card's eBay raw, PSA 9 and PSA 10 prices and how they moved.",
+          "<b>eBay listings:</b> the Master List and Negotiation List, ranked as in Steps 3 and 5. Fills in once eBay approves the developer account."]:
+    story.append(Paragraph("&bull; " + t, B)); story.append(Spacer(1, 3))
+
 h("Where things stand")
 p("<b>Already built:</b> the card list (295 cards with prices, PSA 9 and 10 values and growth notes), the eBay matching and fake filters, "
   "the photo grading instructions, the daily grading task (4:47 AM), and the standard message.")

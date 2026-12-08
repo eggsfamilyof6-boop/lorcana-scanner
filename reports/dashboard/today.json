@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-07",
+ "watchlist_week": -0.0083,
+ "cards_up": 18,
+ "cards_down": 102,
+ "cards_priced": 227,
+ "best_return_box": "Hyperia City",
+ "best_return": 0.769,
+ "top_up": [
+  {
+   "card": "Pocahontas - Peacekeeper",
+   "rarity": "Iconic",
+   "change_week": 0.0483,
+   "market": 1138.16
+  },
+  {
+   "card": "Cinderella - Stouthearted",
+   "rarity": "Promo - Challenge prize (C1)",
+   "change_week": 0.0454,
+   "market": 1033.14
+  },
+  {
+   "card": "Marie - Caught in the Act",
+   "rarity": "Enchanted",
+   "change_week": 0.0391,
+   "market": 129.94
+  },
+  {
+   "card": "Miguel Rivera - Street Musician",
+   "rarity": "Enchanted",
+   "change_week": 0.0226,
+   "market": 92.19
+  },
+  {
+   "card": "Tiana - Party Hostess",
+   "rarity": "Enchanted",
+   "change_week": 0.0188,
+   "market": 76.49
+  }
+ ],
+ "top_down": [
+  {
+   "card": "Ursula - Deceiver",
+   "rarity": "Promo - D23 event",
+   "change_week": -0.3333,
+   "market": 300.0
+  },
+  {
+   "card": "Mr. Incredible - Taking Out the Trash",
+   "rarity": "Promo - D23 event",
+   "change_week": -0.3048,
+   "market": 9.19
+  },
+  {
+   "card": "Cinderella - Stouthearted",
+   "rarity": "Promo - D23 event",
+   "change_week": -0.1686,
+   "market": 39.34
+  },
+  {
+   "card": "Angel - Siren Singer",
+   "rarity": "Promo - D23 event",
+   "change_week": -0.1594,
+   "market": 38.01
+  },
+  {
+   "card": "Tod - Knows All the Tricks",
+   "rarity": "Enchanted",
+   "change_week": -0.1147,
+   "market": 120.38
+  }
+ ],
+ "listings": 0,
+ "ebay_ready": false,
+ "todo": [
+  "eBay listings start showing once eBay approves the developer account.",
+  "Booster boxes on a dip (10%+ under their 90-day high): Attack of the Vine!, Winterspell, Archazia's Island, Into the Inklands.",
+  "8 watchlist card(s) down 10%+ this week: cheaper targets if you're buying."
+ ]
+}

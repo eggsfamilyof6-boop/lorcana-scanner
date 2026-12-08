@@ -1,0 +1,20 @@
+{
+ "_about": "Average cards per 24-pack booster box, by rarity. Each pack: 6 commons, 3 uncommons, 2 rare-or-better, 1 foil of any rarity (Epic, Enchanted and Iconic come in the foil slot). Ravensburger publishes no odds, so these come from The Deck Box's opening counts (44 boxes / 1,056 packs per set; docs.google.com/spreadsheets/d/1XnEQckACvzGP9FfNxrJzDmg08webvg-AMlTTM9v72eQ) as summarised by NerdSnack (nerdsnack.com/lorcana-pull-rates). Enchanted and Iconic use the pooled rate for each group of sets, so one lucky or unlucky case doesn't swing a set. Foil commons/uncommons fill whatever is left of the 24 foil slots (2/3 common, 1/3 uncommon). Change these numbers only when Steven says change.",
+ "bulk_under": 0.35,
+ "groups": {
+  "sets_1_to_8": {"sets": [1, 2, 3, 4, 5, 6, 7, 8],
+   "note": "No Epic or Iconic yet. Rare/Super Rare/Legendary split from Fabled counts; Enchanted pooled from sets 3, 5-8: 49 in 4,896 packs (about 1 in 100).",
+   "box": {"Common": 144, "Uncommon": 72, "Rare": 32.2, "Super Rare": 11.8, "Legendary": 4.0,
+           "Rare foil": 3.4, "Super Rare foil": 1.2, "Legendary foil": 0.4, "Enchanted": 0.245}},
+  "sets_9_to_11": {"sets": [9, 10, 11],
+   "note": "Fabled, Whispers in the Well, Winterspell. 24 Enchanteds and 2 Iconics in 3,168 packs; Epic 1.5 per box.",
+   "box": {"Common": 144, "Uncommon": 72, "Rare": 32.2, "Super Rare": 11.8, "Legendary": 4.0,
+           "Rare foil": 3.4, "Super Rare foil": 1.2, "Legendary foil": 0.4,
+           "Epic": 1.5, "Enchanted": 0.18, "Iconic": 0.015}},
+  "sets_12_up": {"sets": [12, 13, 14, 15],
+   "note": "Wilds Unknown on (more Legendaries and Epics). 41 Enchanteds and 2 Iconics in 3,168 packs; splits from Hyperia City counts. Into the Inkdark assumed the same until it is opened.",
+   "box": {"Common": 144, "Uncommon": 72, "Rare": 31.4, "Super Rare": 10.5, "Legendary": 6.1,
+           "Rare foil": 4.3, "Super Rare foil": 1.4, "Legendary foil": 0.6,
+           "Epic": 2.3, "Enchanted": 0.31, "Iconic": 0.015}}
+ }
+}

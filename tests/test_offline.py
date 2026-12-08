@@ -168,3 +168,27 @@ def test_centering_ratio_and_verdict():
     assert centering_from(0, 40, 960, 1000, side="front")["verdict"] == "OK for a PSA 10"
     assert centering_from(0, 58, 958, 1000, side="front")["verdict"].endswith("PSA 9")
     assert centering_from(0, 80, 980, 1000, side="back")["verdict"] == "OK for a PSA 9"
+
+
+def test_box_ev_and_return():
+    from scanner import dashboard
+    cards = [{"id": f"set14-{n:03d}", "number": f"{n}/204", "rarity": r}
+             for n, r in [(1, "Common"), (2, "Uncommon"), (3, "Rare"), (4, "Super Rare"), (204, "Legendary")]]
+    rar = dashboard.rarities(cards)
+    assert rar[14]["Enchanted"] == list(range(223, 241)) and rar[14]["Iconic"] == [241, 242]
+    prices = [{"set": 14, "extNumber": "3", "marketPrice": "1.00", "subTypeName": "Normal"},
+              {"set": 14, "extNumber": "3", "marketPrice": "99", "subTypeName": "Normal", "x": 0} | {"extNumber": "3/special"},
+              {"set": 14, "extNumber": "1", "marketPrice": "0.10", "subTypeName": "Normal"},
+              {"set": 14, "extNumber": "223", "marketPrice": "100", "subTypeName": "Holofoil"}]
+    table = dashboard.price_table(prices)
+    rates = {"groups": {"g": {"sets": [14], "box": {"Common": 144, "Rare": 30, "Enchanted": 0.5}}}}
+    box, base, _ = dashboard.box_ev(14, rar, table, rates, 0.35)
+    assert (box, base) == (80.0, 30.0), (box, base)   # 30 rares x $1 + 0.5 x $100; bulk commons count $0
+
+
+if __name__ == "__main__":
+    import sys
+    mod = sys.modules[__name__]
+    for name in sorted(n for n in dir(mod) if n.startswith("test_")):
+        getattr(mod, name)()
+    print("all offline tests passed")

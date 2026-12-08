@@ -60,12 +60,15 @@ jobs:
           if [ -n "$SELLER" ]; then python -m scanner.run --seller "$SELLER"
           elif [ "$FULL" = "true" ] || [ "$SCHEDULE" = "17 9 * * *" ]; then python -m scanner.run --full
           else python -m scanner.run; fi
+      - name: Dashboard data (box EV, card and eBay prices, listings, today's summary)
+        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '17 9 * * *')
+        run: python -m scanner.dashboard
       - name: Save report
         if: always()
         run: |
           git config user.name "lorcana-scanner"
           git config user.email "actions@users.noreply.github.com"
-          git add reports data/seen.json data/watchlist.json data/master.json data/price_history.json data/sealed_map.json 2>/dev/null || git add reports data/seen.json data/watchlist.json data/master.json
+          git add reports data/seen.json data/watchlist.json data/master.json data/price_history.json data/sealed_map.json data/ev_history.json data/ebay_history.json 2>/dev/null || git add reports data/seen.json data/watchlist.json data/master.json
           git commit -m "scan $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
           git pull --rebase
           git push
