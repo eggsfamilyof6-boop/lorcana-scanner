@@ -165,7 +165,7 @@ def ebay_rows(watchlist, ebay_hist, today):
     rows = []
     for c in watchlist:
         h = ebay_hist.get(card_key(c), {})
-        row = dict(card=c["card"], rarity=c["rarity"], set=c["set"])
+        row = dict(card=c["card"], rarity=c["rarity"], set=c["set"], number=c.get("number"))
         for f in ("raw_ebay", "psa9", "psa10"):
             series = {d: v[f] for d, v in h.items() if v.get(f)}
             row[f] = c.get(f)
