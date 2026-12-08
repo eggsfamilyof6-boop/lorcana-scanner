@@ -12,6 +12,7 @@ Files (each {"date", "rows"} or a summary object), read by Steven's Lorcana dash
   ebay.json      every watchlist card's eBay prices (raw, PSA 9, PSA 10) and how they moved
   listings.json  the Master List: eBay listings to watch and negotiate (rules 15-22)
   today.json     the one-page summary
+  all.json       all of the above in one file (what the dashboard page reads)
 
 Box EV: for each rarity, the cards an average box holds (data/pull_rates.json) times the average price of
 that rarity's cards in the set. Cards under $0.35 count as $0 (bulk). Prices: TCGplayer market via
@@ -264,6 +265,9 @@ def main():
         (OUT / f"{name}.json").write_text(json.dumps(dict(date=d, rows=rows), indent=1, ensure_ascii=False))
     s = summary(boxes, cards, listings, today, ebay_ready=bool(master))
     (OUT / "today.json").write_text(json.dumps(s, indent=1, ensure_ascii=False))
+    # one file with everything, so the dashboard page makes a single read when it opens
+    (OUT / "all.json").write_text(json.dumps(dict(date=d, today=s, boxes=boxes, cards=cards, ebay=ebay,
+                                                  listings=listings), separators=(",", ":"), ensure_ascii=False))
     EV_HISTORY.write_text(json.dumps(ev_hist, separators=(",", ":"), sort_keys=True) + "\n")
     EBAY_HISTORY.write_text(json.dumps(ebay_hist, separators=(",", ":"), sort_keys=True) + "\n")
     for b in boxes:
