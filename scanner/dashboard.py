@@ -12,7 +12,7 @@ Files (each {"date", "rows"} or a summary object), read by Steven's Lorcana dash
   ebay.json      every watchlist card's eBay prices (raw, PSA 9, PSA 10) and how they moved
   listings.json  the Master List: eBay listings to watch and negotiate (rules 15-22)
   today.json     the one-page summary
-  page_*.json    what the dashboard page reads: today + boxes + listings, cards, eBay (compact)
+  page_*.json    what the dashboard page reads: today + boxes + listings, and the cards (with eBay prices) in 4 small files
 
 Box EV: for each rarity, the cards an average box holds (data/pull_rates.json) times the average price of
 that rarity's cards in the set. Cards under $0.35 count as $0 (bulk). Prices: TCGplayer market via
@@ -36,6 +36,7 @@ EV_HISTORY, EBAY_HISTORY = DATA / "ev_history.json", DATA / "ebay_history.json"
 BUY_PCT = 0.90        # rule 21: target 90% of market, all-in
 DIP_PCT = 0.10
 TOP_CHANCE = 0.75     # rule 15
+CHUNKS = 4            # card files for the dashboard page
 FOILED = {"Epic", "Enchanted", "Iconic"}   # always foil; they come in the foil slot
 
 
@@ -265,17 +266,24 @@ def main():
         (OUT / f"{name}.json").write_text(json.dumps(dict(date=d, rows=rows), indent=1, ensure_ascii=False))
     s = summary(boxes, cards, listings, today, ebay_ready=bool(master))
     (OUT / "today.json").write_text(json.dumps(s, indent=1, ensure_ascii=False))
-    # what the dashboard page reads: three small files (a single big one is too large for the page to load).
-    # Card tables go as columns + rows of values to keep them small.
-    def compact(rows, drop=()):
-        cols = [c for c in (rows[0] if rows else {}) if c not in drop]
-        return dict(date=d, columns=cols, rows=[[r[c] for c in cols] for r in rows])
+    # what the dashboard page reads. Each answer has to stay small (about 10 KB) or the page can't load it,
+    # so cards go out as columns + rows of values, eBay prices joined in, split over CHUNKS files.
     small = lambda o: json.dumps(o, separators=(",", ":"), ensure_ascii=False)
     (OUT / "page_today.json").write_text(small(dict(date=d, today=s, boxes=boxes, listings=listings)))
-    (OUT / "page_cards.json").write_text(small(compact(cards, ("classic", "high_90d"))))
-    (OUT / "page_ebay.json").write_text(small(compact(ebay, ("raw_ebay_change_month", "psa9_change_month",
-                                                             "psa10_change_month"))))
-    (OUT / "all.json").unlink(missing_ok=True)
+    eb = {(r["set"], r["number"], r["card"], r["rarity"]): r for r in ebay}
+    cols = ["card", "rarity", "set", "number", "market", "change_day", "change_week", "change_month", "under_high",
+            "dip", "raw_ebay", "raw_ebay_change_week", "psa9", "psa9_change_week", "psa10", "psa10_change_week",
+            "gem_rate"]
+    rows = []
+    for r in cards:
+        m = r | {k: v for k, v in eb.get((r["set"], r["number"], r["card"], r["rarity"]), {}).items() if k not in r or k.startswith(("psa", "raw"))}
+        rows.append([round(m.get(c), 3) if isinstance(m.get(c), float) and "change" in c or c == "under_high" and m.get(c) is not None else m.get(c) for c in cols])
+    for old in OUT.glob("page_cards*.json"):
+        old.unlink()
+    (OUT / "page_ebay.json").unlink(missing_ok=True)
+    per = -(-len(rows) // CHUNKS)
+    for i in range(CHUNKS):
+        (OUT / f"page_cards_{i + 1}.json").write_text(small(dict(date=d, columns=cols, rows=rows[i * per:(i + 1) * per])))
     EV_HISTORY.write_text(json.dumps(ev_hist, separators=(",", ":"), sort_keys=True) + "\n")
     EBAY_HISTORY.write_text(json.dumps(ebay_hist, separators=(",", ":"), sort_keys=True) + "\n")
     for b in boxes:
