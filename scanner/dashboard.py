@@ -12,7 +12,7 @@ Files (each {"date", "rows"} or a summary object), read by Steven's Lorcana dash
   ebay.json      every watchlist card's eBay prices (raw, PSA 9, PSA 10) and how they moved
   listings.json  the Master List: eBay listings to watch and negotiate (rules 15-22)
   today.json     the one-page summary
-  all.json       all of the above in one file (what the dashboard page reads)
+  page_*.json    what the dashboard page reads: today + boxes + listings, cards, eBay (compact)
 
 Box EV: for each rarity, the cards an average box holds (data/pull_rates.json) times the average price of
 that rarity's cards in the set. Cards under $0.35 count as $0 (bulk). Prices: TCGplayer market via
@@ -265,9 +265,17 @@ def main():
         (OUT / f"{name}.json").write_text(json.dumps(dict(date=d, rows=rows), indent=1, ensure_ascii=False))
     s = summary(boxes, cards, listings, today, ebay_ready=bool(master))
     (OUT / "today.json").write_text(json.dumps(s, indent=1, ensure_ascii=False))
-    # one file with everything, so the dashboard page makes a single read when it opens
-    (OUT / "all.json").write_text(json.dumps(dict(date=d, today=s, boxes=boxes, cards=cards, ebay=ebay,
-                                                  listings=listings), separators=(",", ":"), ensure_ascii=False))
+    # what the dashboard page reads: three small files (a single big one is too large for the page to load).
+    # Card tables go as columns + rows of values to keep them small.
+    def compact(rows, drop=()):
+        cols = [c for c in (rows[0] if rows else {}) if c not in drop]
+        return dict(date=d, columns=cols, rows=[[r[c] for c in cols] for r in rows])
+    small = lambda o: json.dumps(o, separators=(",", ":"), ensure_ascii=False)
+    (OUT / "page_today.json").write_text(small(dict(date=d, today=s, boxes=boxes, listings=listings)))
+    (OUT / "page_cards.json").write_text(small(compact(cards, ("classic", "high_90d"))))
+    (OUT / "page_ebay.json").write_text(small(compact(ebay, ("raw_ebay_change_month", "psa9_change_month",
+                                                             "psa10_change_month"))))
+    (OUT / "all.json").unlink(missing_ok=True)
     EV_HISTORY.write_text(json.dumps(ev_hist, separators=(",", ":"), sort_keys=True) + "\n")
     EBAY_HISTORY.write_text(json.dumps(ebay_hist, separators=(",", ":"), sort_keys=True) + "\n")
     for b in boxes:
