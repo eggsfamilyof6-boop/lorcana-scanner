@@ -2,24 +2,8 @@ name: scan
 
 on:
   schedule:
-    # times are UTC; Arizona is UTC-7 all year
-    - cron: "17 9 * * *"    # 2:17 AM AZ - prices + full scan (every card on the list), before the 4:47 AM grading
-    - cron: "17 18 * * *"   # 11:17 AM AZ - broad scan
-    - cron: "17 0 * * *"    # 5:17 PM AZ - broad scan
-    - cron: "17 5 * * *"    # 10:17 PM AZ - broad scan
+    - cron: "17 9 * * *"    # 2:17 AM Arizona (UTC-7): find every listing, then rank
   workflow_dispatch:
-    inputs:
-      seller:
-        description: "Scan one seller (eBay username), leave blank for a normal scan"
-        required: false
-      full:
-        description: "Full scan (one search per watchlist card)"
-        type: boolean
-        default: false
-      backfill:
-        description: "Market tracker: fill past days of card and booster box prices (one-time)"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -31,48 +15,31 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Refresh market prices (rule 4, daily, runs even without eBay keys)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 9 * * *'
-        run: python -m scanner.prices
-      - name: Market tracker (watchlist index + booster box prices, for the Morning brief)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 9 * * *'
-        env:
-          BACKFILL: ${{ inputs.backfill }}
-        run: |
-          if [ "$BACKFILL" = "true" ]; then
-            git clone -q --filter=blob:none --no-checkout https://github.com/clegault/lorcana-json /tmp/lorcana-json
-            python -m scanner.market --backfill /tmp/lorcana-json
-          else python -m scanner.market; fi
-      - name: Run scanner
+      - run: pip install openpyxl
+      - name: Step 2 - find every eBay listing for every card
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
-          SELLER: ${{ inputs.seller }}
-          FULL: ${{ inputs.full }}
-          SCHEDULE: ${{ github.event.schedule }}
-        run: |
-          if [ -n "$SELLER" ]; then python -m scanner.run --seller "$SELLER"
-          elif [ "$FULL" = "true" ] || [ "$SCHEDULE" = "17 9 * * *" ]; then python -m scanner.run --full
-          else python -m scanner.run; fi
-      - name: Dashboard data (box EV, card and eBay prices, listings, today's summary)
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '17 9 * * *')
-        run: python -m scanner.dashboard
-      - name: Save report
+        run: python -m scanner.find
+      - name: Step 4 - rank (grades from yesterday stay; new listings show 'Not graded yet')
+        if: always()
+        run: python -m scanner.rank
+      - name: Save
         if: always()
         run: |
           git config user.name "lorcana-scanner"
           git config user.email "actions@users.noreply.github.com"
-          git add reports data/seen.json data/watchlist.json data/master.json data/price_history.json data/sealed_map.json data/ev_history.json data/ebay_history.json 2>/dev/null || git add reports data/seen.json data/watchlist.json data/master.json
+          git add data/listings.json reports
           git commit -m "scan $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
           git pull --rebase
           git push
-      - name: Publish today's listing photos (photos branch, replaced every run so the repo doesn't grow)
+      - name: Photos to grade (photos branch, replaced every run)
         if: hashFiles('photos/**') != ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
