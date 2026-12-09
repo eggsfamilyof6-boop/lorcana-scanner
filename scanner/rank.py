@@ -167,18 +167,39 @@ def write_md(rows, now):
     MD.write_text("\n".join(lines) + "\n")
 
 
+LISTING_COLS = ["rank", "score", "card", "set", "rarity", "total", "pct_market", "psa10", "psa10_x", "c9", "c10",
+                "flag", "format", "notes", "url"]
+CARD_COLS = ["card", "set", "rarity", "number", "classic", "movie", "raw", "psa9", "psa10", "listings"]
+PARTS = 5          # the dashboard reads small files (one page each)
+PER_PART = 40
+
+
+def _rows(objs, cols):
+    def v(x):
+        return round(x, 4) if isinstance(x, float) else x
+    return {"columns": cols, "rows": [[v(o.get(c)) for c in cols] for o in objs]}
+
+
 def write_dashboard(rows, cards, now):
+    """Small JSON files for the Lorcana Daily dashboard (read live from GitHub)."""
     DASH.mkdir(parents=True, exist_ok=True)
-    keep = ("rank", "score", "card", "set", "rarity", "classic", "movie", "total", "format", "ends", "raw", "psa9",
-            "psa10", "pct_market", "psa10_x", "c9", "c10", "flag", "notes", "seller", "fb", "first_seen", "url")
-    (DASH / "listings.json").write_text(json.dumps([{k: x[k] for k in keep} for x in rows[:300]]))
-    (DASH / "cards.json").write_text(json.dumps([{k: c.get(k) for k in ("card", "set", "rarity", "number", "classic",
-                                                                          "movie", "raw", "psa9", "psa10")} for c in cards]))
+    for old in DASH.glob("*.json"):
+        old.unlink()
+    for i in range(PARTS):
+        part = [dict(x, notes=(x["notes"] or x["flaws"] or "")[:90]) for x in rows[i * PER_PART:(i + 1) * PER_PART]]
+        (DASH / f"page_listings_{i + 1}.json").write_text(json.dumps(_rows(part, LISTING_COLS)))
+    count = {}
+    for x in rows:
+        count[x["card"]] = count.get(x["card"], 0) + 1
+    cs = [dict(c, listings=count.get(c["card"], 0)) for c in cards]
+    q = -(-len(cs) // 4)
+    for i in range(4):
+        (DASH / f"page_cards_{i + 1}.json").write_text(json.dumps(_rows(cs[i * q:(i + 1) * q], CARD_COLS)))
     graded = sum(1 for x in rows if x["graded"])
-    (DASH / "today.json").write_text(json.dumps(dict(
-        updated=now.isoformat(timespec="minutes"), cards=len(cards), live_listings=len(rows), graded=graded,
-        not_graded=len(rows) - graded, cards_with_listings=len({x["card"] for x in rows}),
-        top=[{k: x[k] for k in ("rank", "score", "card", "total", "c9", "c10", "url")} for x in rows[:10]])))
+    (DASH / "page_today.json").write_text(json.dumps(dict(
+        date=now.date().isoformat(), updated=now.isoformat(timespec="minutes"), cards=len(cards),
+        live=len(rows), graded=graded, not_graded=len(rows) - graded,
+        cards_with_listings=len({x["card"] for x in rows}), shown=min(len(rows), PARTS * PER_PART))))
 
 
 def main():
