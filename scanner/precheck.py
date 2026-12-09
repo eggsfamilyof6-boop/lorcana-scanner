@@ -40,7 +40,7 @@ LISTINGS = ROOT / "data" / "listings.json"
 TO_GRADE = ROOT / "reports" / "to_grade.json"
 SUMMARY = ROOT / "reports" / "precheck_summary.json"
 
-VERSION = 2                 # bump to re-check everything after changing the rules
+VERSION = 3                 # bump to re-check everything after changing the rules
 MAX_GRADE_PER_DAY = 30      # Claude photo grades per morning (pass only)
 PHOTOS_PER_LISTING = 4      # photos downloaded per listing for the pre-check
 MIN_SIDE = 600              # px: smaller photos can't show wear
@@ -112,16 +112,31 @@ def back_wear(card):
     return edges, corners
 
 
+_EMBLEM = None
+
+
+def back_score(card):
+    """How closely the middle of the card matches the Lorcana back's emblem (0-1), at a few sizes."""
+    global _EMBLEM
+    if _EMBLEM is None:
+        _EMBLEM = cv2.imread(str(ROOT / "data" / "back_emblem.png"), cv2.IMREAD_GRAYSCALE)
+    g = cv2.cvtColor(cv2.resize(card, (C.W // 2, C.H // 2)), cv2.COLOR_BGR2GRAY)
+    region = g[int(g.shape[0] * .18):int(g.shape[0] * .75), int(g.shape[1] * .05):int(g.shape[1] * .95)]
+    best = 0.0
+    for sc in (0.85, 0.92, 1.0, 1.08, 1.16):
+        t = cv2.resize(_EMBLEM, None, fx=sc, fy=sc)
+        if t.shape[0] >= region.shape[0] or t.shape[1] >= region.shape[1]:
+            continue
+        best = max(best, float(cv2.matchTemplate(region, t, cv2.TM_CCOEFF_NORMED).max()))
+    return best
+
+
+BACK_MATCH = 0.55
+
+
 def looks_like_back(card):
-    """Lorcana backs are almost all dark purple/black plus gold; fronts are full color.
-    Needs the centering module's gold emblem test AND mostly dark-or-gold pixels."""
-    if not C.is_back(card):
-        return False
-    hsv = cv2.cvtColor(card, cv2.COLOR_BGR2HSV)
-    h, s, v = cv2.split(hsv)
-    gold = (h >= 12) & (h <= 40) & (s > 50) & (v > 100)
-    dark = v < 90
-    return float((gold | dark).mean()) > 0.60
+    """The back is the same design on every Lorcana card: match its center emblem."""
+    return back_score(card) >= BACK_MATCH
 
 
 def refine(card):
@@ -206,7 +221,7 @@ def check_photo(data):
 
 def judge(row, photos, stock):
     """pass / fail / needs_photos + reasons, from one listing's photo checks."""
-    reasons, fail, need = [], False, False
+    reasons, notes, fail, need = [], [], False, False
     title = " " + re.sub(r"[^a-z0-9 ]+", " ", (row.get("title", "") + " " + row.get("condition", "")).lower()) + " "
     bad = sorted(w for w in DAMAGE_WORDS if f" {w} " in title)
     if bad:
@@ -249,19 +264,18 @@ def judge(row, photos, stock):
     if backs:
         edge_hits = set.intersection(*[{k for k, v in p.get("edges", {}).items() if v > WHITE_EDGE} for p in backs])
         corner_hits = set.intersection(*[{k for k, v in p.get("corners", {}).items() if v > WHITE_CORNER} for p in backs])
+        # whitening is a note for Claude's grade, not a fail, until it has been checked against real cards
         if edge_hits:
-            fail = True
-            reasons.append("back edge whitening: " + ", ".join(sorted(edge_hits)))
+            notes.append("possible back edge whitening: " + ", ".join(sorted(edge_hits)))
         if corner_hits:
-            fail = True
-            reasons.append("back corner whitening: " + ", ".join(sorted(corner_hits)))
+            notes.append("possible back corner whitening: " + ", ".join(sorted(corner_hits)))
     status = "fail" if fail else ("needs_photos" if need else "pass")
     cent = []
     if f_lr is not None:
         cent.append(f"front {f_lr}/{100 - f_lr}")
     if b_lr is not None:
         cent.append(f"back {b_lr}/{100 - b_lr}" + (f", {b_tb}/{100 - b_tb}" if b_tb is not None else ""))
-    return dict(status=status, reasons=reasons, centering="; ".join(cent))
+    return dict(status=status, reasons=reasons, notes=notes, centering="; ".join(cent))
 
 
 def _check_listing(args):
