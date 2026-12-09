@@ -17,8 +17,8 @@ LORCANA_CATEGORY = "183454"  # CCG Individual Cards; searches also run without i
 
 class Ebay:
     def __init__(self, client_id=None, client_secret=None):
-        self.client_id = client_id or os.environ["EBAY_CLIENT_ID"]
-        self.client_secret = client_secret or os.environ["EBAY_CLIENT_SECRET"]
+        self.client_id = (client_id or os.environ["EBAY_CLIENT_ID"]).strip()
+        self.client_secret = (client_secret or os.environ["EBAY_CLIENT_SECRET"]).strip()
         self._token = None
         self._token_expires = 0
         self.calls = 0
