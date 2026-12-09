@@ -91,6 +91,13 @@ def search_all(eb, cards, per_query=400):
             searched += 1
         except Exception as e:  # one bad search never stops the run
             if getattr(e, "code", None) == 401:  # bad or missing eBay keys: every search would fail
+                try:
+                    print("eBay said:", e.read().decode()[:500], "| url:", getattr(e, "url", ""))
+                except Exception:
+                    pass
+                import os as _os
+                _i = _os.environ.get("EBAY_CLIENT_ID", "").strip(); _c = _os.environ.get("EBAY_CLIENT_SECRET", "").strip()
+                print(f"App ID length {len(_i)}, has -PRD-: {'-PRD-' in _i}; Cert ID length {len(_c)}, starts PRD-: {_c.startswith('PRD-')}")
                 raise SystemExit("eBay refused the keys (401). Check the EBAY_CLIENT_ID and EBAY_CLIENT_SECRET "
                                  "repository secrets (Production keyset).")
             failed += 1
