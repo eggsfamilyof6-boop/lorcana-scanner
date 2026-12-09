@@ -40,12 +40,15 @@ LISTINGS = ROOT / "data" / "listings.json"
 TO_GRADE = ROOT / "reports" / "to_grade.json"
 SUMMARY = ROOT / "reports" / "precheck_summary.json"
 
-VERSION = 1                 # bump to re-check everything after changing the rules
+VERSION = 2                 # bump to re-check everything after changing the rules
 MAX_GRADE_PER_DAY = 30      # Claude photo grades per morning (pass only)
 PHOTOS_PER_LISTING = 4      # photos downloaded per listing for the pre-check
 MIN_SIDE = 600              # px: smaller photos can't show wear
 BLUR_MIN = 40.0             # variance of the Laplacian on the straightened card; lower = blurry
 GLARE_MAX = 0.08            # share of the card that is blown-out white
+FRONT_TRUST = 70            # a front reading worse than 70/30 is almost always a cropped or mis-found card, not real
+BACK_TRUST = 86
+EDGE_BAD = 0.25             # an edge strip more than 25% bright isn't wear: it's sleeve/toploader plastic or background
 FRONT_FAIL = 57             # worse than 57/43 left/right on the front rules out a 10 (PSA 55/45 + 2 for measuring error)
 BACK_FAIL = 78              # worse than 78/22 on the back (PSA 75/25 + 3)
 WHITE_EDGE = 0.035          # share of an edge's outer strip that is whitening
@@ -109,6 +112,38 @@ def back_wear(card):
     return edges, corners
 
 
+def looks_like_back(card):
+    """Lorcana backs are almost all dark purple/black plus gold; fronts are full color.
+    Needs the centering module's gold emblem test AND mostly dark-or-gold pixels."""
+    if not C.is_back(card):
+        return False
+    hsv = cv2.cvtColor(card, cv2.COLOR_BGR2HSV)
+    h, s, v = cv2.split(hsv)
+    gold = (h >= 12) & (h <= 40) & (s > 50) & (v > 100)
+    dark = v < 90
+    return float((gold | dark).mean()) > 0.60
+
+
+def refine(card):
+    """The first box found is often the toploader or sleeve. Look for the card inside it."""
+    H, W = card.shape[:2]
+    m = int(0.025 * W)
+    crop = card[m:H - m, m:W - m]
+    try:
+        q = C.find_card(crop)
+    except Exception:
+        q = None
+    if q is None:
+        return None
+    area = cv2.contourArea(q.reshape(-1, 1, 2).astype(np.float32))
+    if not 0.55 <= area / float(crop.shape[0] * crop.shape[1]) <= 0.96:
+        return None
+    try:
+        return C.straighten(crop, q)
+    except Exception:
+        return None
+
+
 def check_photo(data):
     """One photo's measurements (or why it couldn't be measured)."""
     arr = np.frombuffer(data, np.uint8) if data else None
@@ -132,12 +167,16 @@ def check_photo(data):
     except Exception:
         out.update(ok=False, why="couldn't straighten card")
         return out
+    inner_card = refine(card)
+    if inner_card is not None:   # card found inside a toploader/sleeve outline
+        card = inner_card
+        out["inside_holder"] = True
     gray = cv2.cvtColor(card, cv2.COLOR_BGR2GRAY)
     inner = gray[40:-40, 40:-40]
     out["blur"] = round(float(cv2.Laplacian(inner, cv2.CV_64F).var()), 1)
     hsv = cv2.cvtColor(card[40:-40, 40:-40], cv2.COLOR_BGR2HSV)
     out["glare"] = round(float(((hsv[..., 2] > 248) & (hsv[..., 1] < 25)).mean()), 4)
-    side = "back" if C.is_back(card) else "front"
+    side = "back" if looks_like_back(card) else "front"
     out.update(ok=True, side=side)
     try:
         m = C.measure_back(card) if side == "back" else C.measure_front(card)
@@ -150,6 +189,18 @@ def check_photo(data):
     if side == "back":
         e, c = back_wear(card)
         out["edges"], out["corners"] = e, c
+        # the back's border is dark right to the edge: a bright strip means we're not at the card's edge
+        out["edges_ok"] = max(e.values()) <= EDGE_BAD
+        if not out["edges_ok"]:
+            out.pop("lr", None); out.pop("tb", None)   # centering from a wrong edge is meaningless
+    if side == "front":
+        e, _ = back_wear(card)   # same bright-strip test: plastic or background at the "edge" means a wrong box
+        if out.get("lr", 0) > FRONT_TRUST or max(e.values()) > EDGE_BAD:
+            out.pop("lr", None)
+    if side == "back":
+        for k in ("lr", "tb"):
+            if out.get(k, 0) > BACK_TRUST:
+                out.pop(k, None)
     return out
 
 
@@ -189,7 +240,12 @@ def judge(row, photos, stock):
         if v is not None and v > BACK_FAIL:
             fail = True
             reasons.append(f"{name} off-center {v}/{100 - v}")
+    edge_backs = [p for p in backs if p.get("edges_ok")]
+    if backs and not edge_backs:
+        need = True
+        reasons.append("back edges not visible (sleeve/toploader or background)")
     # whitening: needs to show on every clear back photo (one photo's glare/background isn't enough)
+    backs = edge_backs
     if backs:
         edge_hits = set.intersection(*[{k for k, v in p.get("edges", {}).items() if v > WHITE_EDGE} for p in backs])
         corner_hits = set.intersection(*[{k for k, v in p.get("corners", {}).items() if v > WHITE_CORNER} for p in backs])
@@ -269,7 +325,7 @@ def pick_to_grade(listings, cards, eb=None):
     return out
 
 
-def save_samples(listings, out_dir, per_status=12):
+def save_samples(listings, out_dir, per_status=20):
     """Straightened cards with what the pre-check saw drawn on, for checking the rules by eye."""
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
@@ -290,6 +346,8 @@ def save_samples(listings, out_dir, per_status=12):
                     continue
                 q = C.find_card(img)
                 card = C.straighten(img, q) if q is not None else cv2.resize(img, (C.W, C.H))
+                inner = refine(card) if q is not None else None
+                card = inner if inner is not None else card
                 name = f"{status}_{r['id'].replace('|', '_')}_{i + 1}.jpg"
                 cv2.imwrite(str(out / name), card, [cv2.IMWRITE_JPEG_QUALITY, 80])
             index.append(dict(status=status, id=r["id"], title=r["title"], url=r["url"],
