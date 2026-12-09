@@ -40,9 +40,10 @@ LISTINGS = ROOT / "data" / "listings.json"
 TO_GRADE = ROOT / "reports" / "to_grade.json"
 SUMMARY = ROOT / "reports" / "precheck_summary.json"
 
-VERSION = 3                 # bump to re-check everything after changing the rules
+VERSION = 4                 # bump to re-check everything after changing the rules
 MAX_GRADE_PER_DAY = 30      # Claude photo grades per morning (pass only)
-PHOTOS_PER_LISTING = 4      # photos downloaded per listing for the pre-check
+PHOTOS_PER_LISTING = 6      # photos checked per listing (from its full photo set)
+MAX_ITEM_CALLS = 3500       # eBay item lookups per run to get full photo sets (eBay allows 5,000 calls a day)
 MIN_SIDE = 600              # px: smaller photos can't show wear
 BLUR_MIN = 40.0             # variance of the Laplacian on the straightened card; lower = blurry
 GLARE_MAX = 0.08            # share of the card that is blown-out white
@@ -159,6 +160,52 @@ def refine(card):
         return None
 
 
+_REMBG = None
+
+
+def find_quad(img):
+    """The card's 4 corners: the edge-line finder first, then background removal (rembg) as a backup
+    for cards on dark playmats, in sleeves on white, and other low-contrast photos."""
+    try:
+        q = C.find_card(img)
+    except Exception:
+        q = None
+    if q is not None:
+        return q, "lines"
+    global _REMBG
+    try:
+        from rembg import new_session, remove
+        if _REMBG is None:
+            _REMBG = new_session("u2netp")
+        h, w = img.shape[:2]
+        sc = 640 / max(h, w)
+        small = cv2.resize(img, None, fx=sc, fy=sc)
+        mask = np.array(remove(small, session=_REMBG, only_mask=True)) > 128
+    except Exception:
+        return None, None
+    k = max(5, int(0.04 * min(mask.shape)))   # remove thin parts stuck to the card (stand legs, fingers)
+    mask = cv2.morphologyEx(mask.astype(np.uint8), cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (k, k)))
+    cs, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    if not cs:
+        return None, None
+    c = max(cs, key=cv2.contourArea)
+    area = cv2.contourArea(c)
+    sh, sw = mask.shape
+    if area < 0.08 * sh * sw:
+        return None, None
+    rect = cv2.minAreaRect(c)
+    (rw, rh) = rect[1]
+    if min(rw, rh) == 0 or not 1.25 <= max(rw, rh) / min(rw, rh) <= 1.55 or area / (rw * rh) < 0.85:
+        return None, None              # not card-shaped (a pin, a card plus stand, a cut-off card...)
+    x, y, bw, bh = cv2.boundingRect(c)
+    if x <= 1 or y <= 1 or x + bw >= sw - 2 or y + bh >= sh - 2:
+        return None, None              # touches the photo's edge: card cut off
+    approx = cv2.approxPolyDP(c, 0.02 * cv2.arcLength(c, True), True)
+    pts = approx.reshape(-1, 2) if len(approx) == 4 else cv2.boxPoints(rect)
+    q = C._order(np.array(pts, dtype="float32") / sc)
+    return q, "rembg"
+
+
 def check_photo(data):
     """One photo's measurements (or why it couldn't be measured)."""
     arr = np.frombuffer(data, np.uint8) if data else None
@@ -170,13 +217,11 @@ def check_photo(data):
     if min(w, h) < MIN_SIDE:
         out.update(ok=False, why="photo too small")
         return out
-    try:
-        q = C.find_card(img)
-    except Exception:
-        q = None
+    q, how = find_quad(img)
     if q is None:
         out.update(ok=False, why="whole card not found")
         return out
+    out["found_by"] = how
     try:
         card = C.straighten(img, q)
     except Exception:
@@ -295,16 +340,45 @@ def card_value(r, by_key):
     return (c.get("psa10") or 0) + (150 if c.get("classic") else 0) + (100 if c.get("movie") else 0)
 
 
-def run(listings, max_n=None, workers=4):
+def fetch_full_photos(eb, rows):
+    """Search results carry 1-2 photos; the listing has them all (the back is often last). Once per listing."""
+    need = [r for r in rows if "all_images" not in r][:MAX_ITEM_CALLS]
+
+    def one(r):
+        try:
+            it = eb.item(r["id"])
+            return r, [i.get("imageUrl") for i in ([it.get("image")] + (it.get("additionalImages") or [])) if i]
+        except Exception:
+            return r, None
+    got = 0
+    with ThreadPoolExecutor(6) as ex:
+        for r, imgs in ex.map(one, need):
+            if imgs:
+                r["all_images"] = imgs
+                got += 1
+    print(f"  full photo sets fetched: {got}/{len(need)}", flush=True)
+
+
+def photos_for(r):
+    """Up to PHOTOS_PER_LISTING photos, always including the last one (where sellers usually put the back)."""
+    imgs = r.get("all_images") or r.get("images") or []
+    if len(imgs) <= PHOTOS_PER_LISTING:
+        return imgs
+    return imgs[:PHOTOS_PER_LISTING - 1] + imgs[-1:]
+
+
+def run(listings, max_n=None, workers=4, eb=None):
     todo = [r for r in listings.values() if needs_check(r)]
     if max_n:
         todo = todo[:max_n]
+    if eb is not None:
+        fetch_full_photos(eb, todo)
     main_photos = collections.Counter()
     for r in listings.values():
         if r.get("status") == "live" and r.get("images"):
             main_photos[re.sub(r"s-l\d+", "", r["images"][0])] += 1
     now = datetime.now(timezone.utc).isoformat(timespec="minutes")
-    jobs = [(r["id"], (r.get("images") or [])[:PHOTOS_PER_LISTING]) for r in todo]
+    jobs = [(r["id"], photos_for(r)) for r in todo]
     done = 0
     with ProcessPoolExecutor(workers) as ex:
         for iid, photos in ex.map(_check_listing, jobs, chunksize=4):
@@ -328,6 +402,9 @@ def pick_to_grade(listings, cards, eb=None):
     out = todo[:MAX_GRADE_PER_DAY]
     if eb:
         for r in out:
+            if r.get("all_images"):
+                r["grade_images"] = r["all_images"]
+                continue
             try:  # search results carry only a few photos; the listing itself has all of them
                 it = eb.item(r["id"])
                 imgs = [i.get("imageUrl") for i in ([it.get("image")] + (it.get("additionalImages") or [])) if i]
@@ -351,15 +428,19 @@ def save_samples(listings, out_dir, per_status=20):
     index = []
     for status, rows in by.items():
         for r in rows[:per_status]:
-            for i, url in enumerate((r.get("images") or [])[:PHOTOS_PER_LISTING]):
+            for i, url in enumerate(photos_for(r)):
                 d = download(url)
                 if not d:
                     continue
                 img = cv2.imdecode(np.frombuffer(d, np.uint8), cv2.IMREAD_COLOR)
                 if img is None:
                     continue
-                q = C.find_card(img)
-                card = C.straighten(img, q) if q is not None else cv2.resize(img, (C.W, C.H))
+                q, _ = find_quad(img)
+                if q is None:
+                    hh, ww = img.shape[:2]
+                    card = cv2.resize(img, (int(C.H * ww / hh), C.H))   # keep its shape
+                else:
+                    card = C.straighten(img, q)
                 inner = refine(card) if q is not None else None
                 card = inner if inner is not None else card
                 name = f"{status}_{r['id'].replace('|', '_')}_{i + 1}.jpg"
@@ -379,7 +460,12 @@ def main(argv=None):
     a = ap.parse_args(argv)
     listings = json.loads(LISTINGS.read_text())
     cards = load_cards()
-    n = run(listings, a.max, a.workers)
+    try:
+        from .ebay import Ebay
+        eb = Ebay()
+    except Exception:
+        eb = None
+    n = run(listings, a.max, a.workers, eb)
     live = [r for r in listings.values() if r.get("status") == "live"]
     counts = collections.Counter((r.get("precheck") or {}).get("status", "not checked") for r in live)
     reasons = collections.Counter()
@@ -387,11 +473,6 @@ def main(argv=None):
         for x in (r.get("precheck") or {}).get("reasons", []):
             reasons[re.sub(r"[:(].*", "", x).strip()] += 1
     if not a.no_queue:
-        try:
-            from .ebay import Ebay
-            eb = Ebay()
-        except Exception:
-            eb = None
         from .find import save_photos
         to_grade = pick_to_grade(listings, cards, eb)
         for r in to_grade:  # full photo set for Claude, then restore the search photos
