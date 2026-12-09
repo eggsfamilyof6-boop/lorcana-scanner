@@ -90,6 +90,9 @@ def search_all(eb, cards, per_query=400):
                     found[s["id"]] = s
             searched += 1
         except Exception as e:  # one bad search never stops the run
+            if getattr(e, "code", None) == 401:  # bad or missing eBay keys: every search would fail
+                raise SystemExit("eBay refused the keys (401). Check the EBAY_CLIENT_ID and EBAY_CLIENT_SECRET "
+                                 "repository secrets (Production keyset).")
             failed += 1
             print(f"search failed for {c['query']!r}: {e}", file=sys.stderr)
     return found, searched, failed
