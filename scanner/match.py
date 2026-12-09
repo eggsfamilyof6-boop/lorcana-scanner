@@ -58,7 +58,19 @@ class Matcher:
                 continue
             score = 3
             num = c["number"]
-            if num and (re.search(rf"[ #]0*{num}\s*/\s*2\d\d", t) or re.search(rf" #0*{num} ", t)):
+            num_hit = bool(num and (re.search(rf"[ #]0*{num}\s*/\s*2\d\d", t) or re.search(rf" #0*{num} ", t)))
+            shown = re.findall(r"[ #]0*(\d{1,3})\s*/\s*2\d\d", t)
+            if num and shown and not num_hit:
+                continue  # title shows a different card number: another version of this character
+            rar = c["rarity"].lower()
+            special = next((w for w in ("enchanted", "iconic", "illustrious", "epic") if w in rar), None)
+            if special and not num_hit:
+                alt = {"illustrious": ("illustrious", "serialized", "serial"), "epic": ("epic",)}.get(special, (special,))
+                if not any(a in t for a in alt):
+                    continue  # no number and no rarity word: almost always the common version
+            if special and special not in t and re.search(r" non ?foil | super rare | legendary | uncommon | common | regular | reg ", t):
+                continue  # seller says it's a lower rarity
+            if num_hit:
                 score += 3
             if c["_version"]:
                 score += 2 * vhit / len(c["_version"])

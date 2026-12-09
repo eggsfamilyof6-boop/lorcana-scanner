@@ -23,6 +23,16 @@ def clamp(x):
     return max(0.0, min(1.0, x))
 
 
+TOO_CHEAP = 0.40  # Buy It Now under 40% of raw market is checked by hand, not trusted
+
+
+def too_cheap(row, card):
+    total = row.get("total") or 0
+    auction = "auction" in (row.get("format") or "").lower() and "buy it now" not in (row.get("format") or "").lower()
+    return bool(card.get("raw") and total and total < TOO_CHEAP * card["raw"])  and not auction or \
+        bool(auction and card.get("raw") and total and total < TOO_CHEAP * card["raw"])
+
+
 def score(row, card, pts):
     """Return (score 0-100, parts) for one listing."""
     g = row.get("grade") or {}
@@ -38,6 +48,8 @@ def score(row, card, pts):
     s = sum(parts.values())
     if g.get("possible_fake"):
         s = 0.0
+    elif too_cheap(row, card):
+        s = round(s * 0.3, 1)  # almost always an early auction bid, a different version or a fake
     return round(s, 1), parts
 
 
@@ -58,7 +70,7 @@ def ranked(listings, cards, pts):
             pct_market=(total / card["raw"]) if card.get("raw") and total else None,
             psa10_x=(card["psa10"] / total) if card.get("psa10") and total else None,
             c9=g.get("chance_9_plus"), c10=g.get("chance_10"), graded=bool(g),
-            flag="Possible fake" if g.get("possible_fake") else ("Needs better photos" if g.get("needs_photos") else ("" if g else "Not graded yet")),
+            flag="Possible fake" if g.get("possible_fake") else ("Auction - early bid" if too_cheap(r, card) and "auction" in (r.get("format") or "").lower() and "buy it now" not in (r.get("format") or "").lower() else ("Too cheap - check version/fake" if too_cheap(r, card) else ("Needs better photos" if g.get("needs_photos") else ("" if g else "Not graded yet")))),
             notes=g.get("notes", ""), flaws=g.get("flaws", ""), centering=g.get("centering", ""),
             seller=r.get("seller"), fb=f"{r.get('fb_pct', 0):.1f}% ({r.get('fb_score', 0)})",
             first_seen=r.get("first_seen"), title=r.get("title"), url=r.get("url"), id=r.get("id"), parts=parts,
