@@ -1,7 +1,7 @@
 # Step 3: photo grading (Claude, every morning)
 
 The 2:17 AM scan downloads the photos of every listing that needs a grade (never graded, or the seller
-changed the main photo) to the `photos` branch, up to 80 a day, biggest PSA 10 upside first.
+changed the main photo) that passed the free photo pre-check (`scanner/precheck.py`) to the `photos` branch, up to 30 a day, most valuable cards first. The pre-check already measured centering and back whitening; its result is in each listing's `precheck` field in to_grade.json.
 
 1. Clone this repo, then: `git fetch origin photos && git worktree add ../photos origin/photos`
    (`../photos/to_grade.json` + `../photos/photos/<item id>/1.jpg, 2.jpg, ...`).

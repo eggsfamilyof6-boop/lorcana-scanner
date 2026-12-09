@@ -33,6 +33,18 @@ def too_cheap(row, card):
         bool(auction and card.get("raw") and total and total < TOO_CHEAP * card["raw"])
 
 
+def precheck_flag(r):
+    p = r.get("precheck") or {}
+    st = p.get("status")
+    if st == "fail":
+        return "Photo check: " + "; ".join(p.get("reasons", []))[:120]
+    if st == "needs_photos":
+        return "Ask for photos: " + "; ".join(p.get("reasons", []))[:100]
+    if st == "pass":
+        return "Passed photo check - in grading queue"
+    return "Not graded yet"
+
+
 def score(row, card, pts):
     """Return (score 0-100, parts) for one listing."""
     g = row.get("grade") or {}
@@ -50,6 +62,8 @@ def score(row, card, pts):
         s = 0.0
     elif too_cheap(row, card):
         s = round(s * 0.3, 1)  # almost always an early auction bid, a different version or a fake
+    elif (row.get("precheck") or {}).get("status") == "fail" and not g:
+        s = max(0.0, s - 10)   # the free photo check saw something that rules out a PSA 10
     return round(s, 1), parts
 
 
@@ -70,8 +84,8 @@ def ranked(listings, cards, pts):
             pct_market=(total / card["raw"]) if card.get("raw") and total else None,
             psa10_x=(card["psa10"] / total) if card.get("psa10") and total else None,
             c9=g.get("chance_9_plus"), c10=g.get("chance_10"), graded=bool(g),
-            flag="Possible fake" if g.get("possible_fake") else ("Auction - early bid" if too_cheap(r, card) and "auction" in (r.get("format") or "").lower() and "buy it now" not in (r.get("format") or "").lower() else ("Too cheap - check version/fake" if too_cheap(r, card) else ("Needs better photos" if g.get("needs_photos") else ("" if g else "Not graded yet")))),
-            notes=g.get("notes", ""), flaws=g.get("flaws", ""), centering=g.get("centering", ""),
+            flag="Possible fake" if g.get("possible_fake") else ("Auction - early bid" if too_cheap(r, card) and "auction" in (r.get("format") or "").lower() and "buy it now" not in (r.get("format") or "").lower() else ("Too cheap - check version/fake" if too_cheap(r, card) else ("Needs better photos" if g.get("needs_photos") else ("" if g else precheck_flag(r))))),
+            notes=g.get("notes", "") or (("Photo check centering: " + (r.get("precheck") or {}).get("centering", "")) if (r.get("precheck") or {}).get("centering") else ""), flaws=g.get("flaws", ""), centering=g.get("centering", "") or (r.get("precheck") or {}).get("centering", ""),
             seller=r.get("seller"), fb=f"{r.get('fb_pct', 0):.1f}% ({r.get('fb_score', 0)})",
             first_seen=r.get("first_seen"), title=r.get("title"), url=r.get("url"), id=r.get("id"), parts=parts,
         ))

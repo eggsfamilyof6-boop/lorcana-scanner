@@ -15,18 +15,23 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install openpyxl
+      - run: pip install openpyxl opencv-python-headless numpy
       - name: Step 2 - find every eBay listing for every card
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
         run: python -m scanner.find
+      - name: Step 2b - free photo pre-check, then pick today's grading queue
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+        run: python -m scanner.precheck --workers 4 --samples precheck_samples
       - name: Step 4 - rank (grades from yesterday stay; new listings show 'Not graded yet')
         if: always()
         run: python -m scanner.rank
@@ -39,6 +44,20 @@ jobs:
           git commit -m "scan $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
           git pull --rebase
           git push
+      - name: Pre-check examples (precheck-samples branch, replaced every run)
+        if: hashFiles('precheck_samples/**') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tmp=$(mktemp -d)
+          cp -r precheck_samples/. "$tmp/"
+          cd "$tmp"
+          git init -q -b precheck-samples
+          git config user.name "lorcana-scanner"
+          git config user.email "actions@users.noreply.github.com"
+          git add .
+          git commit -qm "precheck samples $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -fq "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" precheck-samples
       - name: Photos to grade (photos branch, replaced every run)
         if: hashFiles('photos/**') != ''
         env:

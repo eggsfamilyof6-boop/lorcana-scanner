@@ -1,0 +1,352 @@
+"""Step 2b: free photo pre-check of every live listing (runs on GitHub Actions, no Claude usage).
+
+  python -m scanner.precheck [--max N] [--samples DIR]
+
+For each live listing that hasn't been checked yet (or whose main photo changed) it downloads the
+listing's photos and, for each one where it can find the whole card:
+  - photo quality: resolution, blur, glare
+  - front or back (scanner.centering)
+  - centering: back left/right + top/bottom from the gold frame line; full-art front left/right only
+  - back edges and corners: whitening (bright, colorless wear on the dark back's border)
+It also flags stock photos (the same main photo used by several listings).
+
+Each listing gets data/listings.json -> "precheck":
+  status "pass"         nothing seen that rules out a PSA 10: goes to Claude's grading queue
+         "fail"         something that rules out a PSA 10 (centering, whitening, damage words in the title)
+         "needs_photos" can't judge from these photos (no back, card not found, too small/blurry, stock photo)
+  reasons               short plain-English list
+Then it picks today's grading queue (pass only, most valuable cards first, MAX_GRADE_PER_DAY) and
+downloads their full photo sets for Claude (reports/to_grade.json + photos/).
+
+This is a filter, not a grader: it only throws out what it can see is wrong. A "pass" is not a PSA 10.
+"""
+import argparse
+import collections
+import json
+import re
+import sys
+import urllib.request
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+
+import cv2
+import numpy as np
+
+from . import centering as C
+from .cards import ROOT, load_cards
+
+LISTINGS = ROOT / "data" / "listings.json"
+TO_GRADE = ROOT / "reports" / "to_grade.json"
+SUMMARY = ROOT / "reports" / "precheck_summary.json"
+
+VERSION = 1                 # bump to re-check everything after changing the rules
+MAX_GRADE_PER_DAY = 30      # Claude photo grades per morning (pass only)
+PHOTOS_PER_LISTING = 4      # photos downloaded per listing for the pre-check
+MIN_SIDE = 600              # px: smaller photos can't show wear
+BLUR_MIN = 40.0             # variance of the Laplacian on the straightened card; lower = blurry
+GLARE_MAX = 0.08            # share of the card that is blown-out white
+FRONT_FAIL = 57             # worse than 57/43 left/right on the front rules out a 10 (PSA 55/45 + 2 for measuring error)
+BACK_FAIL = 78              # worse than 78/22 on the back (PSA 75/25 + 3)
+WHITE_EDGE = 0.035          # share of an edge's outer strip that is whitening
+WHITE_CORNER = 0.08         # share of a corner's outer band that is whitening
+DAMAGE_WORDS = {"damaged", "damage", "crease", "creased", "bent", "played", "lightly played", "lp", "mp", "hp",
+                "heavily", "moderately", "scratch", "scratched", "dent", "ding", "whitening", "wear", "worn",
+                "flaw", "miscut", "curl", "curled", "curling", "warp", "warped"}
+
+
+def big(url):
+    return re.sub(r"s-l\d+", "s-l1600", url)
+
+
+def download(url, timeout=30):
+    try:
+        req = urllib.request.Request(big(url), headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read()
+    except Exception:
+        return None
+
+
+def _white(card_hsv, mask):
+    """Share of the masked pixels that look like whitening: bright and nearly colorless."""
+    h, s, v = cv2.split(card_hsv)
+    px = mask > 0
+    n = int(px.sum())
+    if n == 0:
+        return 0.0
+    w = (v > 175) & (s < 55) & px
+    return float(w.sum()) / n
+
+
+def back_wear(card):
+    """Whitening on the back's border: 4 edges (away from the corners) and 4 corners.
+    The back's border between the card edge and the gold frame line is dark, so white wear stands out.
+    Gold (saturated) pixels are not counted as white."""
+    H, W = card.shape[:2]
+    hsv = cv2.cvtColor(card, cv2.COLOR_BGR2HSV)
+    o0, o1 = 3, 10            # outer strip, px in from the straightened edge (skips 3 px of edge-finding error)
+    r = 34                     # Lorcana corner radius ~1/8 in at 252 px/in = 31 px, plus a little
+    edges, corners = {}, {}
+    m = np.zeros((H, W), np.uint8)
+    for name, sl in (("top", (slice(o0, o1), slice(int(W * .12), int(W * .88)))),
+                     ("bottom", (slice(H - o1, H - o0), slice(int(W * .12), int(W * .88)))),
+                     ("left", (slice(int(H * .10), int(H * .90)), slice(o0, o1))),
+                     ("right", (slice(int(H * .10), int(H * .90)), slice(W - o1, W - o0)))):
+        m[:] = 0
+        m[sl] = 255
+        edges[name] = round(_white(hsv, m), 4)
+    for name, (cx, cy) in (("top-left", (r, r)), ("top-right", (W - 1 - r, r)),
+                           ("bottom-left", (r, H - 1 - r)), ("bottom-right", (W - 1 - r, H - 1 - r))):
+        m[:] = 0
+        cv2.circle(m, (cx, cy), r - o0, 255, -1)          # inside the rounded corner
+        cv2.circle(m, (cx, cy), r - o1 - 2, 0, -1)        # keep only its outer band
+        quad = np.zeros_like(m)                            # only the quarter facing the corner
+        x0, x1 = (0, cx) if "left" in name else (cx, W)
+        y0, y1 = (0, cy) if "top" in name else (cy, H)
+        quad[y0:y1, x0:x1] = 255
+        corners[name] = round(_white(hsv, cv2.bitwise_and(m, quad)), 4)
+    return edges, corners
+
+
+def check_photo(data):
+    """One photo's measurements (or why it couldn't be measured)."""
+    arr = np.frombuffer(data, np.uint8) if data else None
+    img = cv2.imdecode(arr, cv2.IMREAD_COLOR) if arr is not None and arr.size else None
+    if img is None:
+        return dict(ok=False, why="couldn't download")
+    h, w = img.shape[:2]
+    out = dict(size=[w, h])
+    if min(w, h) < MIN_SIDE:
+        out.update(ok=False, why="photo too small")
+        return out
+    try:
+        q = C.find_card(img)
+    except Exception:
+        q = None
+    if q is None:
+        out.update(ok=False, why="whole card not found")
+        return out
+    try:
+        card = C.straighten(img, q)
+    except Exception:
+        out.update(ok=False, why="couldn't straighten card")
+        return out
+    gray = cv2.cvtColor(card, cv2.COLOR_BGR2GRAY)
+    inner = gray[40:-40, 40:-40]
+    out["blur"] = round(float(cv2.Laplacian(inner, cv2.CV_64F).var()), 1)
+    hsv = cv2.cvtColor(card[40:-40, 40:-40], cv2.COLOR_BGR2HSV)
+    out["glare"] = round(float(((hsv[..., 2] > 248) & (hsv[..., 1] < 25)).mean()), 4)
+    side = "back" if C.is_back(card) else "front"
+    out.update(ok=True, side=side)
+    try:
+        m = C.measure_back(card) if side == "back" else C.measure_front(card)
+    except Exception:
+        m = None
+    if m:
+        out["lr"] = C.ratio(m["left"], m["right"])[0]
+        if "top" in m:
+            out["tb"] = C.ratio(m["top"], m["bottom"])[0]
+    if side == "back":
+        e, c = back_wear(card)
+        out["edges"], out["corners"] = e, c
+    return out
+
+
+def judge(row, photos, stock):
+    """pass / fail / needs_photos + reasons, from one listing's photo checks."""
+    reasons, fail, need = [], False, False
+    title = " " + re.sub(r"[^a-z0-9 ]+", " ", (row.get("title", "") + " " + row.get("condition", "")).lower()) + " "
+    bad = sorted(w for w in DAMAGE_WORDS if f" {w} " in title)
+    if bad:
+        fail = True
+        reasons.append("title says " + ", ".join(bad))
+    good = [p for p in photos if p.get("ok")]
+    if stock:
+        need = True
+        reasons.append("stock or shared photo")
+    if not good:
+        whys = collections.Counter(p.get("why", "?") for p in photos)
+        need = True
+        reasons.append("no usable photo (" + ", ".join(f"{k}" for k in whys) + ")")
+    sharp = [p for p in good if p.get("blur", 0) >= BLUR_MIN and p.get("glare", 0) <= GLARE_MAX]
+    if good and not sharp:
+        need = True
+        reasons.append("photos blurry or glare")
+    fronts = [p for p in sharp if p["side"] == "front"]
+    backs = [p for p in sharp if p["side"] == "back"]
+    if good and not backs:
+        need = True
+        reasons.append("no clear back photo")
+    # centering: use the best (most centered) measurement per side, so one bad angle doesn't fail a card
+    f_lr = min((p["lr"] for p in fronts if "lr" in p), default=None)
+    b_lr = min((p["lr"] for p in backs if "lr" in p), default=None)
+    b_tb = min((p["tb"] for p in backs if "tb" in p), default=None)
+    if f_lr is not None and f_lr > FRONT_FAIL:
+        fail = True
+        reasons.append(f"front off-center {f_lr}/{100 - f_lr}")
+    for name, v in (("back left/right", b_lr), ("back top/bottom", b_tb)):
+        if v is not None and v > BACK_FAIL:
+            fail = True
+            reasons.append(f"{name} off-center {v}/{100 - v}")
+    # whitening: needs to show on every clear back photo (one photo's glare/background isn't enough)
+    if backs:
+        edge_hits = set.intersection(*[{k for k, v in p.get("edges", {}).items() if v > WHITE_EDGE} for p in backs])
+        corner_hits = set.intersection(*[{k for k, v in p.get("corners", {}).items() if v > WHITE_CORNER} for p in backs])
+        if edge_hits:
+            fail = True
+            reasons.append("back edge whitening: " + ", ".join(sorted(edge_hits)))
+        if corner_hits:
+            fail = True
+            reasons.append("back corner whitening: " + ", ".join(sorted(corner_hits)))
+    status = "fail" if fail else ("needs_photos" if need else "pass")
+    cent = []
+    if f_lr is not None:
+        cent.append(f"front {f_lr}/{100 - f_lr}")
+    if b_lr is not None:
+        cent.append(f"back {b_lr}/{100 - b_lr}" + (f", {b_tb}/{100 - b_tb}" if b_tb is not None else ""))
+    return dict(status=status, reasons=reasons, centering="; ".join(cent))
+
+
+def _check_listing(args):
+    iid, urls = args
+    with ThreadPoolExecutor(4) as ex:
+        datas = list(ex.map(download, urls))
+    return iid, [check_photo(d) for d in datas]
+
+
+def needs_check(r):
+    p = r.get("precheck")
+    return r.get("status") == "live" and (not p or p.get("photo_hash") != r.get("photo_hash") or p.get("v") != VERSION)
+
+
+def card_value(r, by_key):
+    c = by_key.get(r.get("card_key"), {})
+    return (c.get("psa10") or 0) + (150 if c.get("classic") else 0) + (100 if c.get("movie") else 0)
+
+
+def run(listings, max_n=None, workers=4):
+    todo = [r for r in listings.values() if needs_check(r)]
+    if max_n:
+        todo = todo[:max_n]
+    main_photos = collections.Counter()
+    for r in listings.values():
+        if r.get("status") == "live" and r.get("images"):
+            main_photos[re.sub(r"s-l\d+", "", r["images"][0])] += 1
+    now = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    jobs = [(r["id"], (r.get("images") or [])[:PHOTOS_PER_LISTING]) for r in todo]
+    done = 0
+    with ProcessPoolExecutor(workers) as ex:
+        for iid, photos in ex.map(_check_listing, jobs, chunksize=4):
+            r = listings[iid]
+            stock = bool(r.get("images")) and main_photos[re.sub(r"s-l\d+", "", r["images"][0])] > 1
+            res = judge(r, photos, stock)
+            res.update(v=VERSION, photo_hash=r.get("photo_hash"), checked=now, photos=photos)
+            r["precheck"] = res
+            done += 1
+            if done % 250 == 0:
+                print(f"  pre-checked {done}/{len(jobs)}", flush=True)
+    return done
+
+
+def pick_to_grade(listings, cards, eb=None):
+    """Today's Claude grading queue: pre-check passes not graded yet, most valuable cards first."""
+    from .find import needs_grade
+    by_key = {c["key"]: c for c in cards}
+    todo = [r for r in listings.values() if needs_grade(r) and (r.get("precheck") or {}).get("status") == "pass"]
+    todo.sort(key=lambda r: -card_value(r, by_key))
+    out = todo[:MAX_GRADE_PER_DAY]
+    if eb:
+        for r in out:
+            try:  # search results carry only a few photos; the listing itself has all of them
+                it = eb.item(r["id"])
+                imgs = [i.get("imageUrl") for i in ([it.get("image")] + (it.get("additionalImages") or [])) if i]
+                if imgs:
+                    r["grade_images"] = imgs
+                r["description_condition"] = (it.get("conditionDescription") or "")[:500]
+            except Exception as e:
+                print(f"item lookup failed {r['id']}: {e}", file=sys.stderr)
+    return out
+
+
+def save_samples(listings, out_dir, per_status=12):
+    """Straightened cards with what the pre-check saw drawn on, for checking the rules by eye."""
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    by = collections.defaultdict(list)
+    for r in listings.values():
+        p = r.get("precheck")
+        if p and r.get("status") == "live":
+            by[p["status"]].append(r)
+    index = []
+    for status, rows in by.items():
+        for r in rows[:per_status]:
+            for i, url in enumerate((r.get("images") or [])[:PHOTOS_PER_LISTING]):
+                d = download(url)
+                if not d:
+                    continue
+                img = cv2.imdecode(np.frombuffer(d, np.uint8), cv2.IMREAD_COLOR)
+                if img is None:
+                    continue
+                q = C.find_card(img)
+                card = C.straighten(img, q) if q is not None else cv2.resize(img, (C.W, C.H))
+                name = f"{status}_{r['id'].replace('|', '_')}_{i + 1}.jpg"
+                cv2.imwrite(str(out / name), card, [cv2.IMWRITE_JPEG_QUALITY, 80])
+            index.append(dict(status=status, id=r["id"], title=r["title"], url=r["url"],
+                              reasons=r["precheck"]["reasons"], centering=r["precheck"]["centering"],
+                              photos=r["precheck"]["photos"]))
+    (out / "index.json").write_text(json.dumps(index, indent=1))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--max", type=int, default=None, help="pre-check at most this many listings this run")
+    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--samples", default=None, help="also save example straightened cards here")
+    ap.add_argument("--no-queue", action="store_true", help="don't pick today's grading queue")
+    a = ap.parse_args(argv)
+    listings = json.loads(LISTINGS.read_text())
+    cards = load_cards()
+    n = run(listings, a.max, a.workers)
+    live = [r for r in listings.values() if r.get("status") == "live"]
+    counts = collections.Counter((r.get("precheck") or {}).get("status", "not checked") for r in live)
+    reasons = collections.Counter()
+    for r in live:
+        for x in (r.get("precheck") or {}).get("reasons", []):
+            reasons[re.sub(r"[:(].*", "", x).strip()] += 1
+    if not a.no_queue:
+        try:
+            from .ebay import Ebay
+            eb = Ebay()
+        except Exception:
+            eb = None
+        from .find import save_photos
+        to_grade = pick_to_grade(listings, cards, eb)
+        for r in to_grade:  # full photo set for Claude, then restore the search photos
+            keep = r.get("images")
+            r["images"] = r.get("grade_images") or keep
+            r.pop("grade_images", None)
+        save_photos(to_grade, per_listing=8)
+        by_key = {c["key"]: c for c in cards}
+        TO_GRADE.write_text(json.dumps(dict(
+            time=datetime.now(timezone.utc).isoformat(timespec="minutes"),
+            listings=[dict(id=r["id"], card=by_key.get(r["card_key"], {}).get("card"), card_key=r["card_key"],
+                           title=r["title"], url=r["url"], total=r["total"], condition=r.get("condition"),
+                           seller_notes=r.get("description_condition", ""), title_flags=r.get("title_flags", []),
+                           precheck=r["precheck"]["centering"], photo_hash=r["photo_hash"],
+                           photos=r.get("photo_files", [])) for r in to_grade]), indent=1))
+        for r in to_grade:
+            r.pop("photo_files", None)
+        print(f"grading queue: {len(to_grade)} listings")
+    LISTINGS.write_text(json.dumps(listings, indent=1, sort_keys=True))
+    SUMMARY.write_text(json.dumps(dict(time=datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                                       checked_this_run=n, live=len(live), status=dict(counts),
+                                       reasons=dict(reasons.most_common())), indent=1))
+    print(f"pre-checked {n} listings this run; live {len(live)}: {dict(counts)}")
+    print("top reasons:", dict(reasons.most_common(10)))
+    if a.samples:
+        save_samples(listings, a.samples)
+
+
+if __name__ == "__main__":
+    main()

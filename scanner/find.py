@@ -181,21 +181,11 @@ def main(argv=None):
     for r in listings.values():
         if r["status"] == "live":
             r["photo_hash"] = photo_hash(r.get("images", []))
-    to_grade = pick_to_grade(eb, listings, cards)
-    save_photos(to_grade)
+    # today's grading queue is picked after the free photo pre-check (scanner.precheck)
     LISTINGS.parent.mkdir(exist_ok=True)
     LISTINGS.write_text(json.dumps(listings, indent=1, sort_keys=True))
-    TO_GRADE.parent.mkdir(exist_ok=True)
-    by_key = {c["key"]: c for c in cards}
-    TO_GRADE.write_text(json.dumps(dict(
-        time=now.isoformat(timespec="minutes"),
-        listings=[dict(id=r["id"], card=by_key.get(r["card_key"], {}).get("card"), card_key=r["card_key"],
-                       title=r["title"], url=r["url"], total=r["total"], condition=r.get("condition"),
-                       seller_notes=r.get("description_condition", ""), title_flags=r.get("title_flags", []),
-                       photo_hash=r["photo_hash"], photos=r.get("photo_files", [])) for r in to_grade]), indent=1))
     live = sum(1 for r in listings.values() if r["status"] == "live")
-    print(f"searched {searched} cards ({failed} failed), {eb.calls} eBay calls; {live} live listings; "
-          f"{len(to_grade)} to grade today")
+    print(f"searched {searched} cards ({failed} failed), {eb.calls} eBay calls; {live} live listings")
 
 
 if __name__ == "__main__":
