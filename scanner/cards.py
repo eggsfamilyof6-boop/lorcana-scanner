@@ -25,6 +25,18 @@ def key(c):
     return f"{str(c['set']).split(' ')[0]}|{c['number'] or ''}|{c['card']}"
 
 
+_PR = None
+
+
+def _prices():
+    global _PR
+    if _PR is None:
+        import json
+        p = ROOT / "data" / "prices.json"
+        _PR = json.loads(p.read_text()) if p.exists() else {}
+    return _PR
+
+
 def load_cards(path=MASTER, scan_only=True):
     ws = load_workbook(path, data_only=True)["Cards"]
     rows = ws.iter_rows(values_only=True)
@@ -45,6 +57,14 @@ def load_cards(path=MASTER, scan_only=True):
             name, _, ver = c["card"].partition(" - ")
             c["query"] = f"lorcana {name} {ver}".strip()
         c["key"] = key(c)
+        pr = _prices().get(c["key"])
+        if pr:   # recent-sales prices from scanner/prices.py replace the Excel ones; keep both
+            c["excel_raw"], c["excel_psa9"], c["excel_psa10"] = c["raw"], c["psa9"], c["psa10"]
+            for f in ("raw", "psa9", "psa10"):
+                if pr.get(f): c[f] = float(pr[f])
+            if pr.get("tcg_market"): c["tcg"] = float(pr["tcg_market"])
+            c["price_flags"] = list(pr.get("flags") or [])
+            c["price_sales"], c["price_last"] = pr.get("raw_sales"), pr.get("raw_last")
         if c["scan"] or not scan_only:
             cards.append(c)
     return cards

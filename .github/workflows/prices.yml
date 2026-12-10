@@ -1,0 +1,29 @@
+name: prices
+# Market prices from recent sales (scanner/prices.py), then re-rank. Also runs inside the nightly scan.
+on:
+  workflow_dispatch:
+concurrency:
+  group: scan
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl
+      - run: python -m scanner.prices
+      - run: python -m scanner.rank
+      - name: Save
+        run: |
+          git config user.name "lorcana-scanner"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/prices.json reports
+          git commit -m "prices $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
+          git pull --rebase
+          git push

@@ -174,6 +174,11 @@ def ranked(listings, cards, pts):
         x = out[-1]
         x["ask"], x["msg"] = seller_asks(x, r, g)
         x["gl"] = grade_label(r)
+        pf = [f for f in card.get("price_flags", [])]
+        if x["pct_market"] is not None and x["pct_market"] < 0.6 and not x["flag"]:
+            pf.append("way under market: check it's the right version")
+        if pf:
+            x["flag"] = "; ".join(([x["flag"]] if x["flag"] else []) + ["Check price: " + ", ".join(pf)])
     out.sort(key=lambda x: (-x["score"], x["total"] or 0))
     for i, x in enumerate(out, 1):
         x["rank"] = i

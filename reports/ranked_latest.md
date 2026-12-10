@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 67.8 | Snow White - Well Wisher | $99.99 | 86% | 5.1x | 65% / 28% |  | [eBay](https://www.ebay.com/itm/880185048778) |
 | 2 | 67.3 | Genie - On the Job | $115.00 | 87% | 11.5x | 65% / 28% |  | [eBay](https://www.ebay.com/itm/257892225195) |
-| 3 | 67.2 | Cinderella - Ballroom Sensation | $89.99 | 44% | 11.8x | 50% / 15% |  | [eBay](https://www.ebay.com/itm/198740351449) |
+| 3 | 67.2 | Cinderella - Ballroom Sensation | $89.99 | 44% | 11.8x | 50% / 15% | Check price: way under market: check it's the right version | [eBay](https://www.ebay.com/itm/198740351449) |
 | 4 | 66.5 | Mickey Mouse - Wayward Sorcerer | $349.99 | 94% | 4.5x | 70% / 30% |  | [eBay](https://www.ebay.com/itm/820460610094) |
 | 5 | 65.2 | Aurora - Dreaming Guardian | $159.99 | 96% | 4.9x | 68% / 30% |  | [eBay](https://www.ebay.com/itm/820460652076) |
 | 6 | 64.2 | Elsa - Trusted Sister | $89.99 | 109% | 6.2x | 65% / 28% |  | [eBay](https://www.ebay.com/itm/880033046057) |
@@ -26,6 +26,6 @@
 | 20 | 59.5 | Belle - Strange but Special | $200.00 | 103% | 4.9x | 60% / 25% |  | [eBay](https://www.ebay.com/itm/227611423015) |
 | 21 | 59.5 | Mickey Mouse - Trumpeter | $200.00 | 108% | 7.0x | 65% / 28% |  | [eBay](https://www.ebay.com/itm/880153918479) |
 | 22 | 59.4 | Jasmine - Desert Warrior | $90.00 | 100% | 4.7x | 58% / 22% |  | [eBay](https://www.ebay.com/itm/377689758076) |
-| 23 | 59.3 | Cinderella - Stouthearted | $45.00 | 59% | 2.6x | 60% / 22% |  | [eBay](https://www.ebay.com/itm/407263918440) |
+| 23 | 59.3 | Cinderella - Stouthearted | $45.00 | 59% | 2.6x | 60% / 22% | Check price: way under market: check it's the right version | [eBay](https://www.ebay.com/itm/407263918440) |
 | 24 | 59.1 | Mulan - Charging Ahead | $39.99 | 98% | 15.3x | 55% / 20% |  | [eBay](https://www.ebay.com/itm/158362893527) |
 | 25 | 59.1 | Anna - True-Hearted | $60.68 | 105% | 5.9x | 50% / 15% | Needs better photos | [eBay](https://www.ebay.com/itm/880156033837) |
