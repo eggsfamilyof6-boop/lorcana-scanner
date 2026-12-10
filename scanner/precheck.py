@@ -373,6 +373,7 @@ def fetch_details(eb, rows):
                     cd = ", ".join(v.get("content", "") for v in d.get("values") or [])
             r["card_condition"] = cd
             r["graded_field"] = asp.get("graded", "")
+            r["ship_from"] = ((it.get("itemLocation") or {}).get("country") or "")
             r["details_v"] = DETAILS_V
             got += 1
     print(f"  listing details fetched: {got}/{len(need)}", flush=True)
@@ -383,7 +384,8 @@ NON_ENGLISH = re.compile(r"\b(german|deutsch|french|fran[cç]ais|japanese|japan|
 
 
 def exclusions(r):
-    """Steven's hard rules: English, Near Mint, ungraded, at least 2 photos. Excluded listings are kept in the
+    """Steven's hard rules: English, Near Mint, ungraded, at least 2 photos, not an auction, seller feedback 98%+,
+    ships from the US. No price limit (his choice). Excluded listings are kept in the
     data with the reasons, never deleted, but don't get photo-checked, graded or ranked."""
     out = []
     if (r.get("condition") or "") != "Ungraded" or (r.get("graded_field") or "").lower() == "yes":
@@ -399,6 +401,12 @@ def exclusions(r):
     n = len(r.get("all_images") or r.get("images") or [])
     if n < 2:
         out.append(f"only {n} photo")
+    if (r.get("format") or "") == "Auction":
+        out.append("auction (can't send an offer)")
+    if r.get("fb_pct") is not None and r["fb_pct"] < 98:
+        out.append(f"seller feedback under 98% ({r['fb_pct']}%)")
+    if r.get("ship_from") and r["ship_from"] != "US":
+        out.append(f"ships from outside the US ({r['ship_from']})")
     return out
 
 
