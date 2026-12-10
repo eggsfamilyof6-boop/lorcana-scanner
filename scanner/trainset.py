@@ -35,7 +35,12 @@ def sheet_row(out, iid, num, card):
     blank = np.full((H, H, 3), 255, np.uint8)
     parts = []
     w = cv2.imread(os.path.join(d, "back_whole.jpg"))
-    parts.append(cv2.resize(w, (int(w.shape[1]*H/w.shape[0]), H)) if w is not None else blank[:, :150])
+    if w is not None:
+        w = cv2.resize(w, (int(w.shape[1]*H/w.shape[0]), H))
+        w = w[:, :170] if w.shape[1] >= 170 else np.hstack([w, np.full((H, 170 - w.shape[1], 3), 255, np.uint8)])
+    else:
+        w = np.full((H, 170, 3), 255, np.uint8)
+    parts.append(w)
     for side in ("back", "front"):
         for n in NAMES:
             t = cv2.imread(os.path.join(d, f"{side}_{n}.jpg"))
