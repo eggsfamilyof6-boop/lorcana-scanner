@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install opencv-python-headless numpy "rembg[cpu]" pillow
+      - run: pip install openpyxl opencv-python-headless numpy "rembg[cpu]" pillow
       - run: python -m scanner.trainset --n ${{ github.event.inputs.n || 220 }} --seed ${{ github.event.inputs.seed || 7 }} --out ../trainset
       - name: Push to the trainset branch
         run: |
