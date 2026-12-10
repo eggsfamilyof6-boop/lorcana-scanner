@@ -1,0 +1,4403 @@
+{
+ "10|14|Judy Hopps - Uncovering Clues": {
+  "lorcast": "crd_16c1121f26454ec89877082d7d011dcd",
+  "siblings": {
+   "10_137": "Judy Hopps - On the Case #137 (10)",
+   "10_150": "Judy Hopps - Lead Detective #150 (10)",
+   "10_156": "Judy Hopps - Uncovering Clues #156 (10)",
+   "10_235": "Judy Hopps - Lead Detective #235 (10)",
+   "11_194": "Judy Hopps - Snowball Patrol #194 (11)",
+   "11_221": "Judy Hopps - Snowball Patrol #221 (11)",
+   "14_154": "Judy Hopps - Day Camp Instructor #154 (14)",
+   "14_206": "Judy Hopps - Always Vigilant #206 (14)",
+   "14_24": "Judy Hopps - Always Vigilant #24 (14)",
+   "14_9": "Judy Hopps - Helpful Officer #9 (14)",
+   "2_152": "Judy Hopps - Optimistic Officer #152 (2)",
+   "6_15": "Judy Hopps - Resourceful Rabbit #15 (6)",
+   "9_157": "Judy Hopps - Optimistic Officer #157 (9)",
+   "PD1_13": "Judy Hopps - Day Camp Instructor #13 (PD1)"
+  },
+  "target": "D23_14"
+ },
+ "10|223|Goofy - Galumphing Gumshoe": {
+  "lorcast": "crd_51faef6e502845188f6fee9429829df2",
+  "siblings": {
+   "10_205": "Goofy - Ghost Hunter #205 (10)",
+   "10_21": "Goofy - Ghost Hunter #21 (10)",
+   "10_24": "Goofy - Galumphing Gumshoe #24 (10)",
+   "10_91": "Goofy - Emerald Champion #91 (10)",
+   "11_120": "Goofy - Marley's Clumsy Spirit #120 (11)",
+   "11_121": "Goofy - Klutzy Skier #121 (11)",
+   "11_216": "Goofy - Klutzy Skier #216 (11)",
+   "11_83": "Goofy - Ghost of Jacob Marley #83 (11)",
+   "12_189": "Goofy - Determined Traveler #189 (12)",
+   "14_105": "Goofy - Dancing Superstar #105 (14)",
+   "14_111": "Goofy - Enthusiastic Tourist #111 (14)",
+   "14_22": "Goofy - Knows the Band #22 (14)",
+   "1_111": "Goofy - Daredevil #111 (1)",
+   "1_4": "Goofy - Musketeer #4 (1)",
+   "2_180": "Goofy - Knight for a Day #180 (2)",
+   "4_107": "Goofy - Super Goof #107 (4)",
+   "4_12": "Goofy - Musketeer Swordsman #12 (4)",
+   "4_214": "Goofy - Super Goof #214 (4)",
+   "6_123": "Goofy - Flying Goof #123 (6)",
+   "6_89": "Goofy - Expert Shipwright #89 (6)",
+   "7_139": "Goofy - Extreme Athlete #139 (7)",
+   "8_223": "Goofy - Groundbreaking Chef #223 (8)",
+   "8_4": "Goofy - Groundbreaking Chef #4 (8)",
+   "9_211": "Goofy - Set for Adventure #211 (9)",
+   "9_74": "Goofy - Set for Adventure #74 (9)",
+   "P1_12": "Goofy - Musketeer #12 (P1)",
+   "P3_14": "Goofy - Expert Shipwright #14 (P3)",
+   "P3_25": "Goofy - Emerald Champion #25 (P3)",
+   "P3_39": "Goofy - Set for Adventure #39 (P3)",
+   "PD1_12": "Goofy - Dancing Superstar #12 (PD1)"
+  },
+  "target": "10_223"
+ },
+ "10|224|Simba - King in the Making": {
+  "lorcast": "crd_54bfc0bd37f44871a4ef50193d58ca2c",
+  "siblings": {
+   "10_20": "Simba - King in the Making #20 (10)",
+   "11_23": "Simba - Playful Pouncer #23 (11)",
+   "1_188": "Simba - Future King #188 (1)",
+   "1_189": "Simba - Returned King #189 (1)",
+   "1_190": "Simba - Rightful Heir #190 (1)",
+   "1_20": "Simba - Protective Cub #20 (1)",
+   "1_215": "Simba - Returned King #215 (1)",
+   "3_123": "Simba - Scrappy Cub #123 (3)",
+   "3_192": "Simba - Fighting Prince #192 (3)",
+   "3_193": "Simba - Rightful King #193 (3)",
+   "5_125": "Simba - Adventurous Successor #125 (5)",
+   "5_173": "Simba - Lost Prince #173 (5)",
+   "5_192": "Simba - Son of Mufasa #192 (5)",
+   "6_20": "Simba - Pride Protector #20 (6)",
+   "6_5": "Simba - Happy-Go-Lucky #5 (6)",
+   "9_105": "Simba - Scrappy Cub #105 (9)",
+   "C2_4": "Simba - Pride Protector #4 (C2)",
+   "C2_8": "Simba - Pride Protector #8 (C2)"
+  },
+  "target": "10_224"
+ },
+ "10|226|The Horned King - Wicked Ruler": {
+  "lorcast": "crd_831e34ca1c2143dd82785500356c339e",
+  "siblings": {
+   "10_210": "The Horned King - Triumphant Ghoul #210 (10)",
+   "10_36": "The Horned King - Wicked Ruler #36 (10)",
+   "10_38": "The Horned King - Heartless Devil #38 (10)",
+   "10_49": "The Horned King - Triumphant Ghoul #49 (10)",
+   "13_22": "The Horned King - Merciless Master #22 (13)"
+  },
+  "target": "10_226"
+ },
+ "10|227|Demona - Scourge of the Wyvern Clan": {
+  "lorcast": "crd_ed9fc60aa63a4eafa4116188e41910f2",
+  "siblings": {
+   "10_40": "Demona - Betrayer of the Clan #40 (10)",
+   "10_55": "Demona - Scourge of the Wyvern Clan #55 (10)",
+   "14_56": "Demona - Imperious Spellcaster #56 (14)"
+  },
+  "target": "10_227"
+ },
+ "10|229|Webby Vanderquack - Junior Prospector": {
+  "lorcast": "crd_c607f55525894e1bbdb8121eed6bf886",
+  "siblings": {
+   "10_211": "Webby Vanderquack - Mystery Enthusiast #211 (10)",
+   "10_73": "Webby Vanderquack - Mystery Enthusiast #73 (10)",
+   "10_9": "Webby Vanderquack - Knowledge Seeker #9 (10)",
+   "10_93": "Webby Vanderquack - Junior Prospector #93 (10)",
+   "3_127": "Webby Vanderquack - Enthusiastic Duck #127 (3)"
+  },
+  "target": "10_229"
+ },
+ "10|230|Baloo - Carefree Bear": {
+  "lorcast": "crd_9a1c82a2d3dd4ef898fb86f089242018",
+  "siblings": {
+   "10_1": "Baloo - Friend and Guardian #1 (10)",
+   "10_69": "Baloo - Laid-Back Bear #69 (10)",
+   "10_85": "Baloo - Carefree Bear #85 (10)",
+   "14_188": "Baloo - Delivery Pilot #188 (14)",
+   "14_191": "Baloo - Freight Pilot #191 (14)",
+   "2_103": "Baloo - Fun-Loving Bear #103 (2)",
+   "3_1": "Baloo - von Bruinwald XIII #1 (3)",
+   "7_142": "Baloo - Ol' Iron Paws #142 (7)"
+  },
+  "target": "10_230"
+ },
+ "10|232|The Headless Horseman - Terror of Sleepy Hollow": {
+  "lorcast": "crd_c2a0cc56159841db921d13a52589d13a",
+  "siblings": {
+   "10_125": "The Headless Horseman - Terror of Sleepy Hollow #125 (10)",
+   "10_174": "The Headless Horseman - Cursed Rider #174 (10)",
+   "10_194": "The Headless Horseman - Relentless Spirit #194 (10)",
+   "C2_17": "The Headless Horseman - Cursed Rider #17 (C2)"
+  },
+  "target": "10_232"
+ },
+ "10|233|Lady Tremaine - Sinister Socialite": {
+  "lorcast": "crd_ee5abfdfaa9d469e93dd20e1253ed1d0",
+  "siblings": {
+   "10_124": "Lady Tremaine - Sinister Socialite #124 (10)",
+   "14_126": "Lady Tremaine - Scornful Snob #126 (14)",
+   "1_85": "Lady Tremaine - Wicked Stepmother #85 (1)",
+   "2_110": "Lady Tremaine - Imperious Queen #110 (2)",
+   "2_111": "Lady Tremaine - Overbearing Matriarch #111 (2)",
+   "2_211": "Lady Tremaine - Imperious Queen #211 (2)",
+   "7_115": "Lady Tremaine - Bitterly Jealous #115 (7)"
+  },
+  "target": "10_233"
+ },
+ "10|235|Judy Hopps - Lead Detective": {
+  "lorcast": "crd_5413c96876fd4884861caaef3fcb58b5",
+  "siblings": {
+   "10_137": "Judy Hopps - On the Case #137 (10)",
+   "10_150": "Judy Hopps - Lead Detective #150 (10)",
+   "10_156": "Judy Hopps - Uncovering Clues #156 (10)",
+   "11_194": "Judy Hopps - Snowball Patrol #194 (11)",
+   "11_221": "Judy Hopps - Snowball Patrol #221 (11)",
+   "14_154": "Judy Hopps - Day Camp Instructor #154 (14)",
+   "14_206": "Judy Hopps - Always Vigilant #206 (14)",
+   "14_24": "Judy Hopps - Always Vigilant #24 (14)",
+   "14_9": "Judy Hopps - Helpful Officer #9 (14)",
+   "2_152": "Judy Hopps - Optimistic Officer #152 (2)",
+   "6_15": "Judy Hopps - Resourceful Rabbit #15 (6)",
+   "9_157": "Judy Hopps - Optimistic Officer #157 (9)",
+   "D23_14": "Judy Hopps - Uncovering Clues #14 (D23)",
+   "PD1_13": "Judy Hopps - Day Camp Instructor #13 (PD1)"
+  },
+  "target": "10_235"
+ },
+ "10|236|Cinderella - Dream Come True": {
+  "lorcast": "crd_3c235410b79145c080fa8e3b000a2c60",
+  "siblings": {
+   "10_155": "Cinderella - Dream Come True #155 (10)",
+   "12_155": "Cinderella - Resourceful Traveler #155 (12)",
+   "14_138": "Cinderella - Homespun Dressmaker #138 (14)",
+   "14_157": "Cinderella - Unintentional Icon #157 (14)",
+   "14_242": "Cinderella - Unintentional Icon #242 (14)",
+   "1_3": "Cinderella - Gentle and Kind #3 (1)",
+   "2_176": "Cinderella - Knight in Training #176 (2)",
+   "2_177": "Cinderella - Stouthearted #177 (2)",
+   "2_205": "Cinderella - Ballroom Sensation #205 (2)",
+   "2_3": "Cinderella - Ballroom Sensation #3 (2)",
+   "4_205": "Cinderella - Melody Weaver #205 (4)",
+   "4_4": "Cinderella - Melody Weaver #4 (4)",
+   "7_15": "Cinderella - The Right One #15 (7)",
+   "9_19": "Cinderella - Gentle and Kind #19 (9)",
+   "D23_2": "Cinderella - Stouthearted #2 (D23)",
+   "P1_14": "Cinderella - Knight in Training #14 (P1)",
+   "P3_47": "Cinderella - Resourceful Traveler #47 (P3)",
+   "cp_42": "Cinderella - Stouthearted #42 (cp)"
+  },
+  "target": "10_236"
+ },
+ "10|238|Goliath - Clan Leader": {
+  "lorcast": "crd_8941521977e54d6fa2baaae91d13fb6e",
+  "siblings": {
+   "10_119": "Goliath - Guardian of Castle Wyvern #119 (10)",
+   "10_173": "Goliath - Clan Leader #173 (10)",
+   "14_53": "Goliath - Transformed Warrior #53 (14)"
+  },
+  "target": "10_238"
+ },
+ "10|239|Nick Wilde - Persistent Investigator": {
+  "lorcast": "crd_8a558015ad0948f5be96f85dc60b3c76",
+  "siblings": {
+   "10_178": "Nick Wilde - Sly Fox Sleuth #178 (10)",
+   "10_187": "Nick Wilde - Persistent Investigator #187 (10)",
+   "14_11": "Nick Wilde - Inquisitive Harbormaster #11 (14)",
+   "14_14": "Nick Wilde - Toy Drive Officer #14 (14)",
+   "14_205": "Nick Wilde - Providing Backup #205 (14)",
+   "14_25": "Nick Wilde - Providing Backup #25 (14)",
+   "2_154": "Nick Wilde - Wily Fox #154 (2)",
+   "6_148": "Nick Wilde - Soggy Fox #148 (6)",
+   "6_150": "Nick Wilde - Sly Fox #150 (6)",
+   "Coconut_9": "Nick Wilde - \"Wily Fox\" #9 (Coconut)",
+   "PD1_9": "Nick Wilde - Inquisitive Harbormaster #9 (PD1)",
+   "RPH_5": "Nick Wilde - Providing Backup #5 (RPH)"
+  },
+  "target": "10_239"
+ },
+ "10|241|Ariel - Ethereal Voice": {
+  "lorcast": "crd_5b53a4c5b3854ab0ba71dd388aaa0d9f",
+  "siblings": {
+   "10_17": "Ariel - Ethereal Voice #17 (10)",
+   "12_18": "Ariel - Curious Traveler #18 (12)",
+   "14_156": "Ariel - Collector of Oddities #156 (14)",
+   "14_236": "Ariel - Collector of Oddities #236 (14)",
+   "1_1": "Ariel - On Human Legs #1 (1)",
+   "1_137": "Ariel - Whoseit Collector #137 (1)",
+   "1_2": "Ariel - Spectacular Singer #2 (1)",
+   "3_103": "Ariel - Adventurous Collector #103 (3)",
+   "4_139": "Ariel - Treasure Collector #139 (4)",
+   "4_174": "Ariel - Determined Mermaid #174 (4)",
+   "4_175": "Ariel - Sonic Warrior #175 (4)",
+   "4_220": "Ariel - Sonic Warrior #220 (4)",
+   "4_3": "Ariel - Singing Mermaid #3 (4)",
+   "9_107": "Ariel - Adventurous Collector #107 (9)",
+   "9_15": "Ariel - Singing Mermaid #15 (9)",
+   "9_195": "Ariel - Sonic Warrior #195 (9)",
+   "9_196": "Ariel - Determined Mermaid #196 (9)",
+   "9_232": "Ariel - Adventurous Collector #232 (9)",
+   "CC1_1": "Ariel - Spectacular Singer #1 (CC1)",
+   "Coconut_1": "Ariel - \"Spectacular Singer\" #1 (Coconut)",
+   "P3_43": "Ariel - Curious Traveler #43 (P3)"
+  },
+  "target": "10_241"
+ },
+ "10|242|Hades - Looking for a Deal": {
+  "lorcast": "crd_4656262d1cbc478aab92978dc7729663",
+  "siblings": {
+   "10_56": "Hades - Looking for a Deal #56 (10)",
+   "13_156": "Hades - Meticulous Schemer #156 (13)",
+   "1_147": "Hades - Infernal Schemer #147 (1)",
+   "1_205": "Hades - King of Olympus #205 (1)",
+   "1_5": "Hades - King of Olympus #5 (1)",
+   "1_6": "Hades - Lord of the Underworld #6 (1)",
+   "3_174": "Hades - Hotheaded Ruler #174 (3)",
+   "4_145": "Hades - Meticulous Plotter #145 (4)",
+   "4_74": "Hades - Double Dealer #74 (4)",
+   "6_125": "Hades - Strong Arm #125 (6)",
+   "6_36": "Hades - Lord of the Dead #36 (6)",
+   "7_52": "Hades - Fast Talker #52 (7)",
+   "8_48": "Hades - Ruthless Tyrant #48 (8)",
+   "9_151": "Hades - Infernal Schemer #151 (9)",
+   "9_237": "Hades - Infernal Schemer #237 (9)"
+  },
+  "target": "10_242"
+ },
+ "11|10|Angel - Siren Singer": {
+  "lorcast": "crd_1e5358b1c77448a494db44aee6a77602",
+  "siblings": {
+   "11_191": "Angel - Experiment 624 #191 (11)",
+   "11_238": "Angel - Experiment 624 #238 (11)",
+   "11_25": "Angel - Siren Singer #25 (11)"
+  },
+  "target": "D23_10"
+ },
+ "11|11|Pocahontas - Following the Wind": {
+  "lorcast": "crd_b6ce9dfc0c3d4f62b962a6225f1f227f",
+  "siblings": {
+   "11_22": "Pocahontas - Peacekeeper #22 (11)",
+   "11_241": "Pocahontas - Peacekeeper #241 (11)",
+   "11_42": "Pocahontas - Following the Wind #42 (11)",
+   "11_8": "Pocahontas - Finding the Way #8 (11)",
+   "12_171": "Pocahontas - Steadfast Traveler #171 (12)",
+   "12_220": "Pocahontas - Steadfast Traveler #220 (12)",
+   "13_12": "Pocahontas - Guiding the Tribe #12 (13)",
+   "Coconut_2": "Pocahontas - \"Peacekeeper\" #2 (Coconut)",
+   "P3_48": "Pocahontas - Steadfast Traveler #48 (P3)",
+   "PD1_3": "Pocahontas - Guiding the Tribe #3 (PD1)"
+  },
+  "target": "D23_11"
+ },
+ "11|223|Lilo - Rock Star": {
+  "lorcast": "crd_41acb92e0c494214949c72c409593b50",
+  "siblings": {
+   "11_17": "Lilo - Rock Star #17 (11)",
+   "11_195": "Lilo - Bundled Up #195 (11)",
+   "11_2": "Lilo - Snow Artist #2 (11)",
+   "13_10": "Lilo - Patient Weaver #10 (13)",
+   "1_184": "Lilo - Galactic Hero #184 (1)",
+   "1_9": "Lilo - Making a Wish #9 (1)",
+   "5_8": "Lilo - Junior Cake Decorator #8 (5)",
+   "6_2": "Lilo - Escape Artist #2 (6)",
+   "8_137": "Lilo - Causing an Uproar #137 (8)",
+   "8_217": "Lilo - Causing an Uproar #217 (8)",
+   "9_174": "Lilo - Best Explorer Ever #174 (9)",
+   "9_238": "Lilo - Best Explorer Ever #238 (9)",
+   "P2_25": "Lilo - Escape Artist #25 (P2)"
+  },
+  "target": "11_223"
+ },
+ "11|226|Eeyore - In the Way": {
+  "lorcast": "crd_758bab20496f4673991e53ac59f1bcaa",
+  "siblings": {
+   "11_45": "Eeyore - In the Way #45 (11)",
+   "13_164": "Eeyore - Hunny Scholar #164 (13)",
+   "3_172": "Eeyore - Overstuffed Donkey #172 (3)",
+   "9_183": "Eeyore - Overstuffed Donkey #183 (9)"
+  },
+  "target": "11_226"
+ },
+ "11|227|Anna - Soothing Sister": {
+  "lorcast": "crd_862f8b58a6e247cd865509856286449e",
+  "siblings": {
+   "10_139": "Anna - Making Snow Plans #139 (10)",
+   "11_209": "Anna - Little Sister #209 (11)",
+   "11_50": "Anna - Soothing Sister #50 (11)",
+   "11_52": "Anna - Little Sister #52 (11)",
+   "1_35": "Anna - Heir to Arendelle #35 (1)",
+   "4_137": "Anna - Braving the Storm #137 (4)",
+   "4_138": "Anna - True-Hearted #138 (4)",
+   "4_217": "Anna - True-Hearted #217 (4)",
+   "5_46": "Anna - Mystical Majesty #46 (5)",
+   "5_56": "Anna - Eager Acolyte #56 (5)",
+   "5_85": "Anna - Diplomatic Queen #85 (5)",
+   "7_72": "Anna - Ice Breaker #72 (7)",
+   "8_157": "Anna - Trusting Sister #157 (8)",
+   "8_72": "Anna - Magical Mission #72 (8)",
+   "9_137": "Anna - True-Hearted #137 (9)",
+   "9_146": "Anna - Braving the Storm #146 (9)",
+   "9_218": "Anna - Braving the Storm #218 (9)",
+   "CC1_5": "Anna - Trusting Sister #5 (CC1)",
+   "P2_17": "Anna - Braving the Storm #17 (P2)",
+   "P2_19": "Anna - Ice Breaker #19 (P2)"
+  },
+  "target": "11_227"
+ },
+ "11|229|Mulan - Resourceful Recruit": {
+  "lorcast": "crd_5eb205c36e0b4038a8a46aa47dd50b0f",
+  "siblings": {
+   "10_126": "Mulan - Standing Her Ground #126 (10)",
+   "10_215": "Mulan - Standing Her Ground #215 (10)",
+   "11_108": "Mulan - Ready for Battle #108 (11)",
+   "11_69": "Mulan - Resourceful Recruit #69 (11)",
+   "13_192": "Mulan - Created by the Vine #192 (13)",
+   "13_224": "Mulan - Created by the Vine #224 (13)",
+   "14_127": "Mulan - Martial Arts Master #127 (14)",
+   "14_234": "Mulan - Martial Arts Master #234 (14)",
+   "1_118": "Mulan - Imperial Soldier #118 (1)",
+   "2_117": "Mulan - Soldier in Training #117 (2)",
+   "2_15": "Mulan - Free Spirit #15 (2)",
+   "2_16": "Mulan - Reflecting #16 (2)",
+   "4_114": "Mulan - Elite Archer #114 (4)",
+   "4_115": "Mulan - Enemy of Entanglement #115 (4)",
+   "4_116": "Mulan - Injured Soldier #116 (4)",
+   "4_189": "Mulan - Armored Fighter #189 (4)",
+   "4_224": "Mulan - Elite Archer #224 (4)",
+   "7_141": "Mulan - Imperial General #141 (7)",
+   "7_193": "Mulan - Disguised Soldier #193 (7)",
+   "8_141": "Mulan - Charging Ahead #141 (8)",
+   "9_10": "Mulan - Free Spirit #10 (9)",
+   "9_125": "Mulan - Injured Soldier #125 (9)",
+   "9_126": "Mulan - Elite Archer #126 (9)",
+   "9_142": "Mulan - Considerate Diplomat #142 (9)",
+   "9_235": "Mulan - Considerate Diplomat #235 (9)",
+   "C2_3": "Mulan - Charging Ahead #3 (C2)",
+   "C2_7": "Mulan - Charging Ahead #7 (C2)",
+   "CC1_4": "Mulan - Elite Archer #4 (CC1)",
+   "P1_37": "Mulan - Enemy of Entanglement #37 (P1)",
+   "P3_38": "Mulan - Disguised Soldier #38 (P3)"
+  },
+  "target": "11_229"
+ },
+ "11|230|Tod - Knows All the Tricks": {
+  "lorcast": "crd_2319774247e242a19dfa6a0fe584fff0",
+  "siblings": {
+   "11_87": "Tod - All Alone #87 (11)",
+   "11_90": "Tod - Playful Kit #90 (11)",
+   "11_92": "Tod - Knows All the Tricks #92 (11)",
+   "12_72": "Tod - Nimble Fox #72 (12)",
+   "13_81": "Tod - Clever Fox #81 (13)"
+  },
+  "target": "11_230"
+ },
+ "11|232|Negaduck - Public Enemy Number One": {
+  "lorcast": "crd_580ca4f029554dd68409aac983fdae69",
+  "siblings": {
+   "11_115": "Negaduck - Evil Doppelganger #115 (11)",
+   "11_116": "Negaduck - Public Enemy Number One #116 (11)"
+  },
+  "target": "11_232"
+ },
+ "11|233|Elsa - Ice Artisan": {
+  "lorcast": "crd_b35b509f95d441c1bd11ec67d755db5d",
+  "siblings": {
+   "10_208": "Elsa - Exploring the Unknown #208 (10)",
+   "10_45": "Elsa - Exploring the Unknown #45 (10)",
+   "11_123": "Elsa - Ice Artisan #123 (11)",
+   "11_125": "Elsa - Concerned Sister #125 (11)",
+   "11_215": "Elsa - Concerned Sister #215 (11)",
+   "1_109": "Elsa - Ice Surfer #109 (1)",
+   "1_207": "Elsa - Spirit of Winter #207 (1)",
+   "1_40": "Elsa - Queen Regent #40 (1)",
+   "1_41": "Elsa - Snow Queen #41 (1)",
+   "1_42": "Elsa - Spirit of Winter #42 (1)",
+   "2_39": "Elsa - Gloves Off #39 (2)",
+   "4_42": "Elsa - Storm Chaser #42 (4)",
+   "5_48": "Elsa - The Fifth Spirit #48 (5)",
+   "7_224": "Elsa - Ice Maker #224 (7)",
+   "7_55": "Elsa - Trusted Sister #55 (7)",
+   "7_69": "Elsa - Ice Maker #69 (7)",
+   "8_60": "Elsa - Fierce Protector #60 (8)",
+   "9_210": "Elsa - Snow Queen #210 (9)",
+   "9_43": "Elsa - Spirit of Winter #43 (9)",
+   "9_48": "Elsa - Gloves Off #48 (9)",
+   "9_53": "Elsa - Snow Queen #53 (9)",
+   "C2_2": "Elsa - Ice Maker #2 (C2)",
+   "C2_6": "Elsa - Ice Maker #6 (C2)",
+   "CC1_2": "Elsa - Trusted Sister #2 (CC1)",
+   "P1_19": "Elsa - Gloves Off #19 (P1)",
+   "P1_3": "Elsa - Snow Queen #3 (P1)",
+   "P2_38": "Elsa - Snow Queen #38 (P2)",
+   "P3_22": "Elsa - Exploring the Unknown #22 (P3)",
+   "P3_6": "Elsa - The Fifth Spirit #6 (P3)"
+  },
+  "target": "11_233"
+ },
+ "11|235|Scrooge McDuck - Reformed Ebenezer": {
+  "lorcast": "crd_b30562a95420404b911886bcfc9e7a9c",
+  "siblings": {
+   "10_18": "Scrooge McDuck - Cavern Prospector #18 (10)",
+   "10_8": "Scrooge McDuck - On the Right Track #8 (10)",
+   "10_89": "Scrooge McDuck - S.H.U.S.H. Agent #89 (10)",
+   "11_104": "Scrooge McDuck - Ghostly Ebenezer #104 (11)",
+   "11_124": "Scrooge McDuck - Ebenezer Scrooge #124 (11)",
+   "11_152": "Scrooge McDuck - Reformed Ebenezer #152 (11)",
+   "11_160": "Scrooge McDuck - Miserly Ebenezer #160 (11)",
+   "3_154": "Scrooge McDuck - Richest Duck in the World #154 (3)",
+   "3_155": "Scrooge McDuck - Uncle Moneybags #155 (3)",
+   "3_218": "Scrooge McDuck - Richest Duck in the World #218 (3)",
+   "5_140": "Scrooge McDuck - Afficionado of Antiquities #140 (5)",
+   "P3_36": "Scrooge McDuck - S.H.U.S.H. Agent #36 (P3)"
+  },
+  "target": "11_235"
+ },
+ "11|236|Belle - Snowfield Strategist": {
+  "lorcast": "crd_9652fdf2822645ee91302352c74c9d6a",
+  "siblings": {
+   "11_158": "Belle - Snowfield Strategist #158 (11)",
+   "13_148": "Belle - Always Reading #148 (13)",
+   "14_212": "Belle - Reflective Writer #212 (14)",
+   "14_230": "Belle - Exceptional Writer #230 (14)",
+   "14_75": "Belle - Reflective Writer #75 (14)",
+   "14_90": "Belle - Exceptional Writer #90 (14)",
+   "1_141": "Belle - Inventive Engineer #141 (1)",
+   "1_142": "Belle - Strange but Special #142 (1)",
+   "1_214": "Belle - Strange but Special #214 (1)",
+   "2_71": "Belle - Bookworm #71 (2)",
+   "2_72": "Belle - Hidden Archer #72 (2)",
+   "4_36": "Belle - Accomplished Mystic #36 (4)",
+   "4_37": "Belle - Untrained Mystic #37 (4)",
+   "5_158": "Belle - Of the Ball #158 (5)",
+   "7_126": "Belle - Mechanic Extraordinaire #126 (7)",
+   "7_159": "Belle - Apprentice Inventor #159 (7)",
+   "7_217": "Belle - Mechanic Extraordinaire #217 (7)",
+   "9_156": "Belle - Inventive Engineer #156 (9)",
+   "9_226": "Belle - Accomplished Mystic #226 (9)",
+   "9_39": "Belle - Untrained Mystic #39 (9)",
+   "9_40": "Belle - Accomplished Mystic #40 (9)",
+   "P3_37": "Belle - Apprentice Inventor #37 (P3)",
+   "P3_41": "Belle - Accomplished Mystic #41 (P3)",
+   "P4_13": "Belle - Always Reading #13 (P4)"
+  },
+  "target": "11_236"
+ },
+ "11|237|Tamatoa - Seeker of Shine": {
+  "lorcast": "crd_82807328c2514c0d8f22366b4720a583",
+  "siblings": {
+   "11_156": "Tamatoa - Seeker of Shine #156 (11)",
+   "1_159": "Tamatoa - So Shiny! #159 (1)",
+   "1_92": "Tamatoa - Drab Little Crab #92 (1)",
+   "7_162": "Tamatoa - Happy as a Clam #162 (7)",
+   "7_219": "Tamatoa - Happy as a Clam #219 (7)"
+  },
+  "target": "11_237"
+ },
+ "11|238|Angel - Experiment 624": {
+  "lorcast": "crd_fbad358f2f804554838545c738341380",
+  "siblings": {
+   "11_191": "Angel - Experiment 624 #191 (11)",
+   "11_25": "Angel - Siren Singer #25 (11)",
+   "D23_10": "Angel - Siren Singer #10 (D23)"
+  },
+  "target": "11_238"
+ },
+ "11|239|Darkwing Duck - Cool Under Pressure": {
+  "lorcast": "crd_789d5871174e4da293165a39bdfece14",
+  "siblings": {
+   "11_145": "Darkwing Duck - Drake Mallard #145 (11)",
+   "11_150": "Darkwing Duck - Dashing Gadgeteer #150 (11)",
+   "11_174": "Darkwing Duck - Crime Fighter #174 (11)",
+   "11_188": "Darkwing Duck - Darkwarrior #188 (11)",
+   "11_192": "Darkwing Duck - Cool Under Pressure #192 (11)",
+   "11_43": "Darkwing Duck - Darkwolf Dog #43 (11)",
+   "13_187": "Darkwing Duck - Shadowy Superhero #187 (13)"
+  },
+  "target": "11_239"
+ },
+ "11|241|Pocahontas - Peacekeeper": {
+  "lorcast": "crd_40a3f6d8de604ff085fa5629597780a3",
+  "siblings": {
+   "11_22": "Pocahontas - Peacekeeper #22 (11)",
+   "11_42": "Pocahontas - Following the Wind #42 (11)",
+   "11_8": "Pocahontas - Finding the Way #8 (11)",
+   "12_171": "Pocahontas - Steadfast Traveler #171 (12)",
+   "12_220": "Pocahontas - Steadfast Traveler #220 (12)",
+   "13_12": "Pocahontas - Guiding the Tribe #12 (13)",
+   "Coconut_2": "Pocahontas - \"Peacekeeper\" #2 (Coconut)",
+   "D23_11": "Pocahontas - Following the Wind #11 (D23)",
+   "P3_48": "Pocahontas - Steadfast Traveler #48 (P3)",
+   "PD1_3": "Pocahontas - Guiding the Tribe #3 (PD1)"
+  },
+  "target": "11_241"
+ },
+ "11|242|Moana - Curious Explorer": {
+  "lorcast": "crd_b73d08030c9646ab8a227158b8e453d4",
+  "siblings": {
+   "11_155": "Moana - Curious Explorer #155 (11)",
+   "1_117": "Moana - Chosen by the Ocean #117 (1)",
+   "1_14": "Moana - Of Motunui #14 (1)",
+   "3_116": "Moana - Born Leader #116 (3)",
+   "3_117": "Moana - Undeterred Voyager #117 (3)",
+   "5_18": "Moana - Determined Explorer #18 (5)",
+   "6_117": "Moana - Self-Taught Sailor #117 (6)",
+   "6_121": "Moana - Kakamora Leader #121 (6)",
+   "7_134": "Moana - Island Explorer #134 (7)",
+   "7_156": "Moana - Adventurer of Land and Sea #156 (7)",
+   "9_116": "Moana - Undeterred Voyager #116 (9)",
+   "9_20": "Moana - Of Motunui #20 (9)",
+   "Coconut_7": "Moana - \"Curious Explorer\" #7 (Coconut)",
+   "P2_26": "Moana - Adventurer of Land and Sea #26 (P2)"
+  },
+  "target": "11_242"
+ },
+ "12|15|Mr. Incredible - Taking Out the Trash": {
+  "lorcast": "crd_14376a4c7b894cff902e5022c71297c3",
+  "siblings": {
+   "12_104": "Mr. Incredible - Bob Parr #104 (12)",
+   "12_127": "Mr. Incredible - Super Strong #127 (12)",
+   "12_185": "Mr. Incredible - Taking Out the Trash #185 (12)",
+   "12_215": "Mr. Incredible - Bob Parr #215 (12)",
+   "12_234": "Mr. Incredible - Super Strong #234 (12)",
+   "12_243": "Mr. Incredible - Super Strong #243 (12)",
+   "Coconut_14": "Mr. Incredible - \"Super Strong\" #14 (Coconut)"
+  },
+  "target": "D23_15"
+ },
+ "12|223|Jessie - Lively Cowgirl": {
+  "lorcast": "crd_c0337343682c4e9e9bac90b90fb4f24a",
+  "siblings": {
+   "12_20": "Jessie - Lively Cowgirl #20 (12)"
+  },
+  "target": "12_223"
+ },
+ "12|224|Isabela Madrigal - Caring Cultivator": {
+  "lorcast": "crd_68c6733378304dca8d2adb4b1c993433",
+  "siblings": {
+   "12_153": "Isabela Madrigal - Perfectly in Control #153 (12)",
+   "12_16": "Isabela Madrigal - Such a Lovely Voice #16 (12)",
+   "12_19": "Isabela Madrigal - Caring Cultivator #19 (12)",
+   "12_207": "Isabela Madrigal - Such a Lovely Voice #207 (12)",
+   "13_3": "Isabela Madrigal - Kind Cultivator #3 (13)",
+   "4_45": "Isabela Madrigal - Golden Child #45 (4)",
+   "7_25": "Isabela Madrigal - In the Moment #25 (7)",
+   "Q3_12": "Isabela Madrigal - Made by the Vine #12 (Q3)"
+  },
+  "target": "12_224"
+ },
+ "12|226|Frozone - Super Cool": {
+  "lorcast": "crd_aa4a880f25814ec58358ea3ad771fbb3",
+  "siblings": {
+   "12_46": "Frozone - Super Slick #46 (12)",
+   "12_59": "Frozone - Super Cool #59 (12)"
+  },
+  "target": "12_226"
+ },
+ "12|227|Luisa Madrigal - Confident Climber": {
+  "lorcast": "crd_ea1ebbf0332f4cb78f6b7a6a90d826a7",
+  "siblings": {
+   "12_151": "Luisa Madrigal - No Pressure #151 (12)",
+   "12_60": "Luisa Madrigal - Confident Climber #60 (12)",
+   "12_62": "Luisa Madrigal - Pushing Through #62 (12)",
+   "4_184": "Luisa Madrigal - Rock of the Family #184 (4)",
+   "4_47": "Luisa Madrigal - Magically Strong One #47 (4)",
+   "5_45": "Luisa Madrigal - Entertaining Muscle #45 (5)",
+   "9_58": "Luisa Madrigal - Magically Strong One #58 (9)"
+  },
+  "target": "12_227"
+ },
+ "12|229|Alien - True Believer": {
+  "lorcast": "crd_c671f23fc8e74ee3a7925ad650577008",
+  "siblings": {
+   "12_83": "Alien - True Believer #83 (12)"
+  },
+  "target": "12_229"
+ },
+ "12|230|Milo Thatch - Getting His Hands Dirty": {
+  "lorcast": "crd_2ec97929d9ee45578f91dea1a62048b8",
+  "siblings": {
+   "12_108": "Milo Thatch - Courageous Explorer #108 (12)",
+   "12_82": "Milo Thatch - Getting His Hands Dirty #82 (12)",
+   "3_115": "Milo Thatch - Spirited Scholar #115 (3)",
+   "3_79": "Milo Thatch - Clever Cartographer #79 (3)",
+   "3_80": "Milo Thatch - King of Atlantis #80 (3)",
+   "7_145": "Milo Thatch - Undaunted Scholar #145 (7)"
+  },
+  "target": "12_230"
+ },
+ "12|232|Jack-Jack Parr - Incredible Potential": {
+  "lorcast": "crd_519eea38258c49ca9b1eab9981d74544",
+  "siblings": {
+   "12_121": "Jack-Jack Parr - Incredible Potential #121 (12)"
+  },
+  "target": "12_232"
+ },
+ "12|233|The Leviathan - Guardian of Atlantis": {
+  "lorcast": "crd_acf86cd5ee4e434fac91134e9ecf07c5",
+  "siblings": {
+   "12_125": "The Leviathan - Guardian of Atlantis #125 (12)"
+  },
+  "target": "12_233"
+ },
+ "12|234|Mr. Incredible - Super Strong": {
+  "lorcast": "crd_549170e882a24974be95e3cbaf53f34e",
+  "siblings": {
+   "12_104": "Mr. Incredible - Bob Parr #104 (12)",
+   "12_127": "Mr. Incredible - Super Strong #127 (12)",
+   "12_185": "Mr. Incredible - Taking Out the Trash #185 (12)",
+   "12_215": "Mr. Incredible - Bob Parr #215 (12)",
+   "12_243": "Mr. Incredible - Super Strong #243 (12)",
+   "Coconut_14": "Mr. Incredible - \"Super Strong\" #14 (Coconut)",
+   "D23_15": "Mr. Incredible - Taking Out the Trash #15 (D23)"
+  },
+  "target": "12_234"
+ },
+ "12|235|Zipper - Big Helper": {
+  "lorcast": "crd_d515c85e0daa4cfd8c3a84154d328cd4",
+  "siblings": {
+   "12_148": "Zipper - Tiny Helper #148 (12)",
+   "12_150": "Zipper - Big Helper #150 (12)",
+   "6_141": "Zipper - Astute Decoy #141 (6)",
+   "8_192": "Zipper - Flying Ranger #192 (8)",
+   "P3_50": "Zipper - Tiny Helper #50 (P3)"
+  },
+  "target": "12_235"
+ },
+ "12|236|Kida - Crystal Scion": {
+  "lorcast": "crd_8197b190acad44c7a28b50a83fb573f1",
+  "siblings": {
+   "12_144": "Kida - Guardian of the Path #144 (12)",
+   "12_157": "Kida - Discovering the Unknown #157 (12)",
+   "12_160": "Kida - Crystal Scion #160 (12)",
+   "12_217": "Kida - Guardian of the Path #217 (12)",
+   "3_177": "Kida - Royal Warrior #177 (3)",
+   "3_206": "Kida - Protector of Atlantis #206 (3)",
+   "3_6": "Kida - Atlantean #6 (3)",
+   "3_7": "Kida - Protector of Atlantis #7 (3)",
+   "7_164": "Kida - Creative Thinker #164 (7)"
+  },
+  "target": "12_236"
+ },
+ "12|238|Syndrome - Out for Revenge": {
+  "lorcast": "crd_4ca85bb2c2274683bb7f2015997479c5",
+  "siblings": {
+   "12_143": "Syndrome - Evil Inventor #143 (12)",
+   "12_172": "Syndrome - Out for Revenge #172 (12)"
+  },
+  "target": "12_238"
+ },
+ "12|239|Mrs. Incredible - Determined Rescuer": {
+  "lorcast": "crd_fcfb9ad84f3a4c2db462a9ec4d3a63d1",
+  "siblings": {
+   "12_179": "Mrs. Incredible - Helen Parr #179 (12)",
+   "12_195": "Mrs. Incredible - Determined Rescuer #195 (12)",
+   "12_49": "Mrs. Incredible - Super Stretchy #49 (12)",
+   "13_213": "Mrs. Incredible - Created by the Vine #213 (13)",
+   "13_51": "Mrs. Incredible - Created by the Vine #51 (13)"
+  },
+  "target": "12_239"
+ },
+ "12|241|Buzz Lightyear - Jungle Ranger": {
+  "lorcast": "crd_0b928f0cd5d2473482e07a609205c26b",
+  "siblings": {
+   "12_211": "Buzz Lightyear - Space Ranger #211 (12)",
+   "12_76": "Buzz Lightyear - Space Ranger #76 (12)",
+   "12_85": "Buzz Lightyear - On the Way #85 (12)",
+   "12_91": "Buzz Lightyear - Jungle Ranger #91 (12)",
+   "13_76": "Buzz Lightyear - Grounded #76 (13)",
+   "13_77": "Buzz Lightyear - Providing Cover #77 (13)",
+   "P3_57": "Buzz Lightyear - Space Ranger #57 (P3)",
+   "PD1_5": "Buzz Lightyear - Providing Cover #5 (PD1)"
+  },
+  "target": "12_241"
+ },
+ "12|242|Merida - Formidable Archer": {
+  "lorcast": "crd_4811e7317e3149db966bab69151147cc",
+  "siblings": {
+   "12_191": "Merida - Formidable Archer #191 (12)",
+   "12_213": "Merida - Gifted Archer #213 (12)",
+   "12_69": "Merida - Defiant Daughter #69 (12)",
+   "12_89": "Merida - Gifted Archer #89 (12)",
+   "13_231": "Merida - Wisp Conjurer #231 (13)",
+   "13_50": "Merida - Wisp Conjurer #50 (13)"
+  },
+  "target": "12_242"
+ },
+ "12|9|Woody - Leader of the Toys": {
+  "lorcast": "crd_45b622335cca43a6af2a902987571db8",
+  "siblings": {
+   "12_15": "Woody - Jungle Guide #15 (12)",
+   "12_205": "Woody - Waiting for a Friend #205 (12)",
+   "12_21": "Woody - Leader of the Toys #21 (12)",
+   "12_3": "Woody - Waiting for a Friend #3 (12)",
+   "13_1": "Woody - Helping a Friend #1 (13)",
+   "13_13": "Woody - Town Sheriff #13 (13)",
+   "P3_53": "Woody - Jungle Guide #53 (P3)",
+   "P3_54": "Woody - Jungle Guide #54 (P3)"
+  },
+  "target": "D23_9"
+ },
+ "13|12|Mushu - Stealthy Dragon": {
+  "lorcast": "crd_7422061cabf943a19d4d197fa055609e",
+  "siblings": {
+   "10_46": "Mushu - Braggin' Dragon #46 (10)",
+   "11_212": "Mushu - Sneaky Dragon #212 (11)",
+   "11_82": "Mushu - Sneaky Dragon #82 (11)",
+   "13_97": "Mushu - Stealthy Dragon #97 (13)",
+   "7_137": "Mushu - Majestic Dragon #137 (7)",
+   "8_130": "Mushu - Fast-Talking Dragon #130 (8)",
+   "8_142": "Mushu - Your Worst Nightmare #142 (8)",
+   "8_218": "Mushu - Your Worst Nightmare #218 (8)"
+  },
+  "target": "D23_12"
+ },
+ "13|226|Mike Wazowski - Heroic Climber": {
+  "lorcast": "crd_c754c6ca0ba242e593252c4e8690258a",
+  "siblings": {
+   "13_18": "Mike Wazowski - Heroic Climber #18 (13)",
+   "13_21": "Mike Wazowski - Well-Rounded Entertainer #21 (13)"
+  },
+  "target": "13_226"
+ },
+ "13|227|Pocahontas & Meeko - Adventurous Friends": {
+  "lorcast": "crd_1337332b5317428c95c1129cf645924f",
+  "siblings": {
+   "13_27": "Pocahontas & Meeko - Adventurous Friends #27 (13)"
+  },
+  "target": "13_227"
+ },
+ "13|228|Woody & Buzz Lightyear - Best Buddies": {
+  "lorcast": "crd_862f035f533244a8a59a469e5c0cae9c",
+  "siblings": {
+   "13_28": "Woody & Buzz Lightyear - Best Buddies #28 (13)",
+   "Coconut_19": "Woody & Buzz Lightyear - \"Best Buddies\" #19 (Coconut)"
+  },
+  "target": "13_228"
+ },
+ "13|229|Sulley & Boo - Scare Buddies": {
+  "lorcast": "crd_fd8a29d02aba433bbd71f62e65fec165",
+  "siblings": {
+   "13_29": "Sulley & Boo - Scare Buddies #29 (13)"
+  },
+  "target": "13_229"
+ },
+ "13|230|The Madrigal Family - Every Generation": {
+  "lorcast": "crd_4d34e657d04645639e87b906f70931ce",
+  "siblings": {
+   "13_30": "The Madrigal Family - Every Generation #30 (13)",
+   "Coconut_20": "The Madrigal Family - \"Every Generation\" #20 (Coconut)"
+  },
+  "target": "13_230"
+ },
+ "13|231|Merida - Wisp Conjurer": {
+  "lorcast": "crd_19d100267c654ec9af67ccb264c3bcbe",
+  "siblings": {
+   "12_191": "Merida - Formidable Archer #191 (12)",
+   "12_213": "Merida - Gifted Archer #213 (12)",
+   "12_242": "Merida - Formidable Archer #242 (12)",
+   "12_69": "Merida - Defiant Daughter #69 (12)",
+   "12_89": "Merida - Gifted Archer #89 (12)",
+   "13_50": "Merida - Wisp Conjurer #50 (13)"
+  },
+  "target": "13_231"
+ },
+ "13|232|Aladdin & Genie - Mischievous Pals": {
+  "lorcast": "crd_c75dbaef208b40e99c804cce84f6d116",
+  "siblings": {
+   "13_59": "Aladdin & Genie - Mischievous Pals #59 (13)",
+   "Coconut_21": "Aladdin & Genie - \"Mischievous Pals\" #21 (Coconut)"
+  },
+  "target": "13_232"
+ },
+ "13|233|Peter Pan & Tinker Bell - Fast Friends": {
+  "lorcast": "crd_c53298466f7e478ea0b117f26bf7c1d9",
+  "siblings": {
+   "13_60": "Peter Pan & Tinker Bell - Fast Friends #60 (13)",
+   "Coconut_22": "Peter Pan & Tinker Bell - \"Fast Friends\" #22 (Coconut)"
+  },
+  "target": "13_233"
+ },
+ "13|234|Winnie the Pooh & Piglet - Hunny Mages": {
+  "lorcast": "crd_0e2c9423df7b4642914deccabf922ff5",
+  "siblings": {
+   "13_62": "Winnie the Pooh & Piglet - Hunny Mages #62 (13)"
+  },
+  "target": "13_234"
+ },
+ "13|235|Maleficent & Diablo - Evil Incarnate": {
+  "lorcast": "crd_db9e9bd72a5c4aca98bc66a4a9b15499",
+  "siblings": {
+   "13_63": "Maleficent & Diablo - Evil Incarnate #63 (13)"
+  },
+  "target": "13_235"
+ },
+ "13|236|Tod & Copper - Best of Friends": {
+  "lorcast": "crd_bb6ff43fd2d1421c90d098071c815950",
+  "siblings": {
+   "13_94": "Tod & Copper - Best of Friends #94 (13)"
+  },
+  "target": "13_236"
+ },
+ "13|237|Carl Fredricksen & Russell - Intrepid Explorers": {
+  "lorcast": "crd_3b3d4d77c6144c049916b45c2ec3ae0c",
+  "siblings": {
+   "13_98": "Carl Fredricksen & Russell - Intrepid Explorers #98 (13)"
+  },
+  "target": "13_237"
+ },
+ "13|238|Mickey Mouse & Minnie Mouse - Adventuring Duo": {
+  "lorcast": "crd_9da69a8f49044384b91e145fdb0a4846",
+  "siblings": {
+   "13_99": "Mickey Mouse & Minnie Mouse - Adventuring Duo #99 (13)"
+  },
+  "target": "13_238"
+ },
+ "13|239|Rapunzel & Flynn Rider - Unlikely Pair": {
+  "lorcast": "crd_c9705013eab04705818153d8e3419f5b",
+  "siblings": {
+   "13_100": "Rapunzel & Flynn Rider - Unlikely Pair #100 (13)"
+  },
+  "target": "13_239"
+ },
+ "13|240|Meilin Lee - Popular Red Panda": {
+  "lorcast": "crd_bf8641478666476d982b2ce013982386",
+  "siblings": {
+   "13_125": "Meilin Lee - Popular Red Panda #125 (13)",
+   "13_16": "Meilin Lee - Losing Control #16 (13)",
+   "13_210": "Meilin Lee - Losing Control #210 (13)",
+   "13_44": "Meilin Lee - Superficially Obedient #44 (13)",
+   "13_7": "Meilin Lee - Lead Vocalist #7 (13)",
+   "14_123": "Meilin Lee - Ecstatic Fan #123 (14)",
+   "14_214": "Meilin Lee - Ecstatic Fan #214 (14)",
+   "P4_10": "Meilin Lee - Lead Vocalist #10 (P4)"
+  },
+  "target": "13_240"
+ },
+ "13|241|Dash Parr & Violet Parr - Super Siblings": {
+  "lorcast": "crd_466a0c6459a341b2a24c46147c255a4a",
+  "siblings": {
+   "13_133": "Dash Parr & Violet Parr - Super Siblings #133 (13)"
+  },
+  "target": "13_241"
+ },
+ "13|242|Darkwing Duck & Launchpad - St. Canard's Finest": {
+  "lorcast": "crd_0c08ddbf92da4ef98f0078ae86a7d17e",
+  "siblings": {
+   "13_165": "Darkwing Duck & Launchpad - St. Canard's Finest #165 (13)",
+   "Coconut_24": "Darkwing Duck & Launchpad - \"St. Canard's Finest\" #24 (Coconut)"
+  },
+  "target": "13_242"
+ },
+ "13|243|Scar - Created by the Vine": {
+  "lorcast": "crd_de37d2c3b9a94c5da693d6589ec8ddb8",
+  "siblings": {
+   "10_153": "Scar - Eerily Prepared #153 (10)",
+   "13_194": "Scar - Created by the Vine #194 (13)",
+   "1_122": "Scar - Fiery Usurper #122 (1)",
+   "1_123": "Scar - Shameless Firebrand #123 (1)",
+   "1_158": "Scar - Mastermind #158 (1)",
+   "2_125": "Scar - Vicious Cheater #125 (2)",
+   "5_109": "Scar - Betrayer #109 (5)",
+   "5_212": "Scar - Vengeful Lion #212 (5)",
+   "5_93": "Scar - Vengeful Lion #93 (5)",
+   "6_127": "Scar - Heartless Hunter #127 (6)",
+   "6_47": "Scar - Tempestuous Lion #47 (6)",
+   "9_175": "Scar - Finally King #175 (9)",
+   "9_239": "Scar - Finally King #239 (9)",
+   "Coconut_17": "Scar - \"Finally King\" #17 (Coconut)",
+   "P2_14": "Scar - Heartless Hunter #14 (P2)",
+   "P3_21": "Scar - Eerily Prepared #21 (P3)"
+  },
+  "target": "13_243"
+ },
+ "13|244|Lilo & Stitch - Fun-Loving Friends": {
+  "lorcast": "crd_dadb6d9a8ac54b6c8caad9225f07afa8",
+  "siblings": {
+   "13_31": "Lilo & Stitch - Fun-Loving Friends #31 (13)"
+  },
+  "target": "13_244"
+ },
+ "13|245|Belle & Beast - Certain as the Sun": {
+  "lorcast": "crd_063394f93893493ab04808e6d7247926",
+  "siblings": {
+   "13_132": "Belle & Beast - Certain as the Sun #132 (13)",
+   "Coconut_23": "Belle & Beast - \"Certain as the Sun\" #23 (Coconut)"
+  },
+  "target": "13_245"
+ },
+ "14|13|H\u00e9ctor Rivera - Gone to Pieces": {
+  "lorcast": "crd_5f7b5237476649afba3b201770efe75f",
+  "siblings": {
+   "14_106": "H\u00e9ctor Rivera - Worldwide Sensation #106 (14)",
+   "14_117": "H\u00e9ctor Rivera - Street Musician #117 (14)",
+   "14_121": "H\u00e9ctor Rivera - Gone to Pieces #121 (14)",
+   "14_215": "H\u00e9ctor Rivera - Street Musician #215 (14)",
+   "14_232": "H\u00e9ctor Rivera - Worldwide Sensation #232 (14)"
+  },
+  "target": "D23_13"
+ },
+ "14|223|Aurora - Delightful Musician": {
+  "lorcast": "crd_005aa953b56d427ebc078976dde6cb49",
+  "siblings": {
+   "14_19": "Aurora - Delightful Musician #19 (14)",
+   "1_138": "Aurora - Briar Rose #138 (1)",
+   "1_139": "Aurora - Dreaming Guardian #139 (1)",
+   "1_140": "Aurora - Regal Princess #140 (1)",
+   "1_213": "Aurora - Dreaming Guardian #213 (1)",
+   "4_140": "Aurora - Lore Guardian #140 (4)",
+   "4_141": "Aurora - Tranquil Princess #141 (4)",
+   "7_14": "Aurora - Waking Beauty #14 (7)",
+   "7_205": "Aurora - Waking Beauty #205 (7)",
+   "9_153": "Aurora - Dreaming Guardian #153 (9)",
+   "9_154": "Aurora - Tranquil Princess #154 (9)",
+   "9_161": "Aurora - Regal Princess #161 (9)",
+   "9_206": "Aurora - Holding Court #206 (9)",
+   "9_6": "Aurora - Holding Court #6 (9)"
+  },
+  "target": "14_223"
+ },
+ "14|224|Miguel Rivera - Street Musician": {
+  "lorcast": "crd_2bedf469328740d9b6fe36a9842a548e",
+  "siblings": {
+   "14_10": "Miguel Rivera - Promising Musician #10 (14)",
+   "14_21": "Miguel Rivera - Street Musician #21 (14)",
+   "14_26": "Miguel Rivera - Accomplished Musician #26 (14)"
+  },
+  "target": "14_224"
+ },
+ "14|226|Rapunzel - Outgoing Artist": {
+  "lorcast": "crd_802b1db2bf2348139101864a026b3ea0",
+  "siblings": {
+   "10_143": "Rapunzel - Creative Captor #143 (10)",
+   "10_3": "Rapunzel - Ready for Adventure #3 (10)",
+   "11_171": "Rapunzel - Ethereal Protector #171 (11)",
+   "11_222": "Rapunzel - Ethereal Protector #222 (11)",
+   "13_80": "Rapunzel - Tower Defender #80 (13)",
+   "13_95": "Rapunzel - Escaping the Tower #95 (13)",
+   "14_55": "Rapunzel - Outgoing Artist #55 (14)",
+   "1_121": "Rapunzel - Letting Down Her Hair #121 (1)",
+   "1_18": "Rapunzel - Gifted with Healing #18 (1)",
+   "2_19": "Rapunzel - Gifted Artist #19 (2)",
+   "2_20": "Rapunzel - Sunshine #20 (2)",
+   "4_153": "Rapunzel - Appreciative Artist #153 (4)",
+   "8_101": "Rapunzel - High Climber #101 (8)",
+   "8_214": "Rapunzel - High Climber #214 (8)",
+   "9_124": "Rapunzel - Letting Down Her Hair #124 (9)",
+   "9_8": "Rapunzel - Sunshine #8 (9)",
+   "DIS_1": "Rapunzel - Appreciative Artist #1 (DIS)",
+   "P1_31": "Rapunzel - Gifted Artist #31 (P1)",
+   "P4_15": "Rapunzel - Escaping the Tower #15 (P4)",
+   "P4_16": "Rapunzel - Escaping the Tower #16 (P4)",
+   "PD1_2": "Rapunzel - Ethereal Protector #2 (PD1)",
+   "Q3_17": "Rapunzel - Made by the Vine #17 (Q3)",
+   "Q3_2": "Rapunzel - Rescued from the Darkness #2 (Q3)",
+   "cp_43": "Rapunzel - Gifted with Healing #43 (cp)"
+  },
+  "target": "14_226"
+ },
+ "14|227|Merlin - Profoundly Curious": {
+  "lorcast": "crd_3294cebbb80541f58144d7df96fd351c",
+  "siblings": {
+   "10_209": "Merlin - Completing His Research #209 (10)",
+   "10_58": "Merlin - Completing His Research #58 (10)",
+   "13_146": "Merlin - Envisioning the Future #146 (13)",
+   "14_39": "Merlin - Bauble Expert #39 (14)",
+   "14_52": "Merlin - Ink Drop Tinkerer #52 (14)",
+   "14_57": "Merlin - Profoundly Curious #57 (14)",
+   "1_153": "Merlin - Self-Appointed Mentor #153 (1)",
+   "2_50": "Merlin - Crab #50 (2)",
+   "2_51": "Merlin - Goat #51 (2)",
+   "2_52": "Merlin - Rabbit #52 (2)",
+   "2_53": "Merlin - Shapeshifter #53 (2)",
+   "2_54": "Merlin - Squirrel #54 (2)",
+   "5_142": "Merlin - Back from Bermuda #142 (5)",
+   "5_159": "Merlin - Intellectual Visionary #159 (5)",
+   "5_38": "Merlin - Turtle #38 (5)",
+   "7_67": "Merlin - Clever Clairvoyant #67 (7)",
+   "PD1_10": "Merlin - Ink Drop Tinkerer #10 (PD1)",
+   "PD1_7": "Merlin - Envisioning the Future #7 (PD1)"
+  },
+  "target": "14_227"
+ },
+ "14|229|Max Goof - Karaoke Star": {
+  "lorcast": "crd_e670fb95f1b24acf82e4adbfbf8803d4",
+  "siblings": {
+   "14_3": "Max Goof - Music Lover #3 (14)",
+   "14_89": "Max Goof - Karaoke Star #89 (14)",
+   "9_112": "Max Goof - Rockin' Teen #112 (9)",
+   "9_214": "Max Goof - Rockin' Teen #214 (9)",
+   "9_230": "Max Goof - Chart Topper #230 (9)",
+   "9_75": "Max Goof - Rebellious Teen #75 (9)",
+   "9_77": "Max Goof - Chart Topper #77 (9)"
+  },
+  "target": "14_229"
+ },
+ "14|230|Belle - Exceptional Writer": {
+  "lorcast": "crd_df6bdad57f7747a1a41b27b296ba8465",
+  "siblings": {
+   "11_158": "Belle - Snowfield Strategist #158 (11)",
+   "11_236": "Belle - Snowfield Strategist #236 (11)",
+   "13_148": "Belle - Always Reading #148 (13)",
+   "14_212": "Belle - Reflective Writer #212 (14)",
+   "14_75": "Belle - Reflective Writer #75 (14)",
+   "14_90": "Belle - Exceptional Writer #90 (14)",
+   "1_141": "Belle - Inventive Engineer #141 (1)",
+   "1_142": "Belle - Strange but Special #142 (1)",
+   "1_214": "Belle - Strange but Special #214 (1)",
+   "2_71": "Belle - Bookworm #71 (2)",
+   "2_72": "Belle - Hidden Archer #72 (2)",
+   "4_36": "Belle - Accomplished Mystic #36 (4)",
+   "4_37": "Belle - Untrained Mystic #37 (4)",
+   "5_158": "Belle - Of the Ball #158 (5)",
+   "7_126": "Belle - Mechanic Extraordinaire #126 (7)",
+   "7_159": "Belle - Apprentice Inventor #159 (7)",
+   "7_217": "Belle - Mechanic Extraordinaire #217 (7)",
+   "9_156": "Belle - Inventive Engineer #156 (9)",
+   "9_226": "Belle - Accomplished Mystic #226 (9)",
+   "9_39": "Belle - Untrained Mystic #39 (9)",
+   "9_40": "Belle - Accomplished Mystic #40 (9)",
+   "P3_37": "Belle - Apprentice Inventor #37 (P3)",
+   "P3_41": "Belle - Accomplished Mystic #41 (P3)",
+   "P4_13": "Belle - Always Reading #13 (P4)"
+  },
+  "target": "14_230"
+ },
+ "14|231|Shere Khan - Ruthless Entrepreneur": {
+  "lorcast": "crd_c3b69901370e4e5f9079d27b1ee7b63a",
+  "siblings": {
+   "10_108": "Shere Khan - Keen-Eyed Hunter #108 (10)",
+   "10_128": "Shere Khan - Fierce and Furious #128 (10)",
+   "10_88": "Shere Khan - Fearsome Tiger #88 (10)",
+   "14_195": "Shere Khan - Khan Industries CEO #195 (14)",
+   "14_81": "Shere Khan - Opportunistic Tycoon #81 (14)",
+   "14_83": "Shere Khan - Ruthless Entrepreneur #83 (14)",
+   "2_126": "Shere Khan - Menacing Predator #126 (2)",
+   "2_212": "Shere Khan - Menacing Predator #212 (2)",
+   "7_92": "Shere Khan - Infamous Tiger #92 (7)",
+   "9_104": "Shere Khan - Menacing Predator #104 (9)"
+  },
+  "target": "14_231"
+ },
+ "14|232|H\u00e9ctor Rivera - Worldwide Sensation": {
+  "lorcast": "crd_81f573e7c1b646e4ae081ac2095df530",
+  "siblings": {
+   "14_106": "H\u00e9ctor Rivera - Worldwide Sensation #106 (14)",
+   "14_117": "H\u00e9ctor Rivera - Street Musician #117 (14)",
+   "14_121": "H\u00e9ctor Rivera - Gone to Pieces #121 (14)",
+   "14_215": "H\u00e9ctor Rivera - Street Musician #215 (14)",
+   "D23_13": "H\u00e9ctor Rivera - Gone to Pieces #13 (D23)"
+  },
+  "target": "14_232"
+ },
+ "14|233|Pepita - Imelda's Right Hand": {
+  "lorcast": "crd_6b4ef4ea25514d26b564bdcfbd4b53ee",
+  "siblings": {
+   "14_109": "Pepita - Sweet Kitty #109 (14)",
+   "14_119": "Pepita - Imelda's Right Hand #119 (14)",
+   "14_40": "Pepita - Watchful Alebrije #40 (14)"
+  },
+  "target": "14_233"
+ },
+ "14|234|Mulan - Martial Arts Master": {
+  "lorcast": "crd_b8b6cab2a6ff45d987bbe6d2389547a4",
+  "siblings": {
+   "10_126": "Mulan - Standing Her Ground #126 (10)",
+   "10_215": "Mulan - Standing Her Ground #215 (10)",
+   "11_108": "Mulan - Ready for Battle #108 (11)",
+   "11_229": "Mulan - Resourceful Recruit #229 (11)",
+   "11_69": "Mulan - Resourceful Recruit #69 (11)",
+   "13_192": "Mulan - Created by the Vine #192 (13)",
+   "13_224": "Mulan - Created by the Vine #224 (13)",
+   "14_127": "Mulan - Martial Arts Master #127 (14)",
+   "1_118": "Mulan - Imperial Soldier #118 (1)",
+   "2_117": "Mulan - Soldier in Training #117 (2)",
+   "2_15": "Mulan - Free Spirit #15 (2)",
+   "2_16": "Mulan - Reflecting #16 (2)",
+   "4_114": "Mulan - Elite Archer #114 (4)",
+   "4_115": "Mulan - Enemy of Entanglement #115 (4)",
+   "4_116": "Mulan - Injured Soldier #116 (4)",
+   "4_189": "Mulan - Armored Fighter #189 (4)",
+   "4_224": "Mulan - Elite Archer #224 (4)",
+   "7_141": "Mulan - Imperial General #141 (7)",
+   "7_193": "Mulan - Disguised Soldier #193 (7)",
+   "8_141": "Mulan - Charging Ahead #141 (8)",
+   "9_10": "Mulan - Free Spirit #10 (9)",
+   "9_125": "Mulan - Injured Soldier #125 (9)",
+   "9_126": "Mulan - Elite Archer #126 (9)",
+   "9_142": "Mulan - Considerate Diplomat #142 (9)",
+   "9_235": "Mulan - Considerate Diplomat #235 (9)",
+   "C2_3": "Mulan - Charging Ahead #3 (C2)",
+   "C2_7": "Mulan - Charging Ahead #7 (C2)",
+   "CC1_4": "Mulan - Elite Archer #4 (CC1)",
+   "P1_37": "Mulan - Enemy of Entanglement #37 (P1)",
+   "P3_38": "Mulan - Disguised Soldier #38 (P3)"
+  },
+  "target": "14_234"
+ },
+ "14|235|Thomas O'Malley - Savvy Vagabond": {
+  "lorcast": "crd_a08f2f0c29614d0c908f98b6468ee985",
+  "siblings": {
+   "14_152": "Thomas O'Malley - Savvy Vagabond #152 (14)",
+   "7_88": "Thomas O'Malley - Feline Charmer #88 (7)"
+  },
+  "target": "14_235"
+ },
+ "14|236|Ariel - Collector of Oddities": {
+  "lorcast": "crd_86d5ec9aed56412294093be47d5dd44e",
+  "siblings": {
+   "10_17": "Ariel - Ethereal Voice #17 (10)",
+   "10_241": "Ariel - Ethereal Voice #241 (10)",
+   "12_18": "Ariel - Curious Traveler #18 (12)",
+   "14_156": "Ariel - Collector of Oddities #156 (14)",
+   "1_1": "Ariel - On Human Legs #1 (1)",
+   "1_137": "Ariel - Whoseit Collector #137 (1)",
+   "1_2": "Ariel - Spectacular Singer #2 (1)",
+   "3_103": "Ariel - Adventurous Collector #103 (3)",
+   "4_139": "Ariel - Treasure Collector #139 (4)",
+   "4_174": "Ariel - Determined Mermaid #174 (4)",
+   "4_175": "Ariel - Sonic Warrior #175 (4)",
+   "4_220": "Ariel - Sonic Warrior #220 (4)",
+   "4_3": "Ariel - Singing Mermaid #3 (4)",
+   "9_107": "Ariel - Adventurous Collector #107 (9)",
+   "9_15": "Ariel - Singing Mermaid #15 (9)",
+   "9_195": "Ariel - Sonic Warrior #195 (9)",
+   "9_196": "Ariel - Determined Mermaid #196 (9)",
+   "9_232": "Ariel - Adventurous Collector #232 (9)",
+   "CC1_1": "Ariel - Spectacular Singer #1 (CC1)",
+   "Coconut_1": "Ariel - \"Spectacular Singer\" #1 (Coconut)",
+   "P3_43": "Ariel - Curious Traveler #43 (P3)"
+  },
+  "target": "14_236"
+ },
+ "14|237|Baymax - Amped Up": {
+  "lorcast": "crd_7178015b9bc0463d95ed535b9b6cfeb5",
+  "siblings": {
+   "14_140": "Baymax - Qualified Physician #140 (14)",
+   "14_158": "Baymax - Amped Up #158 (14)",
+   "14_213": "Baymax - Lab Assistant #213 (14)",
+   "14_85": "Baymax - Lab Assistant #85 (14)",
+   "6_156": "Baymax - Personal Healthcare Companion #156 (6)",
+   "6_157": "Baymax - Armored Companion #157 (6)",
+   "6_218": "Baymax - Personal Healthcare Companion #218 (6)",
+   "7_104": "Baymax - Giant Robot #104 (7)",
+   "7_175": "Baymax - Upgraded Robot #175 (7)",
+   "7_87": "Baymax - Low Battery #87 (7)",
+   "cp_9": "Baymax - Armored Companion #9 (cp)"
+  },
+  "target": "14_237"
+ },
+ "14|238|Marie - Caught in the Act": {
+  "lorcast": "crd_5408d7802a8c430b893f66ba5dac17e3",
+  "siblings": {
+   "14_187": "Marie - Caught in the Act #187 (14)",
+   "7_166": "Marie - Favored Kitten #166 (7)"
+  },
+  "target": "14_238"
+ },
+ "14|239|Tiana - Party Hostess": {
+  "lorcast": "crd_ebb681079e1b42cbb3a0281a1561a5be",
+  "siblings": {
+   "11_205": "Tiana - Warm and Happy #205 (11)",
+   "11_5": "Tiana - Warm and Happy #5 (11)",
+   "14_176": "Tiana - Restauranteur #176 (14)",
+   "14_196": "Tiana - Party Hostess #196 (14)",
+   "14_220": "Tiana - Restauranteur #220 (14)",
+   "2_196": "Tiana - Celebrating Princess #196 (2)",
+   "2_197": "Tiana - Diligent Waitress #197 (2)",
+   "2_94": "Tiana - True Princess #94 (2)",
+   "6_16": "Tiana - Restaurant Owner #16 (6)",
+   "6_206": "Tiana - Restaurant Owner #206 (6)",
+   "8_9": "Tiana - Natural Talent #9 (8)",
+   "9_179": "Tiana - Diligent Waitress #179 (9)"
+  },
+  "target": "14_239"
+ },
+ "14|240|Raya - Determined Explorer": {
+  "lorcast": "crd_6627b31f9682430a9765f027abe0922f",
+  "siblings": {
+   "14_177": "Raya - Determined Explorer #177 (14)",
+   "2_122": "Raya - Headstrong #122 (2)",
+   "2_123": "Raya - Leader of Heart #123 (2)",
+   "2_124": "Raya - Warrior of Kumandra #124 (2)",
+   "4_121": "Raya - Fierce Protector #121 (4)",
+   "4_122": "Raya - Guardian of the Dragon Gem #122 (4)",
+   "4_193": "Raya - Unstoppable Force #193 (4)",
+   "6_107": "Raya - Kumandran Rider #107 (6)",
+   "6_214": "Raya - Kumandran Rider #214 (6)",
+   "7_186": "Raya - Guidance Seeker #186 (7)",
+   "8_100": "Raya - Infiltration Expert #100 (8)",
+   "9_127": "Raya - Headstrong #127 (9)"
+  },
+  "target": "14_240"
+ },
+ "14|241|Mickey Mouse - Best in Town": {
+  "lorcast": "crd_6d3607ca39714e16869a708fb3484460",
+  "siblings": {
+   "10_160": "Mickey Mouse - Detective #160 (10)",
+   "10_23": "Mickey Mouse - Amber Champion #23 (10)",
+   "11_159": "Mickey Mouse - Bob Cratchit #159 (11)",
+   "11_219": "Mickey Mouse - Bob Cratchit #219 (11)",
+   "11_91": "Mickey Mouse - Snowboard Ace #91 (11)",
+   "12_26": "Mickey Mouse - Expedition Leader #26 (12)",
+   "12_52": "Mickey Mouse - Experienced Traveler #52 (12)",
+   "13_155": "Mickey Mouse - Inquisitive Explorer #155 (13)",
+   "14_23": "Mickey Mouse - Best in Town #23 (14)",
+   "1_115": "Mickey Mouse - Brave Little Tailor #115 (1)",
+   "1_154": "Mickey Mouse - Detective #154 (1)",
+   "1_186": "Mickey Mouse - Musketeer #186 (1)",
+   "1_210": "Mickey Mouse - Artful Rogue #210 (1)",
+   "1_88": "Mickey Mouse - Artful Rogue #88 (1)",
+   "2_13": "Mickey Mouse - Friendly Face #13 (2)",
+   "4_15": "Mickey Mouse - Leader of the Band #15 (4)",
+   "4_16": "Mickey Mouse - Musketeer Captain #16 (4)",
+   "4_187": "Mickey Mouse - Playful Sorcerer #187 (4)",
+   "4_225": "Mickey Mouse - Playful Sorcerer #225 (4)",
+   "5_112": "Mickey Mouse - Enthusiastic Dancer #112 (5)",
+   "5_176": "Mickey Mouse - Food Fight Defender #176 (5)",
+   "6_103": "Mickey Mouse - Pirate Captain #103 (6)",
+   "6_115": "Mickey Mouse - Courageous Sailor #115 (6)",
+   "6_187": "Mickey Mouse - Night Watch #187 (6)",
+   "7_200": "Mickey Mouse - Inspirational Warrior #200 (7)",
+   "7_221": "Mickey Mouse - Inspirational Warrior #221 (7)",
+   "8_199": "Mickey Mouse - Giant Mouse #199 (8)",
+   "9_111": "Mickey Mouse - Brave Little Prince #111 (9)",
+   "9_242": "Mickey Mouse - Brave Little Prince #242 (9)",
+   "Coconut_13": "Mickey Mouse - \"Brave Little Tailor\" #13 (Coconut)",
+   "D23_1": "Mickey Mouse - Brave Little Tailor #1 (D23)",
+   "D23_7": "Mickey Mouse - Playful Sorcerer #7 (D23)",
+   "P1_1": "Mickey Mouse - Brave Little Tailor #1 (P1)",
+   "P1_11": "Mickey Mouse - Musketeer #11 (P1)",
+   "P1_18": "Mickey Mouse - Friendly Face #18 (P1)",
+   "P1_34": "Mickey Mouse - Leader of the Band #34 (P1)",
+   "P1_8": "Mickey Mouse - Detective #8 (P1)",
+   "P2_18": "Mickey Mouse - Pirate Captain #18 (P2)",
+   "P3_13": "Mickey Mouse - Pirate Captain #13 (P3)",
+   "Q3_1": "Mickey Mouse - Rescued from the Entrance #1 (Q3)"
+  },
+  "target": "14_241"
+ },
+ "14|242|Cinderella - Unintentional Icon": {
+  "lorcast": "crd_53e52ad2780c40559d8ee63fe8e47192",
+  "siblings": {
+   "10_155": "Cinderella - Dream Come True #155 (10)",
+   "10_236": "Cinderella - Dream Come True #236 (10)",
+   "12_155": "Cinderella - Resourceful Traveler #155 (12)",
+   "14_138": "Cinderella - Homespun Dressmaker #138 (14)",
+   "14_157": "Cinderella - Unintentional Icon #157 (14)",
+   "1_3": "Cinderella - Gentle and Kind #3 (1)",
+   "2_176": "Cinderella - Knight in Training #176 (2)",
+   "2_177": "Cinderella - Stouthearted #177 (2)",
+   "2_205": "Cinderella - Ballroom Sensation #205 (2)",
+   "2_3": "Cinderella - Ballroom Sensation #3 (2)",
+   "4_205": "Cinderella - Melody Weaver #205 (4)",
+   "4_4": "Cinderella - Melody Weaver #4 (4)",
+   "7_15": "Cinderella - The Right One #15 (7)",
+   "9_19": "Cinderella - Gentle and Kind #19 (9)",
+   "D23_2": "Cinderella - Stouthearted #2 (D23)",
+   "P1_14": "Cinderella - Knight in Training #14 (P1)",
+   "P3_47": "Cinderella - Resourceful Traveler #47 (P3)",
+   "cp_42": "Cinderella - Stouthearted #42 (cp)"
+  },
+  "target": "14_242"
+ },
+ "15||Maleficent - Biding Her Time": {
+  "lorcast": "crd_ed5b22e519844e948a57784cdc4d5a48",
+  "siblings": {
+   "12_55": "Maleficent - Imperious Traveler #55 (12)",
+   "13_39": "Maleficent - Exultant Spellcaster #39 (13)",
+   "1_113": "Maleficent - Monstrous Dragon #113 (1)",
+   "1_150": "Maleficent - Sinister Visitor #150 (1)",
+   "1_151": "Maleficent - Uninvited #151 (1)",
+   "1_49": "Maleficent - Sorceress #49 (1)",
+   "3_209": "Maleficent - Mistress of All Evil #209 (3)",
+   "3_51": "Maleficent - Mistress of All Evil #51 (3)",
+   "5_35": "Maleficent - Formidable Queen #35 (5)",
+   "5_51": "Maleficent - Vexed Partygoer #51 (5)",
+   "5_54": "Maleficent - Vengeful Sorceress #54 (5)",
+   "9_108": "Maleficent - Monstrous Dragon #108 (9)",
+   "P1_22": "Maleficent - Uninvited #22 (P1)",
+   "P1_5": "Maleficent - Monstrous Dragon #5 (P1)",
+   "P3_4": "Maleficent - Monstrous Dragon #4 (P3)",
+   "P3_44": "Maleficent - Imperious Traveler #44 (P3)",
+   "P3_5": "Maleficent - Monstrous Dragon #5 (P3)",
+   "Q3_5": "Maleficent - Rescued from the Staircase #5 (Q3)"
+  },
+  "target": "1_48"
+ },
+ "1|1|Ariel - Spectacular Singer": {
+  "lorcast": "crd_3515b2c02dd04daa83e5f77d46738b97",
+  "siblings": {
+   "10_17": "Ariel - Ethereal Voice #17 (10)",
+   "10_241": "Ariel - Ethereal Voice #241 (10)",
+   "12_18": "Ariel - Curious Traveler #18 (12)",
+   "14_156": "Ariel - Collector of Oddities #156 (14)",
+   "14_236": "Ariel - Collector of Oddities #236 (14)",
+   "1_1": "Ariel - On Human Legs #1 (1)",
+   "1_137": "Ariel - Whoseit Collector #137 (1)",
+   "1_2": "Ariel - Spectacular Singer #2 (1)",
+   "3_103": "Ariel - Adventurous Collector #103 (3)",
+   "4_139": "Ariel - Treasure Collector #139 (4)",
+   "4_174": "Ariel - Determined Mermaid #174 (4)",
+   "4_175": "Ariel - Sonic Warrior #175 (4)",
+   "4_220": "Ariel - Sonic Warrior #220 (4)",
+   "4_3": "Ariel - Singing Mermaid #3 (4)",
+   "9_107": "Ariel - Adventurous Collector #107 (9)",
+   "9_15": "Ariel - Singing Mermaid #15 (9)",
+   "9_195": "Ariel - Sonic Warrior #195 (9)",
+   "9_196": "Ariel - Determined Mermaid #196 (9)",
+   "9_232": "Ariel - Adventurous Collector #232 (9)",
+   "Coconut_1": "Ariel - \"Spectacular Singer\" #1 (Coconut)",
+   "P3_43": "Ariel - Curious Traveler #43 (P3)"
+  },
+  "target": "CC1_1"
+ },
+ "1|1|Mickey Mouse - Brave Little Tailor": {
+  "lorcast": "crd_a9407e39c2ee47869d7a634aa46a7f04",
+  "siblings": {
+   "10_160": "Mickey Mouse - Detective #160 (10)",
+   "10_23": "Mickey Mouse - Amber Champion #23 (10)",
+   "11_159": "Mickey Mouse - Bob Cratchit #159 (11)",
+   "11_219": "Mickey Mouse - Bob Cratchit #219 (11)",
+   "11_91": "Mickey Mouse - Snowboard Ace #91 (11)",
+   "12_26": "Mickey Mouse - Expedition Leader #26 (12)",
+   "12_52": "Mickey Mouse - Experienced Traveler #52 (12)",
+   "13_155": "Mickey Mouse - Inquisitive Explorer #155 (13)",
+   "14_23": "Mickey Mouse - Best in Town #23 (14)",
+   "14_241": "Mickey Mouse - Best in Town #241 (14)",
+   "1_115": "Mickey Mouse - Brave Little Tailor #115 (1)",
+   "1_154": "Mickey Mouse - Detective #154 (1)",
+   "1_186": "Mickey Mouse - Musketeer #186 (1)",
+   "1_210": "Mickey Mouse - Artful Rogue #210 (1)",
+   "1_88": "Mickey Mouse - Artful Rogue #88 (1)",
+   "2_13": "Mickey Mouse - Friendly Face #13 (2)",
+   "4_15": "Mickey Mouse - Leader of the Band #15 (4)",
+   "4_16": "Mickey Mouse - Musketeer Captain #16 (4)",
+   "4_187": "Mickey Mouse - Playful Sorcerer #187 (4)",
+   "4_225": "Mickey Mouse - Playful Sorcerer #225 (4)",
+   "5_112": "Mickey Mouse - Enthusiastic Dancer #112 (5)",
+   "5_176": "Mickey Mouse - Food Fight Defender #176 (5)",
+   "6_103": "Mickey Mouse - Pirate Captain #103 (6)",
+   "6_115": "Mickey Mouse - Courageous Sailor #115 (6)",
+   "6_187": "Mickey Mouse - Night Watch #187 (6)",
+   "7_200": "Mickey Mouse - Inspirational Warrior #200 (7)",
+   "7_221": "Mickey Mouse - Inspirational Warrior #221 (7)",
+   "8_199": "Mickey Mouse - Giant Mouse #199 (8)",
+   "9_111": "Mickey Mouse - Brave Little Prince #111 (9)",
+   "9_242": "Mickey Mouse - Brave Little Prince #242 (9)",
+   "Coconut_13": "Mickey Mouse - \"Brave Little Tailor\" #13 (Coconut)",
+   "D23_1": "Mickey Mouse - Brave Little Tailor #1 (D23)",
+   "D23_7": "Mickey Mouse - Playful Sorcerer #7 (D23)",
+   "P1_11": "Mickey Mouse - Musketeer #11 (P1)",
+   "P1_18": "Mickey Mouse - Friendly Face #18 (P1)",
+   "P1_34": "Mickey Mouse - Leader of the Band #34 (P1)",
+   "P1_8": "Mickey Mouse - Detective #8 (P1)",
+   "P2_18": "Mickey Mouse - Pirate Captain #18 (P2)",
+   "P3_13": "Mickey Mouse - Pirate Captain #13 (P3)",
+   "Q3_1": "Mickey Mouse - Rescued from the Entrance #1 (Q3)"
+  },
+  "target": "P1_1"
+ },
+ "1|205|Hades - King of Olympus": {
+  "lorcast": "crd_a9c86e6316084d76a03b32be95977091",
+  "siblings": {
+   "10_242": "Hades - Looking for a Deal #242 (10)",
+   "10_56": "Hades - Looking for a Deal #56 (10)",
+   "13_156": "Hades - Meticulous Schemer #156 (13)",
+   "1_147": "Hades - Infernal Schemer #147 (1)",
+   "1_5": "Hades - King of Olympus #5 (1)",
+   "1_6": "Hades - Lord of the Underworld #6 (1)",
+   "3_174": "Hades - Hotheaded Ruler #174 (3)",
+   "4_145": "Hades - Meticulous Plotter #145 (4)",
+   "4_74": "Hades - Double Dealer #74 (4)",
+   "6_125": "Hades - Strong Arm #125 (6)",
+   "6_36": "Hades - Lord of the Dead #36 (6)",
+   "7_52": "Hades - Fast Talker #52 (7)",
+   "8_48": "Hades - Ruthless Tyrant #48 (8)",
+   "9_151": "Hades - Infernal Schemer #151 (9)",
+   "9_237": "Hades - Infernal Schemer #237 (9)"
+  },
+  "target": "1_205"
+ },
+ "1|206|Stitch - Carefree Surfer": {
+  "lorcast": "crd_35c968e4b25945e897940860221f9d51",
+  "siblings": {
+   "11_185": "Stitch - High Badness Level #185 (11)",
+   "11_207": "Stitch - Carefree Snowboarder #207 (11)",
+   "11_7": "Stitch - Carefree Snowboarder #7 (11)",
+   "11_70": "Stitch - Naughty Experiment #70 (11)",
+   "13_180": "Stitch - Protector of Frogs #180 (13)",
+   "1_125": "Stitch - Abomination #125 (1)",
+   "1_21": "Stitch - Carefree Surfer #21 (1)",
+   "1_22": "Stitch - New Dog #22 (1)",
+   "1_23": "Stitch - Rock Star #23 (1)",
+   "3_125": "Stitch - Little Rocket #125 (3)",
+   "3_89": "Stitch - Covert Agent #89 (3)",
+   "4_23": "Stitch - Alien Dancer #23 (4)",
+   "5_171": "Stitch - Team Underdog #171 (5)",
+   "6_26": "Stitch - Little Trickster #26 (6)",
+   "6_72": "Stitch - Alien Buccaneer #72 (6)",
+   "8_166": "Stitch - Experiment 626 #166 (8)",
+   "8_200": "Stitch - Alien Troublemaker #200 (8)",
+   "8_220": "Stitch - Experiment 626 #220 (8)",
+   "9_207": "Stitch - Alien Dancer #207 (9)",
+   "9_24": "Stitch - Carefree Surfer #24 (9)",
+   "9_3": "Stitch - Rock Star #3 (9)",
+   "9_9": "Stitch - Alien Dancer #9 (9)",
+   "Coconut_3": "Stitch - \"Rock Star\" #3 (Coconut)",
+   "DIS_3": "Stitch - Rock Star #3 (DIS)",
+   "P1_2": "Stitch - Rock Star #2 (P1)",
+   "P1_21": "Stitch - Abomination #21 (P1)",
+   "P1_30": "Stitch - Rock Star #30 (P1)",
+   "P2_43": "Stitch - Little Rocket #43 (P2)",
+   "P2_6": "Stitch - Team Underdog #6 (P2)",
+   "P2_8": "Stitch - Alien Buccaneer #8 (P2)",
+   "P3_35": "Stitch - High Badness Level #35 (P3)",
+   "P3_42": "Stitch - Carefree Snowboarder #42 (P3)"
+  },
+  "target": "1_206"
+ },
+ "1|207|Elsa - Spirit of Winter": {
+  "lorcast": "crd_cbc18e77d7ec4d50bf19650a9a559686",
+  "siblings": {
+   "10_208": "Elsa - Exploring the Unknown #208 (10)",
+   "10_45": "Elsa - Exploring the Unknown #45 (10)",
+   "11_123": "Elsa - Ice Artisan #123 (11)",
+   "11_125": "Elsa - Concerned Sister #125 (11)",
+   "11_215": "Elsa - Concerned Sister #215 (11)",
+   "11_233": "Elsa - Ice Artisan #233 (11)",
+   "1_109": "Elsa - Ice Surfer #109 (1)",
+   "1_40": "Elsa - Queen Regent #40 (1)",
+   "1_41": "Elsa - Snow Queen #41 (1)",
+   "1_42": "Elsa - Spirit of Winter #42 (1)",
+   "2_39": "Elsa - Gloves Off #39 (2)",
+   "4_42": "Elsa - Storm Chaser #42 (4)",
+   "5_48": "Elsa - The Fifth Spirit #48 (5)",
+   "7_224": "Elsa - Ice Maker #224 (7)",
+   "7_55": "Elsa - Trusted Sister #55 (7)",
+   "7_69": "Elsa - Ice Maker #69 (7)",
+   "8_60": "Elsa - Fierce Protector #60 (8)",
+   "9_210": "Elsa - Snow Queen #210 (9)",
+   "9_43": "Elsa - Spirit of Winter #43 (9)",
+   "9_48": "Elsa - Gloves Off #48 (9)",
+   "9_53": "Elsa - Snow Queen #53 (9)",
+   "C2_2": "Elsa - Ice Maker #2 (C2)",
+   "C2_6": "Elsa - Ice Maker #6 (C2)",
+   "CC1_2": "Elsa - Trusted Sister #2 (CC1)",
+   "P1_19": "Elsa - Gloves Off #19 (P1)",
+   "P1_3": "Elsa - Snow Queen #3 (P1)",
+   "P2_38": "Elsa - Snow Queen #38 (P2)",
+   "P3_22": "Elsa - Exploring the Unknown #22 (P3)",
+   "P3_6": "Elsa - The Fifth Spirit #6 (P3)"
+  },
+  "target": "1_207"
+ },
+ "1|208|Mickey Mouse - Wayward Sorcerer": {
+  "lorcast": "crd_5739e1f6076840cd901a1bc283ca6e96",
+  "siblings": {
+   "10_160": "Mickey Mouse - Detective #160 (10)",
+   "10_23": "Mickey Mouse - Amber Champion #23 (10)",
+   "11_159": "Mickey Mouse - Bob Cratchit #159 (11)",
+   "11_219": "Mickey Mouse - Bob Cratchit #219 (11)",
+   "12_26": "Mickey Mouse - Expedition Leader #26 (12)",
+   "12_52": "Mickey Mouse - Experienced Traveler #52 (12)",
+   "13_155": "Mickey Mouse - Inquisitive Explorer #155 (13)",
+   "14_23": "Mickey Mouse - Best in Town #23 (14)",
+   "14_241": "Mickey Mouse - Best in Town #241 (14)",
+   "1_115": "Mickey Mouse - Brave Little Tailor #115 (1)",
+   "1_154": "Mickey Mouse - Detective #154 (1)",
+   "1_186": "Mickey Mouse - Musketeer #186 (1)",
+   "1_210": "Mickey Mouse - Artful Rogue #210 (1)",
+   "1_88": "Mickey Mouse - Artful Rogue #88 (1)",
+   "2_13": "Mickey Mouse - Friendly Face #13 (2)",
+   "4_15": "Mickey Mouse - Leader of the Band #15 (4)",
+   "4_16": "Mickey Mouse - Musketeer Captain #16 (4)",
+   "4_187": "Mickey Mouse - Playful Sorcerer #187 (4)",
+   "4_225": "Mickey Mouse - Playful Sorcerer #225 (4)",
+   "5_112": "Mickey Mouse - Enthusiastic Dancer #112 (5)",
+   "5_176": "Mickey Mouse - Food Fight Defender #176 (5)",
+   "6_103": "Mickey Mouse - Pirate Captain #103 (6)",
+   "6_115": "Mickey Mouse - Courageous Sailor #115 (6)",
+   "6_187": "Mickey Mouse - Night Watch #187 (6)",
+   "7_200": "Mickey Mouse - Inspirational Warrior #200 (7)",
+   "7_221": "Mickey Mouse - Inspirational Warrior #221 (7)",
+   "8_199": "Mickey Mouse - Giant Mouse #199 (8)",
+   "9_111": "Mickey Mouse - Brave Little Prince #111 (9)",
+   "9_242": "Mickey Mouse - Brave Little Prince #242 (9)",
+   "Coconut_13": "Mickey Mouse - \"Brave Little Tailor\" #13 (Coconut)",
+   "D23_1": "Mickey Mouse - Brave Little Tailor #1 (D23)",
+   "D23_7": "Mickey Mouse - Playful Sorcerer #7 (D23)",
+   "P1_1": "Mickey Mouse - Brave Little Tailor #1 (P1)",
+   "P1_11": "Mickey Mouse - Musketeer #11 (P1)",
+   "P1_18": "Mickey Mouse - Friendly Face #18 (P1)",
+   "P1_34": "Mickey Mouse - Leader of the Band #34 (P1)",
+   "P1_8": "Mickey Mouse - Detective #8 (P1)",
+   "P2_18": "Mickey Mouse - Pirate Captain #18 (P2)",
+   "P3_13": "Mickey Mouse - Pirate Captain #13 (P3)",
+   "Q3_1": "Mickey Mouse - Rescued from the Entrance #1 (Q3)"
+  },
+  "target": "1_208"
+ },
+ "1|209|Genie - On the Job": {
+  "lorcast": "crd_ae7e91462bfc4861bbf97e99ed53a1c1",
+  "siblings": {
+   "10_146": "Genie - Investigative Mind #146 (10)",
+   "11_210": "Genie - Magical Researcher #210 (11)",
+   "11_49": "Genie - Magical Researcher #49 (11)",
+   "13_45": "Genie - Hard to Grasp #45 (13)",
+   "1_75": "Genie - On the Job #75 (1)",
+   "1_76": "Genie - Powers Unleashed #76 (1)",
+   "1_77": "Genie - The Ever Impressive #77 (1)",
+   "3_141": "Genie - Cramped in the Lamp #141 (3)",
+   "3_38": "Genie - Supportive Friend #38 (3)",
+   "5_49": "Genie - Main Attraction #49 (5)",
+   "6_38": "Genie - Excited Shipbuilder #38 (6)",
+   "6_53": "Genie - Wish Fulfilled #53 (6)",
+   "6_61": "Genie - Wonderful Trickster #61 (6)",
+   "8_189": "Genie - Satisfied Dragon #189 (8)",
+   "9_229": "Genie - Of the Lamp #229 (9)",
+   "9_54": "Genie - Supportive Friend #54 (9)",
+   "9_76": "Genie - Of the Lamp #76 (9)",
+   "P1_20": "Genie - Powers Unleashed #20 (P1)"
+  },
+  "target": "1_209"
+ },
+ "1|210|Mickey Mouse - Artful Rogue": {
+  "lorcast": "crd_1a8604b7ba6c45e2bc8b32b0a70d08b5",
+  "siblings": {
+   "10_160": "Mickey Mouse - Detective #160 (10)",
+   "10_23": "Mickey Mouse - Amber Champion #23 (10)",
+   "11_159": "Mickey Mouse - Bob Cratchit #159 (11)",
+   "11_219": "Mickey Mouse - Bob Cratchit #219 (11)",
+   "11_91": "Mickey Mouse - Snowboard Ace #91 (11)",
+   "12_26": "Mickey Mouse - Expedition Leader #26 (12)",
+   "12_52": "Mickey Mouse - Experienced Traveler #52 (12)",
+   "13_155": "Mickey Mouse - Inquisitive Explorer #155 (13)",
+   "14_23": "Mickey Mouse - Best in Town #23 (14)",
+   "14_241": "Mickey Mouse - Best in Town #241 (14)",
+   "1_115": "Mickey Mouse - Brave Little Tailor #115 (1)",
+   "1_154": "Mickey Mouse - Detective #154 (1)",
+   "1_186": "Mickey Mouse - Musketeer #186 (1)",
+   "1_88": "Mickey Mouse - Artful Rogue #88 (1)",
+   "2_13": "Mickey Mouse - Friendly Face #13 (2)",
+   "4_15": "Mickey Mouse - Leader of the Band #15 (4)",
+   "4_16": "Mickey Mouse - Musketeer Captain #16 (4)",
+   "4_187": "Mickey Mouse - Playful Sorcerer #187 (4)",
+   "4_225": "Mickey Mouse - Playful Sorcerer #225 (4)",
+   "5_112": "Mickey Mouse - Enthusiastic Dancer #112 (5)",
+   "5_176": "Mickey Mouse - Food Fight Defender #176 (5)",
+   "6_103": "Mickey Mouse - Pirate Captain #103 (6)",
+   "6_115": "Mickey Mouse - Courageous Sailor #115 (6)",
+   "6_187": "Mickey Mouse - Night Watch #187 (6)",
+   "7_200": "Mickey Mouse - Inspirational Warrior #200 (7)",
+   "7_221": "Mickey Mouse - Inspirational Warrior #221 (7)",
+   "8_199": "Mickey Mouse - Giant Mouse #199 (8)",
+   "9_111": "Mickey Mouse - Brave Little Prince #111 (9)",
+   "9_242": "Mickey Mouse - Brave Little Prince #242 (9)",
+   "Coconut_13": "Mickey Mouse - \"Brave Little Tailor\" #13 (Coconut)",
+   "D23_1": "Mickey Mouse - Brave Little Tailor #1 (D23)",
+   "D23_7": "Mickey Mouse - Playful Sorcerer #7 (D23)",
+   "P1_1": "Mickey Mouse - Brave Little Tailor #1 (P1)",
+   "P1_11": "Mickey Mouse - Musketeer #11 (P1)",
+   "P1_18": "Mickey Mouse - Friendly Face #18 (P1)",
+   "P1_34": "Mickey Mouse - Leader of the Band #34 (P1)",
+   "P1_8": "Mickey Mouse - Detective #8 (P1)",
+   "P2_18": "Mickey Mouse - Pirate Captain #18 (P2)",
+   "P3_13": "Mickey Mouse - Pirate Captain #13 (P3)",
+   "Q3_1": "Mickey Mouse - Rescued from the Entrance #1 (Q3)"
+  },
+  "target": "1_210"
+ },
+ "1|211|Aladdin - Heroic Outlaw": {
+  "lorcast": "crd_7c621010e3e6471d9916eee4bcd0b11d",
+  "siblings": {
+   "10_123": "Aladdin - Barreling Through #123 (10)",
+   "10_216": "Aladdin - Barreling Through #216 (10)",
+   "11_211": "Aladdin - On the Edge of Adventure #211 (11)",
+   "11_81": "Aladdin - On the Edge of Adventure #81 (11)",
+   "13_177": "Aladdin - Created by the Vine #177 (13)",
+   "13_85": "Aladdin - Doing His Part #85 (13)",
+   "1_104": "Aladdin - Heroic Outlaw #104 (1)",
+   "1_105": "Aladdin - Street Rat #105 (1)",
+   "1_171": "Aladdin - Cornered Swordsman #171 (1)",
+   "1_69": "Aladdin - Prince Ali #69 (1)",
+   "4_171": "Aladdin - Brave Rescuer #171 (4)",
+   "4_172": "Aladdin - Resolute Swordsman #172 (4)",
+   "6_112": "Aladdin - Fearless Navigator #112 (6)",
+   "6_119": "Aladdin - Intrepid Commander #119 (6)",
+   "7_197": "Aladdin - Research Assistant #197 (7)",
+   "8_170": "Aladdin - Vigilant Guard #170 (8)",
+   "9_92": "Aladdin - Prince Ali #92 (9)",
+   "P2_29": "Aladdin - Vigilant Guard #29 (P2)",
+   "P2_9": "Aladdin - Intrepid Commander #9 (P2)"
+  },
+  "target": "1_211"
+ },
+ "1|212|Maui - Hero to All": {
+  "lorcast": "crd_f839f8a7cb9a47ae962503f3ea69bec5",
+  "siblings": {
+   "11_109": "Maui - Snow Slider #109 (11)",
+   "1_114": "Maui - Hero to All #114 (1)",
+   "1_185": "Maui - Demigod #185 (1)",
+   "3_113": "Maui - Soaring Demigod #113 (3)",
+   "3_114": "Maui - Whale #114 (3)",
+   "6_124": "Maui - Half-Shark #124 (6)",
+   "8_110": "Maui - Stubborn Trickster #110 (8)",
+   "9_106": "Maui - Whale #106 (9)",
+   "P1_23": "Maui - Demigod #23 (P1)"
+  },
+  "target": "1_212"
+ },
+ "1|213|Aurora - Dreaming Guardian": {
+  "lorcast": "crd_72fe56f4aa85484284d8e3632d06ad9b",
+  "siblings": {
+   "14_19": "Aurora - Delightful Musician #19 (14)",
+   "14_223": "Aurora - Delightful Musician #223 (14)",
+   "1_138": "Aurora - Briar Rose #138 (1)",
+   "1_139": "Aurora - Dreaming Guardian #139 (1)",
+   "1_140": "Aurora - Regal Princess #140 (1)",
+   "4_140": "Aurora - Lore Guardian #140 (4)",
+   "4_141": "Aurora - Tranquil Princess #141 (4)",
+   "7_14": "Aurora - Waking Beauty #14 (7)",
+   "7_205": "Aurora - Waking Beauty #205 (7)",
+   "9_153": "Aurora - Dreaming Guardian #153 (9)",
+   "9_154": "Aurora - Tranquil Princess #154 (9)",
+   "9_161": "Aurora - Regal Princess #161 (9)",
+   "9_206": "Aurora - Holding Court #206 (9)",
+   "9_6": "Aurora - Holding Court #6 (9)"
+  },
+  "target": "1_213"
+ },
+ "1|214|Belle - Strange but Special": {
+  "lorcast": "crd_021c1d57c42d4fb7836097cbe9eacfb7",
+  "siblings": {
+   "11_158": "Belle - Snowfield Strategist #158 (11)",
+   "11_236": "Belle - Snowfield Strategist #236 (11)",
+   "13_148": "Belle - Always Reading #148 (13)",
+   "14_212": "Belle - Reflective Writer #212 (14)",
+   "14_230": "Belle - Exceptional Writer #230 (14)",
+   "14_75": "Belle - Reflective Writer #75 (14)",
+   "14_90": "Belle - Exceptional Writer #90 (14)",
+   "1_141": "Belle - Inventive Engineer #141 (1)",
+   "1_142": "Belle - Strange but Special #142 (1)",
+   "2_71": "Belle - Bookworm #71 (2)",
+   "2_72": "Belle - Hidden Archer #72 (2)",
+   "4_36": "Belle - Accomplished Mystic #36 (4)",
+   "4_37": "Belle - Untrained Mystic #37 (4)",
+   "5_158": "Belle - Of the Ball #158 (5)",
+   "7_126": "Belle - Mechanic Extraordinaire #126 (7)",
+   "7_159": "Belle - Apprentice Inventor #159 (7)",
+   "7_217": "Belle - Mechanic Extraordinaire #217 (7)",
+   "9_156": "Belle - Inventive Engineer #156 (9)",
+   "9_226": "Belle - Accomplished Mystic #226 (9)",
+   "9_39": "Belle - Untrained Mystic #39 (9)",
+   "9_40": "Belle - Accomplished Mystic #40 (9)",
+   "P3_37": "Belle - Apprentice Inventor #37 (P3)",
+   "P3_41": "Belle - Accomplished Mystic #41 (P3)",
+   "P4_13": "Belle - Always Reading #13 (P4)"
+  },
+  "target": "1_214"
+ },
+ "1|215|Simba - Returned King": {
+  "lorcast": "crd_80cf71e223cf491796609458b2866665",
+  "siblings": {
+   "10_20": "Simba - King in the Making #20 (10)",
+   "10_224": "Simba - King in the Making #224 (10)",
+   "11_23": "Simba - Playful Pouncer #23 (11)",
+   "1_188": "Simba - Future King #188 (1)",
+   "1_189": "Simba - Returned King #189 (1)",
+   "1_190": "Simba - Rightful Heir #190 (1)",
+   "1_20": "Simba - Protective Cub #20 (1)",
+   "3_123": "Simba - Scrappy Cub #123 (3)",
+   "3_192": "Simba - Fighting Prince #192 (3)",
+   "3_193": "Simba - Rightful King #193 (3)",
+   "5_125": "Simba - Adventurous Successor #125 (5)",
+   "5_173": "Simba - Lost Prince #173 (5)",
+   "5_192": "Simba - Son of Mufasa #192 (5)",
+   "6_20": "Simba - Pride Protector #20 (6)",
+   "6_5": "Simba - Happy-Go-Lucky #5 (6)",
+   "9_105": "Simba - Scrappy Cub #105 (9)",
+   "C2_4": "Simba - Pride Protector #4 (C2)",
+   "C2_8": "Simba - Pride Protector #8 (C2)"
+  },
+  "target": "1_215"
+ },
+ "1|216|Tinker Bell - Giant Fairy": {
+  "lorcast": "crd_b42271147bf14a5e89d33571e64abb6d",
+  "siblings": {
+   "10_106": "Tinker Bell - Fancy Footwork #106 (10)",
+   "10_115": "Tinker Bell - Temperamental Fairy #115 (10)",
+   "10_214": "Tinker Bell - Fancy Footwork #214 (10)",
+   "11_48": "Tinker Bell - Snowflake Collector #48 (11)",
+   "13_56": "Tinker Bell - Finding a Way #56 (13)",
+   "14_209": "Tinker Bell - Curious Fairy #209 (14)",
+   "14_45": "Tinker Bell - Curious Fairy #45 (14)",
+   "1_193": "Tinker Bell - Giant Fairy #193 (1)",
+   "1_194": "Tinker Bell - Tiny Tactician #194 (1)",
+   "1_58": "Tinker Bell - Peter Pan's Ally #58 (1)",
+   "1_93": "Tinker Bell - Most Helpful #93 (1)",
+   "3_157": "Tinker Bell - Very Clever Fairy #157 (3)",
+   "3_22": "Tinker Bell - Generous Fairy #22 (3)",
+   "6_43": "Tinker Bell - Fast Flier #43 (6)",
+   "6_48": "Tinker Bell - Queen of the Azurite Fairies #48 (6)",
+   "8_136": "Tinker Bell - Insistent Fairy #136 (8)",
+   "9_12": "Tinker Bell - Generous Fairy #12 (9)",
+   "9_188": "Tinker Bell - Giant Fairy #188 (9)",
+   "9_189": "Tinker Bell - Tiny Tactician #189 (9)",
+   "9_88": "Tinker Bell - Most Helpful #88 (9)",
+   "C2_18": "Tinker Bell - Insistent Fairy #18 (C2)",
+   "CC1_6": "Tinker Bell - Giant Fairy #6 (CC1)",
+   "Coconut_18": "Tinker Bell - \"Giant Fairy\" #18 (Coconut)",
+   "P3_11": "Tinker Bell - Giant Fairy #11 (P3)",
+   "P3_33": "Tinker Bell - Snowflake Collector #33 (P3)",
+   "P3_34": "Tinker Bell - Snowflake Collector #34 (P3)"
+  },
+  "target": "1_216"
+ },
+ "1|4|Rapunzel - Gifted with Healing": {
+  "lorcast": "crd_ea580b2aaa374dff847750dee360b51b",
+  "siblings": {
+   "10_143": "Rapunzel - Creative Captor #143 (10)",
+   "10_3": "Rapunzel - Ready for Adventure #3 (10)",
+   "11_171": "Rapunzel - Ethereal Protector #171 (11)",
+   "11_222": "Rapunzel - Ethereal Protector #222 (11)",
+   "13_80": "Rapunzel - Tower Defender #80 (13)",
+   "13_95": "Rapunzel - Escaping the Tower #95 (13)",
+   "14_226": "Rapunzel - Outgoing Artist #226 (14)",
+   "14_55": "Rapunzel - Outgoing Artist #55 (14)",
+   "1_121": "Rapunzel - Letting Down Her Hair #121 (1)",
+   "1_18": "Rapunzel - Gifted with Healing #18 (1)",
+   "2_19": "Rapunzel - Gifted Artist #19 (2)",
+   "2_20": "Rapunzel - Sunshine #20 (2)",
+   "4_153": "Rapunzel - Appreciative Artist #153 (4)",
+   "8_101": "Rapunzel - High Climber #101 (8)",
+   "8_214": "Rapunzel - High Climber #214 (8)",
+   "9_124": "Rapunzel - Letting Down Her Hair #124 (9)",
+   "9_8": "Rapunzel - Sunshine #8 (9)",
+   "DIS_1": "Rapunzel - Appreciative Artist #1 (DIS)",
+   "P1_31": "Rapunzel - Gifted Artist #31 (P1)",
+   "P4_15": "Rapunzel - Escaping the Tower #15 (P4)",
+   "P4_16": "Rapunzel - Escaping the Tower #16 (P4)",
+   "PD1_2": "Rapunzel - Ethereal Protector #2 (PD1)",
+   "Q3_17": "Rapunzel - Made by the Vine #17 (Q3)",
+   "Q3_2": "Rapunzel - Rescued from the Darkness #2 (Q3)"
+  },
+  "target": "cp_43"
+ },
+ "1|8|Kuzco - Temperamental Emperor": {
+  "lorcast": "crd_0fadff61937844e19a88aa608af3392c",
+  "siblings": {
+   "13_111": "Kuzco - Picky Customer #111 (13)",
+   "1_84": "Kuzco - Temperamental Emperor #84 (1)",
+   "2_45": "Kuzco - Wanted Llama #45 (2)",
+   "5_149": "Kuzco - Selfish Emperor #149 (5)",
+   "7_45": "Kuzco - Temporary Whale #45 (7)",
+   "7_71": "Kuzco - Panicked Llama #71 (7)",
+   "8_210": "Kuzco - Impulsive Llama #210 (8)",
+   "8_53": "Kuzco - Bored Royal #53 (8)",
+   "8_67": "Kuzco - Impulsive Llama #67 (8)",
+   "9_209": "Kuzco - Wanted Llama #209 (9)",
+   "9_49": "Kuzco - Wanted Llama #49 (9)",
+   "9_69": "Kuzco - Temperamental Emperor #69 (9)"
+  },
+  "target": "cp_8"
+ },
+ "2|205|Cinderella - Ballroom Sensation": {
+  "lorcast": "crd_4cf391db31ba468f948bad5a20b0bc16",
+  "siblings": {
+   "10_155": "Cinderella - Dream Come True #155 (10)",
+   "10_236": "Cinderella - Dream Come True #236 (10)",
+   "12_155": "Cinderella - Resourceful Traveler #155 (12)",
+   "14_138": "Cinderella - Homespun Dressmaker #138 (14)",
+   "14_157": "Cinderella - Unintentional Icon #157 (14)",
+   "14_242": "Cinderella - Unintentional Icon #242 (14)",
+   "1_3": "Cinderella - Gentle and Kind #3 (1)",
+   "2_176": "Cinderella - Knight in Training #176 (2)",
+   "2_177": "Cinderella - Stouthearted #177 (2)",
+   "2_3": "Cinderella - Ballroom Sensation #3 (2)",
+   "4_205": "Cinderella - Melody Weaver #205 (4)",
+   "4_4": "Cinderella - Melody Weaver #4 (4)",
+   "7_15": "Cinderella - The Right One #15 (7)",
+   "9_19": "Cinderella - Gentle and Kind #19 (9)",
+   "D23_2": "Cinderella - Stouthearted #2 (D23)",
+   "P1_14": "Cinderella - Knight in Training #14 (P1)",
+   "P3_47": "Cinderella - Resourceful Traveler #47 (P3)",
+   "cp_42": "Cinderella - Stouthearted #42 (cp)"
+  },
+  "target": "2_205"
+ },
+ "2|206|Snow White - Well Wisher": {
+  "lorcast": "crd_e97e4b9894fe4c9798b0d925092d3eea",
+  "siblings": {
+   "12_37": "Snow White - Merry as the Morning #37 (12)",
+   "2_23": "Snow White - Lost in the Forest #23 (2)",
+   "2_24": "Snow White - Unexpected Houseguest #24 (2)",
+   "2_25": "Snow White - Well Wisher #25 (2)",
+   "5_183": "Snow White - Fair-Hearted #183 (5)",
+   "5_220": "Snow White - Fair-Hearted #220 (5)",
+   "7_33": "Snow White - Fairest in the Land #33 (7)",
+   "Coconut_11": "Snow White - \"Merry as the Morning\" #11 (Coconut)",
+   "P2_23": "Snow White - Fairest in the Land #23 (P2)",
+   "P2_42": "Snow White - Unexpected Houseguest #42 (P2)"
+  },
+  "target": "2_206"
+ },
+ "2|207|Arthur - Wizard's Apprentice": {
+  "lorcast": "crd_19431b87131547d98fef8a693077a77e",
+  "siblings": {
+   "14_172": "Arthur - Merlin's Assistant #172 (14)",
+   "14_185": "Arthur - Novice Blacksmith #185 (14)",
+   "14_193": "Arthur - Jousting Knight #193 (14)",
+   "2_35": "Arthur - Wizard's Apprentice #35 (2)",
+   "2_69": "Arthur - Trained Swordsman #69 (2)",
+   "5_121": "Arthur - Novice Sparrow #121 (5)",
+   "5_190": "Arthur - Wart #190 (5)",
+   "5_194": "Arthur - King Victorious #194 (5)",
+   "5_221": "Arthur - King Victorious #221 (5)",
+   "8_168": "Arthur - Determined Squire #168 (8)",
+   "RPH_3": "Arthur - Novice Blacksmith #3 (RPH)"
+  },
+  "target": "2_207"
+ },
+ "2|208|Madam Mim - Purple Dragon": {
+  "lorcast": "crd_26dd3cd037974467a3c4078d58f4ae25",
+  "siblings": {
+   "13_86": "Madam Mim - Hummingbird #86 (13)",
+   "14_146": "Madam Mim - Nosy Neighbor #146 (14)",
+   "14_46": "Madam Mim - Bauble Chaser #46 (14)",
+   "14_59": "Madam Mim - Resourceful Trickster #59 (14)",
+   "2_46": "Madam Mim - Fox #46 (2)",
+   "2_47": "Madam Mim - Purple Dragon #47 (2)",
+   "2_48": "Madam Mim - Rival of Merlin #48 (2)",
+   "2_49": "Madam Mim - Snake #49 (2)",
+   "5_44": "Madam Mim - Elephant #44 (5)",
+   "6_37": "Madam Mim - Tiny Adversary #37 (6)",
+   "6_55": "Madam Mim - Truly Marvelous #55 (6)",
+   "7_56": "Madam Mim - Cheating Spellcaster #56 (7)",
+   "8_59": "Madam Mim - Up to No Good #59 (8)",
+   "8_69": "Madam Mim - Rhino #69 (8)"
+  },
+  "target": "2_208"
+ },
+ "2|209|Pete - Bad Guy": {
+  "lorcast": "crd_67714955a33e4508913f44b8ccb08e5c",
+  "siblings": {
+   "11_154": "Pete - Ghost of Christmas Future #154 (11)",
+   "13_52": "Pete - Created by the Vine #52 (13)",
+   "14_5": "Pete - Suave Showoff #5 (14)",
+   "2_88": "Pete - Bad Guy #88 (2)",
+   "4_85": "Pete - Born to Cheat #85 (4)",
+   "4_86": "Pete - Rotten Guy #86 (4)",
+   "5_116": "Pete - Steamboat Rival #116 (5)",
+   "5_120": "Pete - Pastry Chomper #120 (5)",
+   "5_187": "Pete - Wrestling Champ #187 (5)",
+   "5_195": "Pete - Games Referee #195 (5)",
+   "6_122": "Pete - Freebooter #122 (6)",
+   "7_114": "Pete - Space Pirate #114 (7)",
+   "7_89": "Pete - Pirate Scoundrel #89 (7)",
+   "Q3_14": "Pete - Made by the Vine #14 (Q3)"
+  },
+  "target": "2_209"
+ },
+ "2|210|Beast - Relentless": {
+  "lorcast": "crd_458325805fc445799aabfe4c4046f89b",
+  "siblings": {
+   "10_113": "Beast - Aggressive Lord #113 (10)",
+   "11_118": "Beast - Snowfield Troublemaker #118 (11)",
+   "13_122": "Beast - Fierce Defender #122 (13)",
+   "1_172": "Beast - Hardheaded #172 (1)",
+   "1_70": "Beast - Wolfsbane #70 (1)",
+   "2_171": "Beast - Forbidding Recluse #171 (2)",
+   "2_172": "Beast - Selfless Protector #172 (2)",
+   "2_173": "Beast - Tragic Hero #173 (2)",
+   "2_70": "Beast - Relentless #70 (2)",
+   "4_103": "Beast - Wounded #103 (4)",
+   "4_176": "Beast - Thick-Skinned #176 (4)",
+   "7_136": "Beast - Frustrated Designer #136 (7)",
+   "9_224": "Beast - Gracious Prince #224 (9)",
+   "9_4": "Beast - Gracious Prince #4 (9)",
+   "P3_31": "Beast - Snowfield Troublemaker #31 (P3)",
+   "P3_40": "Beast - Gracious Prince #40 (P3)",
+   "PD1_1": "Beast - Snowfield Troublemaker #1 (PD1)"
+  },
+  "target": "2_210"
+ },
+ "2|211|Lady Tremaine - Imperious Queen": {
+  "lorcast": "crd_e08d7a85c4e84f1e83a7521ff9c15a89",
+  "siblings": {
+   "10_124": "Lady Tremaine - Sinister Socialite #124 (10)",
+   "10_233": "Lady Tremaine - Sinister Socialite #233 (10)",
+   "14_126": "Lady Tremaine - Scornful Snob #126 (14)",
+   "1_85": "Lady Tremaine - Wicked Stepmother #85 (1)",
+   "2_110": "Lady Tremaine - Imperious Queen #110 (2)",
+   "2_111": "Lady Tremaine - Overbearing Matriarch #111 (2)",
+   "7_115": "Lady Tremaine - Bitterly Jealous #115 (7)"
+  },
+  "target": "2_211"
+ },
+ "2|212|Shere Khan - Menacing Predator": {
+  "lorcast": "crd_9c3f1e9961584a3ca4c8c32241d25d0b",
+  "siblings": {
+   "10_108": "Shere Khan - Keen-Eyed Hunter #108 (10)",
+   "10_128": "Shere Khan - Fierce and Furious #128 (10)",
+   "10_88": "Shere Khan - Fearsome Tiger #88 (10)",
+   "14_195": "Shere Khan - Khan Industries CEO #195 (14)",
+   "14_231": "Shere Khan - Ruthless Entrepreneur #231 (14)",
+   "14_81": "Shere Khan - Opportunistic Tycoon #81 (14)",
+   "14_83": "Shere Khan - Ruthless Entrepreneur #83 (14)",
+   "2_126": "Shere Khan - Menacing Predator #126 (2)",
+   "7_92": "Shere Khan - Infamous Tiger #92 (7)",
+   "9_104": "Shere Khan - Menacing Predator #104 (9)"
+  },
+  "target": "2_212"
+ },
+ "2|213|Alice - Growing Girl": {
+  "lorcast": "crd_3f0711ce8e06486a8bde68218e75d360",
+  "siblings": {
+   "11_36": "Alice - Well-Read Whisper #36 (11)",
+   "2_137": "Alice - Growing Girl #137 (2)",
+   "3_35": "Alice - Tea Alchemist #35 (3)",
+   "6_161": "Alice - Savvy Sailor #161 (6)",
+   "8_104": "Alice - Clumsy as Can Be #104 (8)",
+   "8_127": "Alice - Courageous Keyholder #127 (8)",
+   "9_141": "Alice - Accidentally Adrift #141 (9)",
+   "9_160": "Alice - Growing Girl #160 (9)",
+   "9_217": "Alice - Accidentally Adrift #217 (9)",
+   "P3_2": "Alice - Accidentally Adrift #2 (P3)"
+  },
+  "target": "2_213"
+ },
+ "2|214|Sisu - Divine Water Dragon": {
+  "lorcast": "crd_f9edf9a591974716b2d7f02764f93737",
+  "siblings": {
+   "2_159": "Sisu - Divine Water Dragon #159 (2)",
+   "4_123": "Sisu - Daring Visitor #123 (4)",
+   "4_124": "Sisu - Emboldened Warrior #124 (4)",
+   "4_125": "Sisu - Empowered Sibling #125 (4)",
+   "4_155": "Sisu - Wise Friend #155 (4)",
+   "4_215": "Sisu - Empowered Sibling #215 (4)",
+   "6_39": "Sisu - In Her Element #39 (6)",
+   "6_54": "Sisu - Uniting Dragon #54 (6)",
+   "9_118": "Sisu - Emboldened Warrior #118 (9)",
+   "9_119": "Sisu - Daring Visitor #119 (9)",
+   "Coconut_15": "Sisu - \"Emboldened Warrior\" #15 (Coconut)",
+   "P3_9": "Sisu - Daring Visitor #9 (P3)"
+  },
+  "target": "2_214"
+ },
+ "2|215|Hercules - Divine Hero": {
+  "lorcast": "crd_42ef053d7aab445fa7b0a2bf2e028864",
+  "siblings": {
+   "10_118": "Hercules - Mighty Leader #118 (10)",
+   "11_117": "Hercules - Spectral Demigod #117 (11)",
+   "11_214": "Hercules - Spectral Demigod #214 (11)",
+   "12_123": "Hercules - Young Rescuer #123 (12)",
+   "1_181": "Hercules - True Hero #181 (1)",
+   "2_181": "Hercules - Divine Hero #181 (2)",
+   "2_182": "Hercules - Hero in Training #182 (2)",
+   "4_108": "Hercules - Clumsy Kid #108 (4)",
+   "4_109": "Hercules - Daring Demigod #109 (4)",
+   "4_180": "Hercules - Beloved Hero #180 (4)",
+   "6_180": "Hercules - Unwavering Demigod #180 (6)",
+   "6_86": "Hercules - Baby Demigod #86 (6)",
+   "9_186": "Hercules - Beloved Hero #186 (9)",
+   "9_191": "Hercules - True Hero #191 (9)"
+  },
+  "target": "2_215"
+ },
+ "2|216|Namaari - Morning Mist": {
+  "lorcast": "crd_8b02499c992945e2990cb669d7468256",
+  "siblings": {
+   "2_118": "Namaari - Nemesis #118 (2)",
+   "2_189": "Namaari - Morning Mist #189 (2)",
+   "4_117": "Namaari - Heir of Fang #117 (4)",
+   "5_182": "Namaari - Resolute Daughter #182 (5)",
+   "8_198": "Namaari - Single-Minded Rival #198 (8)"
+  },
+  "target": "2_216"
+ },
+ "2|2|Cinderella - Stouthearted": {
+  "lorcast": "crd_8de3ae21bca6455bb44da9803af19ea8",
+  "siblings": {
+   "10_155": "Cinderella - Dream Come True #155 (10)",
+   "10_236": "Cinderella - Dream Come True #236 (10)",
+   "12_155": "Cinderella - Resourceful Traveler #155 (12)",
+   "14_138": "Cinderella - Homespun Dressmaker #138 (14)",
+   "14_157": "Cinderella - Unintentional Icon #157 (14)",
+   "14_242": "Cinderella - Unintentional Icon #242 (14)",
+   "1_3": "Cinderella - Gentle and Kind #3 (1)",
+   "2_176": "Cinderella - Knight in Training #176 (2)",
+   "2_177": "Cinderella - Stouthearted #177 (2)",
+   "2_205": "Cinderella - Ballroom Sensation #205 (2)",
+   "2_3": "Cinderella - Ballroom Sensation #3 (2)",
+   "4_205": "Cinderella - Melody Weaver #205 (4)",
+   "4_4": "Cinderella - Melody Weaver #4 (4)",
+   "7_15": "Cinderella - The Right One #15 (7)",
+   "9_19": "Cinderella - Gentle and Kind #19 (9)",
+   "P1_14": "Cinderella - Knight in Training #14 (P1)",
+   "P3_47": "Cinderella - Resourceful Traveler #47 (P3)",
+   "cp_42": "Cinderella - Stouthearted #42 (cp)"
+  },
+  "target": "D23_2"
+ },
+ "2|3|Cinderella - Stouthearted": {
+  "lorcast": "crd_5526a660684f4be1a1abdbd210e754b2",
+  "siblings": {
+   "10_155": "Cinderella - Dream Come True #155 (10)",
+   "10_236": "Cinderella - Dream Come True #236 (10)",
+   "12_155": "Cinderella - Resourceful Traveler #155 (12)",
+   "14_138": "Cinderella - Homespun Dressmaker #138 (14)",
+   "14_157": "Cinderella - Unintentional Icon #157 (14)",
+   "14_242": "Cinderella - Unintentional Icon #242 (14)",
+   "1_3": "Cinderella - Gentle and Kind #3 (1)",
+   "2_176": "Cinderella - Knight in Training #176 (2)",
+   "2_177": "Cinderella - Stouthearted #177 (2)",
+   "2_205": "Cinderella - Ballroom Sensation #205 (2)",
+   "2_3": "Cinderella - Ballroom Sensation #3 (2)",
+   "4_205": "Cinderella - Melody Weaver #205 (4)",
+   "4_4": "Cinderella - Melody Weaver #4 (4)",
+   "7_15": "Cinderella - The Right One #15 (7)",
+   "9_19": "Cinderella - Gentle and Kind #19 (9)",
+   "D23_2": "Cinderella - Stouthearted #2 (D23)",
+   "P1_14": "Cinderella - Knight in Training #14 (P1)",
+   "P3_47": "Cinderella - Resourceful Traveler #47 (P3)"
+  },
+  "target": "cp_42"
+ },
+ "3|205|Chernabog - Evildoer": {
+  "lorcast": "crd_7a288d030d1a471fbb818ccfdddc6052",
+  "siblings": {
+   "11_77": "Chernabog - Unnatural Force #77 (11)",
+   "3_3": "Chernabog - Evildoer #3 (3)",
+   "7_50": "Chernabog - Creature of the Night #50 (7)"
+  },
+  "target": "3_205"
+ },
+ "3|206|Kida - Protector of Atlantis": {
+  "lorcast": "crd_ae42b2ab4e074f3e91c29d4ba2c3e601",
+  "siblings": {
+   "12_144": "Kida - Guardian of the Path #144 (12)",
+   "12_157": "Kida - Discovering the Unknown #157 (12)",
+   "12_160": "Kida - Crystal Scion #160 (12)",
+   "12_217": "Kida - Guardian of the Path #217 (12)",
+   "12_236": "Kida - Crystal Scion #236 (12)",
+   "3_177": "Kida - Royal Warrior #177 (3)",
+   "3_6": "Kida - Atlantean #6 (3)",
+   "3_7": "Kida - Protector of Atlantis #7 (3)",
+   "7_164": "Kida - Creative Thinker #164 (7)"
+  },
+  "target": "3_206"
+ },
+ "3|208|Jafar - Striking Illusionist": {
+  "lorcast": "crd_3ecab24376cb4cd5989309e000f797c1",
+  "siblings": {
+   "1_44": "Jafar - Keeper of Secrets #44 (1)",
+   "1_45": "Jafar - Wicked Sorcerer #45 (1)",
+   "2_183": "Jafar - Dreadnought #183 (2)",
+   "2_184": "Jafar - Royal Vizier #184 (2)",
+   "3_41": "Jafar - Lamp Thief #41 (3)",
+   "3_42": "Jafar - Striking Illusionist #42 (3)",
+   "5_172": "Jafar - Tyrannical Hypnotist #172 (5)",
+   "6_193": "Jafar - Power-Hungry Vizier #193 (6)",
+   "7_190": "Jafar - Aspiring Ruler #190 (7)",
+   "7_210": "Jafar - Newly Crowned #210 (7)",
+   "7_51": "Jafar - Newly Crowned #51 (7)",
+   "8_74": "Jafar - High Sultan of Lorcana #74 (8)",
+   "9_181": "Jafar - Royal Vizier #181 (9)",
+   "9_38": "Jafar - Keeper of Secrets #38 (9)",
+   "9_59": "Jafar - Lamp Thief #59 (9)",
+   "P2_32": "Jafar - High Sultan of Lorcana #32 (P2)",
+   "P2_33": "Jafar - High Sultan of Lorcana #33 (P2)"
+  },
+  "target": "3_208"
+ },
+ "3|209|Maleficent - Mistress of All Evil": {
+  "lorcast": "crd_40690491af114f2e810a6fd1c6ddcafa",
+  "siblings": {
+   "12_55": "Maleficent - Imperious Traveler #55 (12)",
+   "13_39": "Maleficent - Exultant Spellcaster #39 (13)",
+   "1_113": "Maleficent - Monstrous Dragon #113 (1)",
+   "1_150": "Maleficent - Sinister Visitor #150 (1)",
+   "1_151": "Maleficent - Uninvited #151 (1)",
+   "1_48": "Maleficent - Biding Her Time #48 (1)",
+   "1_49": "Maleficent - Sorceress #49 (1)",
+   "3_51": "Maleficent - Mistress of All Evil #51 (3)",
+   "5_35": "Maleficent - Formidable Queen #35 (5)",
+   "5_51": "Maleficent - Vexed Partygoer #51 (5)",
+   "5_54": "Maleficent - Vengeful Sorceress #54 (5)",
+   "9_108": "Maleficent - Monstrous Dragon #108 (9)",
+   "P1_22": "Maleficent - Uninvited #22 (P1)",
+   "P1_5": "Maleficent - Monstrous Dragon #5 (P1)",
+   "P3_4": "Maleficent - Monstrous Dragon #4 (P3)",
+   "P3_44": "Maleficent - Imperious Traveler #44 (P3)",
+   "P3_5": "Maleficent - Monstrous Dragon #5 (P3)",
+   "Q3_5": "Maleficent - Rescued from the Staircase #5 (Q3)"
+  },
+  "target": "3_209"
+ },
+ "3|211|Morph - Space Goo": {
+  "lorcast": "crd_2e1d43823fc642549ba92787523ce17f",
+  "siblings": {
+   "13_57": "Morph - Little Imitator #57 (13)",
+   "3_81": "Morph - Space Goo #81 (3)",
+   "P4_9": "Morph - Little Imitator #9 (P4)"
+  },
+  "target": "3_211"
+ },
+ "3|212|Ursula - Deceiver of All": {
+  "lorcast": "crd_7c5be60911d844b48189f3a042abdcfa",
+  "siblings": {
+   "10_59": "Ursula - Whisper of Vanessa #59 (10)",
+   "12_161": "Ursula - Deal Maker #161 (12)",
+   "13_26": "Ursula - Created by the Vine #26 (13)",
+   "1_59": "Ursula - Power Hungry #59 (1)",
+   "3_59": "Ursula - Sea Witch #59 (3)",
+   "3_90": "Ursula - Deceiver #90 (3)",
+   "3_91": "Ursula - Deceiver of All #91 (3)",
+   "4_208": "Ursula - Sea Witch Queen #208 (4)",
+   "4_24": "Ursula - Eric's Bride #24 (4)",
+   "4_25": "Ursula - Vanessa #25 (4)",
+   "4_57": "Ursula - Mad Sea Witch #57 (4)",
+   "4_58": "Ursula - Sea Witch Queen #58 (4)",
+   "9_208": "Ursula - Sea Witch #208 (9)",
+   "9_22": "Ursula - Vanessa #22 (9)",
+   "9_37": "Ursula - Sea Witch #37 (9)",
+   "9_44": "Ursula - Voice Stealer #44 (9)",
+   "9_90": "Ursula - Deceiver #90 (9)",
+   "Coconut_6": "Ursula - \"Deceiver of All\" #6 (Coconut)",
+   "D23_3": "Ursula - Deceiver #3 (D23)",
+   "P1_38": "Ursula - Sea Witch Queen #38 (P1)"
+  },
+  "target": "3_212"
+ },
+ "3|214|Captain Hook - Master Swordsman": {
+  "lorcast": "crd_266d7d17b42a44be9472057e4e6dd1b1",
+  "siblings": {
+   "13_130": "Captain Hook - Conniving Pirate #130 (13)",
+   "14_77": "Captain Hook - Concerned Captain #77 (14)",
+   "1_107": "Captain Hook - Ruthless Pirate #107 (1)",
+   "1_173": "Captain Hook - Captain of the Jolly Roger #173 (1)",
+   "1_174": "Captain Hook - Forceful Duelist #174 (1)",
+   "1_175": "Captain Hook - Thinking a Happy Thought #175 (1)",
+   "3_105": "Captain Hook - Master Swordsman #105 (3)",
+   "6_71": "Captain Hook - Underhanded #71 (6)",
+   "8_109": "Captain Hook - The Pirate King #109 (8)",
+   "8_186": "Captain Hook - Forceful Duelist #186 (8)",
+   "8_215": "Captain Hook - The Pirate King #215 (8)",
+   "9_190": "Captain Hook - Captain of the Jolly Roger #190 (9)",
+   "P1_7": "Captain Hook - Forceful Duelist #7 (P1)"
+  },
+  "target": "3_214"
+ },
+ "3|215|Peter Pan - Pirate's Bane": {
+  "lorcast": "crd_b5e74b533270492982dff9472aee8664",
+  "siblings": {
+   "10_105": "Peter Pan - High Flyer #105 (10)",
+   "12_81": "Peter Pan - Searching Far and Wide #81 (12)",
+   "13_131": "Peter Pan - Vine Duelist #131 (13)",
+   "13_216": "Peter Pan - Created by the Vine #216 (13)",
+   "13_58": "Peter Pan - Playful Prankster #58 (13)",
+   "13_89": "Peter Pan - Created by the Vine #89 (13)",
+   "1_119": "Peter Pan - Fearless Fighter #119 (1)",
+   "1_91": "Peter Pan - Never Landing #91 (1)",
+   "3_119": "Peter Pan - Never Land Hero #119 (3)",
+   "3_120": "Peter Pan - Pirate's Bane #120 (3)",
+   "3_82": "Peter Pan - Lost Boy Leader #82 (3)",
+   "4_54": "Peter Pan - Shadow Finder #54 (4)",
+   "6_58": "Peter Pan - Shadow Catcher #58 (6)",
+   "6_85": "Peter Pan - Never Land Prankster #85 (6)"
+  },
+  "target": "3_215"
+ },
+ "3|217|Gramma Tala - Spirit of the Ocean": {
+  "lorcast": "crd_7ad03b4873f042bcae4da820a7061ba4",
+  "siblings": {
+   "11_148": "Gramma Tala - Connected to Nature #148 (11)",
+   "1_146": "Gramma Tala - Storyteller #146 (1)",
+   "3_142": "Gramma Tala - Keeper of Ancient Stories #142 (3)",
+   "3_143": "Gramma Tala - Spirit of the Ocean #143 (3)",
+   "P3_28": "Gramma Tala - Connected to Nature #28 (P3)"
+  },
+  "target": "3_217"
+ },
+ "3|218|Scrooge McDuck - Richest Duck in the World": {
+  "lorcast": "crd_ee9f19ba64f54bf78ba3cf40e0cac256",
+  "siblings": {
+   "10_18": "Scrooge McDuck - Cavern Prospector #18 (10)",
+   "10_8": "Scrooge McDuck - On the Right Track #8 (10)",
+   "10_89": "Scrooge McDuck - S.H.U.S.H. Agent #89 (10)",
+   "11_104": "Scrooge McDuck - Ghostly Ebenezer #104 (11)",
+   "11_124": "Scrooge McDuck - Ebenezer Scrooge #124 (11)",
+   "11_152": "Scrooge McDuck - Reformed Ebenezer #152 (11)",
+   "11_160": "Scrooge McDuck - Miserly Ebenezer #160 (11)",
+   "11_235": "Scrooge McDuck - Reformed Ebenezer #235 (11)",
+   "3_154": "Scrooge McDuck - Richest Duck in the World #154 (3)",
+   "3_155": "Scrooge McDuck - Uncle Moneybags #155 (3)",
+   "5_140": "Scrooge McDuck - Afficionado of Antiquities #140 (5)",
+   "P3_36": "Scrooge McDuck - S.H.U.S.H. Agent #36 (P3)"
+  },
+  "target": "3_218"
+ },
+ "3|220|Mickey Mouse - Trumpeter": {
+  "lorcast": "crd_51bf217683f54e1bb4e6835392851031",
+  "siblings": {
+   "10_160": "Mickey Mouse - Detective #160 (10)",
+   "10_23": "Mickey Mouse - Amber Champion #23 (10)",
+   "11_159": "Mickey Mouse - Bob Cratchit #159 (11)",
+   "11_219": "Mickey Mouse - Bob Cratchit #219 (11)",
+   "12_26": "Mickey Mouse - Expedition Leader #26 (12)",
+   "12_52": "Mickey Mouse - Experienced Traveler #52 (12)",
+   "13_155": "Mickey Mouse - Inquisitive Explorer #155 (13)",
+   "14_23": "Mickey Mouse - Best in Town #23 (14)",
+   "14_241": "Mickey Mouse - Best in Town #241 (14)",
+   "1_115": "Mickey Mouse - Brave Little Tailor #115 (1)",
+   "1_154": "Mickey Mouse - Detective #154 (1)",
+   "1_186": "Mickey Mouse - Musketeer #186 (1)",
+   "1_210": "Mickey Mouse - Artful Rogue #210 (1)",
+   "1_88": "Mickey Mouse - Artful Rogue #88 (1)",
+   "2_13": "Mickey Mouse - Friendly Face #13 (2)",
+   "4_15": "Mickey Mouse - Leader of the Band #15 (4)",
+   "4_16": "Mickey Mouse - Musketeer Captain #16 (4)",
+   "4_187": "Mickey Mouse - Playful Sorcerer #187 (4)",
+   "4_225": "Mickey Mouse - Playful Sorcerer #225 (4)",
+   "5_112": "Mickey Mouse - Enthusiastic Dancer #112 (5)",
+   "5_176": "Mickey Mouse - Food Fight Defender #176 (5)",
+   "6_103": "Mickey Mouse - Pirate Captain #103 (6)",
+   "6_115": "Mickey Mouse - Courageous Sailor #115 (6)",
+   "6_187": "Mickey Mouse - Night Watch #187 (6)",
+   "7_200": "Mickey Mouse - Inspirational Warrior #200 (7)",
+   "7_221": "Mickey Mouse - Inspirational Warrior #221 (7)",
+   "8_199": "Mickey Mouse - Giant Mouse #199 (8)",
+   "9_111": "Mickey Mouse - Brave Little Prince #111 (9)",
+   "9_242": "Mickey Mouse - Brave Little Prince #242 (9)",
+   "Coconut_13": "Mickey Mouse - \"Brave Little Tailor\" #13 (Coconut)",
+   "D23_1": "Mickey Mouse - Brave Little Tailor #1 (D23)",
+   "D23_7": "Mickey Mouse - Playful Sorcerer #7 (D23)",
+   "P1_1": "Mickey Mouse - Brave Little Tailor #1 (P1)",
+   "P1_11": "Mickey Mouse - Musketeer #11 (P1)",
+   "P1_18": "Mickey Mouse - Friendly Face #18 (P1)",
+   "P1_34": "Mickey Mouse - Leader of the Band #34 (P1)",
+   "P1_8": "Mickey Mouse - Detective #8 (P1)",
+   "P2_18": "Mickey Mouse - Pirate Captain #18 (P2)",
+   "P3_13": "Mickey Mouse - Pirate Captain #13 (P3)",
+   "Q3_1": "Mickey Mouse - Rescued from the Entrance #1 (Q3)"
+  },
+  "target": "3_220"
+ },
+ "3|221|Robin Hood - Champion of Sherwood": {
+  "lorcast": "crd_0a9db863f78c46429d3f1835d046bb2e",
+  "siblings": {
+   "10_171": "Robin Hood - Ephemeral Archer #171 (10)",
+   "10_221": "Robin Hood - Ephemeral Archer #221 (10)",
+   "12_137": "Robin Hood - Desert Wanderer #137 (12)",
+   "13_159": "Robin Hood - Created by the Vine #159 (13)",
+   "1_157": "Robin Hood - Unrivaled Archer #157 (1)",
+   "2_193": "Robin Hood - Capable Fighter #193 (2)",
+   "3_189": "Robin Hood - Beloved Outlaw #189 (3)",
+   "3_190": "Robin Hood - Champion of Sherwood #190 (3)",
+   "3_84": "Robin Hood - Daydreamer #84 (3)",
+   "5_118": "Robin Hood - Sharpshooter #118 (5)",
+   "5_215": "Robin Hood - Sharpshooter #215 (5)",
+   "5_69": "Robin Hood - Timely Contestant #69 (5)",
+   "5_77": "Robin Hood - Archery Contestant #77 (5)",
+   "5_88": "Robin Hood - Sneaky Sleuth #88 (5)",
+   "7_170": "Robin Hood - Eye for Detail #170 (7)",
+   "9_162": "Robin Hood - Unrivaled Archer #162 (9)",
+   "9_177": "Robin Hood - Champion of Sherwood #177 (9)",
+   "9_184": "Robin Hood - Capable Fighter #184 (9)",
+   "9_220": "Robin Hood - Capable Fighter #220 (9)",
+   "9_70": "Robin Hood - Daydreamer #70 (9)",
+   "Coconut_5": "Robin Hood - \"Sneaky Sleuth\" #5 (Coconut)",
+   "P1_17": "Robin Hood - Capable Fighter #17 (P1)",
+   "P1_6": "Robin Hood - Unrivaled Archer #6 (P1)"
+  },
+  "target": "3_221"
+ },
+ "3|3|Ursula - Deceiver": {
+  "lorcast": "crd_e18e96745a00405d8e927f8d4c75dc72",
+  "siblings": {
+   "10_59": "Ursula - Whisper of Vanessa #59 (10)",
+   "12_161": "Ursula - Deal Maker #161 (12)",
+   "13_26": "Ursula - Created by the Vine #26 (13)",
+   "1_59": "Ursula - Power Hungry #59 (1)",
+   "3_212": "Ursula - Deceiver of All #212 (3)",
+   "3_59": "Ursula - Sea Witch #59 (3)",
+   "3_90": "Ursula - Deceiver #90 (3)",
+   "3_91": "Ursula - Deceiver of All #91 (3)",
+   "4_208": "Ursula - Sea Witch Queen #208 (4)",
+   "4_24": "Ursula - Eric's Bride #24 (4)",
+   "4_25": "Ursula - Vanessa #25 (4)",
+   "4_57": "Ursula - Mad Sea Witch #57 (4)",
+   "4_58": "Ursula - Sea Witch Queen #58 (4)",
+   "9_208": "Ursula - Sea Witch #208 (9)",
+   "9_22": "Ursula - Vanessa #22 (9)",
+   "9_37": "Ursula - Sea Witch #37 (9)",
+   "9_44": "Ursula - Voice Stealer #44 (9)",
+   "9_90": "Ursula - Deceiver #90 (9)",
+   "Coconut_6": "Ursula - \"Deceiver of All\" #6 (Coconut)",
+   "P1_38": "Ursula - Sea Witch Queen #38 (P1)"
+  },
+  "target": "D23_3"
+ },
+ "4|205|Cinderella - Melody Weaver": {
+  "lorcast": "crd_eaf7db4a652b47939bddb0db4c9030e9",
+  "siblings": {
+   "10_155": "Cinderella - Dream Come True #155 (10)",
+   "10_236": "Cinderella - Dream Come True #236 (10)",
+   "12_155": "Cinderella - Resourceful Traveler #155 (12)",
+   "14_138": "Cinderella - Homespun Dressmaker #138 (14)",
+   "14_157": "Cinderella - Unintentional Icon #157 (14)",
+   "14_242": "Cinderella - Unintentional Icon #242 (14)",
+   "1_3": "Cinderella - Gentle and Kind #3 (1)",
+   "2_176": "Cinderella - Knight in Training #176 (2)",
+   "2_177": "Cinderella - Stouthearted #177 (2)",
+   "2_205": "Cinderella - Ballroom Sensation #205 (2)",
+   "2_3": "Cinderella - Ballroom Sensation #3 (2)",
+   "4_4": "Cinderella - Melody Weaver #4 (4)",
+   "7_15": "Cinderella - The Right One #15 (7)",
+   "9_19": "Cinderella - Gentle and Kind #19 (9)",
+   "D23_2": "Cinderella - Stouthearted #2 (D23)",
+   "P1_14": "Cinderella - Knight in Training #14 (P1)",
+   "P3_47": "Cinderella - Resourceful Traveler #47 (P3)",
+   "cp_42": "Cinderella - Stouthearted #42 (cp)"
+  },
+  "target": "4_205"
+ },
+ "4|206|Minnie Mouse - Musketeer Champion": {
+  "lorcast": "crd_b20587f1945e42d59b750f9b69cc4a6b",
+  "siblings": {
+   "10_181": "Minnie Mouse - Ghost Hunter #181 (10)",
+   "10_220": "Minnie Mouse - Ghost Hunter #220 (10)",
+   "10_35": "Minnie Mouse - Amethyst Champion #35 (10)",
+   "11_141": "Minnie Mouse - Tiny Tim's Mother #141 (11)",
+   "11_213": "Minnie Mouse - Mrs. Cratchit #213 (11)",
+   "11_72": "Minnie Mouse - Spinning Skater #72 (11)",
+   "11_88": "Minnie Mouse - Mrs. Cratchit #88 (11)",
+   "12_159": "Minnie Mouse - Practical Traveler #159 (12)",
+   "12_219": "Minnie Mouse - Practical Traveler #219 (12)",
+   "13_87": "Minnie Mouse - Curious Adventurer #87 (13)",
+   "14_155": "Minnie Mouse - Urban Visionary #155 (14)",
+   "14_92": "Minnie Mouse - Busy Go-Getter #92 (14)",
+   "1_116": "Minnie Mouse - Always Classy #116 (1)",
+   "1_13": "Minnie Mouse - Beloved Princess #13 (1)",
+   "2_113": "Minnie Mouse - Stylish Surfer #113 (2)",
+   "2_114": "Minnie Mouse - Wide-Eyed Diver #114 (2)",
+   "2_115": "Minnie Mouse - Zipping Around #115 (2)",
+   "3_183": "Minnie Mouse - Funky Spelunker #183 (3)",
+   "3_9": "Minnie Mouse - Musical Artist #9 (3)",
+   "4_17": "Minnie Mouse - Musketeer Champion #17 (4)",
+   "5_126": "Minnie Mouse - Dazzling Dancer #126 (5)",
+   "5_15": "Minnie Mouse - Drum Major #15 (5)",
+   "5_152": "Minnie Mouse - Quick-Thinking Inventor #152 (5)",
+   "5_24": "Minnie Mouse - Compassionate Friend #24 (5)",
+   "6_120": "Minnie Mouse - Pirate Lookout #120 (6)",
+   "7_31": "Minnie Mouse - Storyteller #31 (7)",
+   "8_6": "Minnie Mouse - Daring Defender #6 (8)",
+   "9_241": "Minnie Mouse - Sweetheart Princess #241 (9)",
+   "9_5": "Minnie Mouse - Sweetheart Princess #5 (9)",
+   "P1_16": "Minnie Mouse - Wide-Eyed Diver #16 (P1)",
+   "P2_12": "Minnie Mouse - Pirate Lookout #12 (P2)",
+   "P2_35": "Minnie Mouse - Daring Defender #35 (P2)",
+   "P3_17": "Minnie Mouse - Pirate Lookout #17 (P3)",
+   "RPH_4": "Minnie Mouse - Urban Visionary #4 (RPH)"
+  },
+  "target": "4_206"
+ },
+ "4|208|Ursula - Sea Witch Queen": {
+  "lorcast": "crd_68c45595c25041f3bcf2073a5b533edd",
+  "siblings": {
+   "10_59": "Ursula - Whisper of Vanessa #59 (10)",
+   "12_161": "Ursula - Deal Maker #161 (12)",
+   "13_26": "Ursula - Created by the Vine #26 (13)",
+   "1_59": "Ursula - Power Hungry #59 (1)",
+   "3_212": "Ursula - Deceiver of All #212 (3)",
+   "3_59": "Ursula - Sea Witch #59 (3)",
+   "3_90": "Ursula - Deceiver #90 (3)",
+   "3_91": "Ursula - Deceiver of All #91 (3)",
+   "4_24": "Ursula - Eric's Bride #24 (4)",
+   "4_25": "Ursula - Vanessa #25 (4)",
+   "4_57": "Ursula - Mad Sea Witch #57 (4)",
+   "4_58": "Ursula - Sea Witch Queen #58 (4)",
+   "9_208": "Ursula - Sea Witch #208 (9)",
+   "9_22": "Ursula - Vanessa #22 (9)",
+   "9_37": "Ursula - Sea Witch #37 (9)",
+   "9_44": "Ursula - Voice Stealer #44 (9)",
+   "9_90": "Ursula - Deceiver #90 (9)",
+   "Coconut_6": "Ursula - \"Deceiver of All\" #6 (Coconut)",
+   "D23_3": "Ursula - Deceiver #3 (D23)",
+   "P1_38": "Ursula - Sea Witch Queen #38 (P1)"
+  },
+  "target": "4_208"
+ },
+ "4|209|Yen Sid - Powerful Sorcerer": {
+  "lorcast": "crd_34dd94ad32194a96931c9e2ff311ad26",
+  "siblings": {
+   "4_223": "Yen Sid - Powerful Sorcerer #223 (4)",
+   "4_59": "Yen Sid - Powerful Sorcerer #59 (4)"
+  },
+  "target": "4_209"
+ },
+ "4|211|Diablo - Devoted Herald": {
+  "lorcast": "crd_93ab5d88940f4610a375a928963a570f",
+  "siblings": {
+   "10_103": "Diablo - Watchful Raven #103 (10)",
+   "12_196": "Diablo - Stone Servant #196 (12)",
+   "13_193": "Diablo - Protecting His Mistress #193 (13)",
+   "3_37": "Diablo - Faithful Pet #37 (3)",
+   "4_70": "Diablo - Devoted Herald #70 (4)",
+   "4_71": "Diablo - Maleficent's Spy #71 (4)",
+   "6_49": "Diablo - Obedient Raven #49 (6)",
+   "7_66": "Diablo - Spiteful Raven #66 (7)"
+  },
+  "target": "4_211"
+ },
+ "4|212|Jasmine - Desert Warrior": {
+  "lorcast": "crd_54e413e671dc4fa3872b3481db960d47",
+  "siblings": {
+   "10_149": "Jasmine - Soothing Princess #149 (10)",
+   "13_20": "Jasmine - Vine Expert #20 (13)",
+   "13_208": "Jasmine - Vine Expert #208 (13)",
+   "1_148": "Jasmine - Disguised #148 (1)",
+   "1_149": "Jasmine - Queen of Agrabah #149 (1)",
+   "2_151": "Jasmine - Heir of Agrabah #151 (2)",
+   "4_78": "Jasmine - Desert Warrior #78 (4)",
+   "6_106": "Jasmine - Rebellious Princess #106 (6)",
+   "6_70": "Jasmine - Royal Seafarer #70 (6)",
+   "6_84": "Jasmine - Royal Commodore #84 (6)",
+   "7_173": "Jasmine - Inspired Researcher #173 (7)",
+   "8_162": "Jasmine - Resourceful Infiltrator #162 (8)",
+   "8_171": "Jasmine - Steady Strategist #171 (8)",
+   "8_221": "Jasmine - Steady Strategist #221 (8)",
+   "9_155": "Jasmine - Heir of Agrabah #155 (9)",
+   "9_178": "Jasmine - Fearless Princess #178 (9)",
+   "9_240": "Jasmine - Fearless Princess #240 (9)",
+   "CC1_3": "Jasmine - Royal Seafarer #3 (CC1)",
+   "P3_26": "Jasmine - Soothing Princess #26 (P3)"
+  },
+  "target": "4_212"
+ },
+ "4|214|Goofy - Super Goof": {
+  "lorcast": "crd_3088ee50256240d0b22c045f593df9a8",
+  "siblings": {
+   "10_205": "Goofy - Ghost Hunter #205 (10)",
+   "10_21": "Goofy - Ghost Hunter #21 (10)",
+   "10_223": "Goofy - Galumphing Gumshoe #223 (10)",
+   "10_24": "Goofy - Galumphing Gumshoe #24 (10)",
+   "10_91": "Goofy - Emerald Champion #91 (10)",
+   "11_120": "Goofy - Marley's Clumsy Spirit #120 (11)",
+   "11_121": "Goofy - Klutzy Skier #121 (11)",
+   "11_216": "Goofy - Klutzy Skier #216 (11)",
+   "11_83": "Goofy - Ghost of Jacob Marley #83 (11)",
+   "12_189": "Goofy - Determined Traveler #189 (12)",
+   "14_105": "Goofy - Dancing Superstar #105 (14)",
+   "14_111": "Goofy - Enthusiastic Tourist #111 (14)",
+   "14_22": "Goofy - Knows the Band #22 (14)",
+   "1_111": "Goofy - Daredevil #111 (1)",
+   "1_4": "Goofy - Musketeer #4 (1)",
+   "2_180": "Goofy - Knight for a Day #180 (2)",
+   "4_107": "Goofy - Super Goof #107 (4)",
+   "4_12": "Goofy - Musketeer Swordsman #12 (4)",
+   "6_123": "Goofy - Flying Goof #123 (6)",
+   "6_89": "Goofy - Expert Shipwright #89 (6)",
+   "7_139": "Goofy - Extreme Athlete #139 (7)",
+   "8_223": "Goofy - Groundbreaking Chef #223 (8)",
+   "8_4": "Goofy - Groundbreaking Chef #4 (8)",
+   "9_211": "Goofy - Set for Adventure #211 (9)",
+   "9_74": "Goofy - Set for Adventure #74 (9)",
+   "P1_12": "Goofy - Musketeer #12 (P1)",
+   "P3_14": "Goofy - Expert Shipwright #14 (P3)",
+   "P3_25": "Goofy - Emerald Champion #25 (P3)",
+   "P3_39": "Goofy - Set for Adventure #39 (P3)",
+   "PD1_12": "Goofy - Dancing Superstar #12 (PD1)"
+  },
+  "target": "4_214"
+ },
+ "4|215|Sisu - Empowered Sibling": {
+  "lorcast": "crd_d0714091b2a14f478e2d7704c8eb50d8",
+  "siblings": {
+   "2_159": "Sisu - Divine Water Dragon #159 (2)",
+   "2_214": "Sisu - Divine Water Dragon #214 (2)",
+   "4_123": "Sisu - Daring Visitor #123 (4)",
+   "4_124": "Sisu - Emboldened Warrior #124 (4)",
+   "4_125": "Sisu - Empowered Sibling #125 (4)",
+   "4_155": "Sisu - Wise Friend #155 (4)",
+   "6_39": "Sisu - In Her Element #39 (6)",
+   "6_54": "Sisu - Uniting Dragon #54 (6)",
+   "9_118": "Sisu - Emboldened Warrior #118 (9)",
+   "9_119": "Sisu - Daring Visitor #119 (9)",
+   "Coconut_15": "Sisu - \"Emboldened Warrior\" #15 (Coconut)",
+   "P3_9": "Sisu - Daring Visitor #9 (P3)"
+  },
+  "target": "4_215"
+ },
+ "4|217|Anna - True-Hearted": {
+  "lorcast": "crd_6155d5f7f7da4f3da02d755d51f10fa7",
+  "siblings": {
+   "10_139": "Anna - Making Snow Plans #139 (10)",
+   "11_209": "Anna - Little Sister #209 (11)",
+   "11_227": "Anna - Soothing Sister #227 (11)",
+   "11_50": "Anna - Soothing Sister #50 (11)",
+   "11_52": "Anna - Little Sister #52 (11)",
+   "1_35": "Anna - Heir to Arendelle #35 (1)",
+   "4_137": "Anna - Braving the Storm #137 (4)",
+   "4_138": "Anna - True-Hearted #138 (4)",
+   "5_46": "Anna - Mystical Majesty #46 (5)",
+   "5_56": "Anna - Eager Acolyte #56 (5)",
+   "5_85": "Anna - Diplomatic Queen #85 (5)",
+   "7_72": "Anna - Ice Breaker #72 (7)",
+   "8_157": "Anna - Trusting Sister #157 (8)",
+   "8_72": "Anna - Magical Mission #72 (8)",
+   "9_137": "Anna - True-Hearted #137 (9)",
+   "9_146": "Anna - Braving the Storm #146 (9)",
+   "9_218": "Anna - Braving the Storm #218 (9)",
+   "CC1_5": "Anna - Trusting Sister #5 (CC1)",
+   "P2_17": "Anna - Braving the Storm #17 (P2)",
+   "P2_19": "Anna - Ice Breaker #19 (P2)"
+  },
+  "target": "4_217"
+ },
+ "4|218|The Queen - Diviner": {
+  "lorcast": "crd_20f6a0577b714cf393648a074b1f0bb2",
+  "siblings": {
+   "12_75": "The Queen - Evil Ruler #75 (12)",
+   "12_90": "The Queen - Devious Disguise #90 (12)",
+   "1_56": "The Queen - Wicked and Vain #56 (1)",
+   "2_26": "The Queen - Commanding Presence #26 (2)",
+   "2_27": "The Queen - Regal Monarch #27 (2)",
+   "2_93": "The Queen - Disguised Peddler #93 (2)",
+   "3_156": "The Queen - Mirror Seeker #156 (3)",
+   "3_57": "The Queen - Hateful Rival #57 (3)",
+   "4_156": "The Queen - Diviner #156 (4)",
+   "5_139": "The Queen - Cruelest of All #139 (5)",
+   "5_144": "The Queen - Fairest of All #144 (5)",
+   "5_148": "The Queen - Crown of the Council #148 (5)",
+   "7_74": "The Queen - Jealous Beauty #74 (7)",
+   "9_1": "The Queen - Conceited Ruler #1 (9)",
+   "9_149": "The Queen - Mirror Seeker #149 (9)",
+   "9_205": "The Queen - Conceited Ruler #205 (9)",
+   "9_219": "The Queen - Mirror Seeker #219 (9)",
+   "9_35": "The Queen - Wicked and Vain #35 (9)",
+   "9_7": "The Queen - Regal Monarch #7 (9)",
+   "P3_12": "The Queen - Mirror Seeker #12 (P3)",
+   "P3_3": "The Queen - Conceited Ruler #3 (P3)"
+  },
+  "target": "4_218"
+ },
+ "4|220|Ariel - Sonic Warrior": {
+  "lorcast": "crd_94501fb9ecad49e9a81cd51f7c31dac7",
+  "siblings": {
+   "10_17": "Ariel - Ethereal Voice #17 (10)",
+   "10_241": "Ariel - Ethereal Voice #241 (10)",
+   "12_18": "Ariel - Curious Traveler #18 (12)",
+   "14_156": "Ariel - Collector of Oddities #156 (14)",
+   "14_236": "Ariel - Collector of Oddities #236 (14)",
+   "1_1": "Ariel - On Human Legs #1 (1)",
+   "1_137": "Ariel - Whoseit Collector #137 (1)",
+   "1_2": "Ariel - Spectacular Singer #2 (1)",
+   "3_103": "Ariel - Adventurous Collector #103 (3)",
+   "4_139": "Ariel - Treasure Collector #139 (4)",
+   "4_174": "Ariel - Determined Mermaid #174 (4)",
+   "4_175": "Ariel - Sonic Warrior #175 (4)",
+   "4_3": "Ariel - Singing Mermaid #3 (4)",
+   "9_107": "Ariel - Adventurous Collector #107 (9)",
+   "9_15": "Ariel - Singing Mermaid #15 (9)",
+   "9_195": "Ariel - Sonic Warrior #195 (9)",
+   "9_196": "Ariel - Determined Mermaid #196 (9)",
+   "9_232": "Ariel - Adventurous Collector #232 (9)",
+   "CC1_1": "Ariel - Spectacular Singer #1 (CC1)",
+   "Coconut_1": "Ariel - \"Spectacular Singer\" #1 (Coconut)",
+   "P3_43": "Ariel - Curious Traveler #43 (P3)"
+  },
+  "target": "4_220"
+ },
+ "4|221|Piglet - Sturdy Swordsman": {
+  "lorcast": "crd_8ac9f95c19af4213b7c6aed341965206",
+  "siblings": {
+   "11_139": "Piglet - Entranced by Snow #139 (11)",
+   "11_147": "Piglet - Cocoa Maker #147 (11)",
+   "13_154": "Piglet - Hunny Mage Apprentice #154 (13)",
+   "2_18": "Piglet - Very Small Animal #18 (2)",
+   "3_16": "Piglet - Pooh Pirate Captain #16 (3)",
+   "3_223": "Piglet - Pooh Pirate Captain #223 (3)",
+   "4_191": "Piglet - Sturdy Swordsman #191 (4)"
+  },
+  "target": "4_221"
+ },
+ "4|4|Bruno Madrigal - Undetected Uncle": {
+  "lorcast": "crd_8d986fbd95984691b7fe1a27a5e110bc",
+  "siblings": {
+   "12_154": "Bruno Madrigal - Oasis Oracle #154 (12)",
+   "12_156": "Bruno Madrigal - Seeing the Future #156 (12)",
+   "12_218": "Bruno Madrigal - Oasis Oracle #218 (12)",
+   "4_38": "Bruno Madrigal - Out of the Shadows #38 (4)",
+   "4_39": "Bruno Madrigal - Undetected Uncle #39 (4)",
+   "8_20": "Bruno Madrigal - Singing Seer #20 (8)",
+   "8_51": "Bruno Madrigal - Single-Minded #51 (8)",
+   "9_0": "Bruno Madrigal - Undetected Uncle #0 (9)"
+  },
+  "target": "D23_4"
+ },
+ "4|7|Mickey Mouse - Playful Sorcerer": {
+  "lorcast": "crd_db6db54405ff449ba819ed521fae7df0",
+  "siblings": {
+   "10_160": "Mickey Mouse - Detective #160 (10)",
+   "10_23": "Mickey Mouse - Amber Champion #23 (10)",
+   "11_159": "Mickey Mouse - Bob Cratchit #159 (11)",
+   "11_219": "Mickey Mouse - Bob Cratchit #219 (11)",
+   "11_91": "Mickey Mouse - Snowboard Ace #91 (11)",
+   "12_26": "Mickey Mouse - Expedition Leader #26 (12)",
+   "12_52": "Mickey Mouse - Experienced Traveler #52 (12)",
+   "13_155": "Mickey Mouse - Inquisitive Explorer #155 (13)",
+   "14_23": "Mickey Mouse - Best in Town #23 (14)",
+   "14_241": "Mickey Mouse - Best in Town #241 (14)",
+   "1_115": "Mickey Mouse - Brave Little Tailor #115 (1)",
+   "1_154": "Mickey Mouse - Detective #154 (1)",
+   "1_186": "Mickey Mouse - Musketeer #186 (1)",
+   "1_210": "Mickey Mouse - Artful Rogue #210 (1)",
+   "1_88": "Mickey Mouse - Artful Rogue #88 (1)",
+   "2_13": "Mickey Mouse - Friendly Face #13 (2)",
+   "4_15": "Mickey Mouse - Leader of the Band #15 (4)",
+   "4_16": "Mickey Mouse - Musketeer Captain #16 (4)",
+   "4_187": "Mickey Mouse - Playful Sorcerer #187 (4)",
+   "4_225": "Mickey Mouse - Playful Sorcerer #225 (4)",
+   "5_112": "Mickey Mouse - Enthusiastic Dancer #112 (5)",
+   "5_176": "Mickey Mouse - Food Fight Defender #176 (5)",
+   "6_103": "Mickey Mouse - Pirate Captain #103 (6)",
+   "6_115": "Mickey Mouse - Courageous Sailor #115 (6)",
+   "6_187": "Mickey Mouse - Night Watch #187 (6)",
+   "7_200": "Mickey Mouse - Inspirational Warrior #200 (7)",
+   "7_221": "Mickey Mouse - Inspirational Warrior #221 (7)",
+   "8_199": "Mickey Mouse - Giant Mouse #199 (8)",
+   "9_111": "Mickey Mouse - Brave Little Prince #111 (9)",
+   "9_242": "Mickey Mouse - Brave Little Prince #242 (9)",
+   "Coconut_13": "Mickey Mouse - \"Brave Little Tailor\" #13 (Coconut)",
+   "D23_1": "Mickey Mouse - Brave Little Tailor #1 (D23)",
+   "P1_1": "Mickey Mouse - Brave Little Tailor #1 (P1)",
+   "P1_11": "Mickey Mouse - Musketeer #11 (P1)",
+   "P1_18": "Mickey Mouse - Friendly Face #18 (P1)",
+   "P1_34": "Mickey Mouse - Leader of the Band #34 (P1)",
+   "P1_8": "Mickey Mouse - Detective #8 (P1)",
+   "P2_18": "Mickey Mouse - Pirate Captain #18 (P2)",
+   "P3_13": "Mickey Mouse - Pirate Captain #13 (P3)",
+   "Q3_1": "Mickey Mouse - Rescued from the Entrance #1 (Q3)"
+  },
+  "target": "D23_7"
+ },
+ "5|205|Prince Naveen - Ukulele Player": {
+  "lorcast": "crd_74f050d47ef34391ba29b8c521450dac",
+  "siblings": {
+   "11_173": "Prince Naveen - Bundled Up #173 (11)",
+   "2_191": "Prince Naveen - Penniless Royal #191 (2)",
+   "5_3": "Prince Naveen - Ukulele Player #3 (5)",
+   "6_10": "Prince Naveen - Carefree Explorer #10 (6)",
+   "6_9": "Prince Naveen - Vigilant First Mate #9 (6)",
+   "9_182": "Prince Naveen - Penniless Royal #182 (9)"
+  },
+  "target": "5_205"
+ },
+ "5|206|Vanellope von Schweetz - Sugar Rush Princess": {
+  "lorcast": "crd_6d0b490fddd34aab828b26cb90a827d6",
+  "siblings": {
+   "5_124": "Vanellope von Schweetz - Random Roster Racer #124 (5)",
+   "5_19": "Vanellope von Schweetz - Sugar Rush Princess #19 (5)",
+   "5_6": "Vanellope von Schweetz - Sugar Rush Champ #6 (5)",
+   "5_9": "Vanellope von Schweetz - Candy Mechanic #9 (5)"
+  },
+  "target": "5_206"
+ },
+ "5|208|Archimedes - Electrified Owl": {
+  "lorcast": "crd_cb38cec5fa8e49139bb0377111d6d048",
+  "siblings": {
+   "14_210": "Archimedes - Messenger Owl #210 (14)",
+   "14_41": "Archimedes - Has Had Enough #41 (14)",
+   "14_58": "Archimedes - Messenger Owl #58 (14)",
+   "1_36": "Archimedes - Highly Educated Owl #36 (1)",
+   "5_39": "Archimedes - Exasperated Owl #39 (5)",
+   "5_47": "Archimedes - Electrified Owl #47 (5)",
+   "7_76": "Archimedes - Exceptional Owl #76 (7)",
+   "8_113": "Archimedes - Resourceful Owl #113 (8)",
+   "P2_34": "Archimedes - Resourceful Owl #34 (P2)"
+  },
+  "target": "5_208"
+ },
+ "5|209|Olaf - Happy Passenger": {
+  "lorcast": "crd_19b1f802f23a4673aac60e04df0fb2ba",
+  "siblings": {
+   "10_57": "Olaf - Helping Hand #57 (10)",
+   "11_122": "Olaf - Snowman of Action #122 (11)",
+   "1_52": "Olaf - Friendly Snowman #52 (1)",
+   "4_149": "Olaf - Carrot Enthusiast #149 (4)",
+   "4_150": "Olaf - Trusting Companion #150 (4)",
+   "5_50": "Olaf - Happy Passenger #50 (5)",
+   "8_156": "Olaf - Recapping the Story #156 (8)",
+   "9_55": "Olaf - Friendly Snowman #55 (9)"
+  },
+  "target": "5_209"
+ },
+ "5|211|Clarabelle - Light on Her Hooves": {
+  "lorcast": "crd_8dbe711cfb4541309eb32cf37fe48997",
+  "siblings": {
+   "14_160": "Clarabelle - Out for a Stroll #160 (14)",
+   "5_84": "Clarabelle - Light on Her Hooves #84 (5)",
+   "5_86": "Clarabelle - Clumsy Guest #86 (5)",
+   "5_90": "Clarabelle - Contented Wallflower #90 (5)",
+   "7_153": "Clarabelle - News Reporter #153 (7)"
+  },
+  "target": "5_211"
+ },
+ "5|212|Scar - Vengeful Lion": {
+  "lorcast": "crd_e382f2cee40343d7ae3faed897045a66",
+  "siblings": {
+   "10_153": "Scar - Eerily Prepared #153 (10)",
+   "13_194": "Scar - Created by the Vine #194 (13)",
+   "13_243": "Scar - Created by the Vine #243 (13)",
+   "1_122": "Scar - Fiery Usurper #122 (1)",
+   "1_123": "Scar - Shameless Firebrand #123 (1)",
+   "1_158": "Scar - Mastermind #158 (1)",
+   "2_125": "Scar - Vicious Cheater #125 (2)",
+   "5_109": "Scar - Betrayer #109 (5)",
+   "5_93": "Scar - Vengeful Lion #93 (5)",
+   "6_127": "Scar - Heartless Hunter #127 (6)",
+   "6_47": "Scar - Tempestuous Lion #47 (6)",
+   "9_175": "Scar - Finally King #175 (9)",
+   "9_239": "Scar - Finally King #239 (9)",
+   "Coconut_17": "Scar - \"Finally King\" #17 (Coconut)",
+   "P2_14": "Scar - Heartless Hunter #14 (P2)",
+   "P3_21": "Scar - Eerily Prepared #21 (P3)"
+  },
+  "target": "5_212"
+ },
+ "5|214|Donald Duck - Pie Slinger": {
+  "lorcast": "crd_306fb0ac65b44f289a2cbacac51ba9fe",
+  "siblings": {
+   "10_121": "Donald Duck - Ruby Champion #121 (10)",
+   "10_172": "Donald Duck - Ghost Hunter #172 (10)",
+   "11_105": "Donald Duck - Nephew Fred #105 (11)",
+   "11_178": "Donald Duck - Along for the Ride #178 (11)",
+   "11_220": "Donald Duck - Along for the Ride #220 (11)",
+   "11_93": "Donald Duck - Fred Honeywell #93 (11)",
+   "12_212": "Donald Duck - Distracted Traveler #212 (12)",
+   "12_84": "Donald Duck - Distracted Traveler #84 (12)",
+   "13_124": "Donald Duck - Vineling Rider #124 (13)",
+   "14_110": "Donald Duck - Taxi Driver #110 (14)",
+   "1_108": "Donald Duck - Boisterous Fowl #108 (1)",
+   "1_144": "Donald Duck - Strutting His Stuff #144 (1)",
+   "1_177": "Donald Duck - Musketeer #177 (1)",
+   "2_106": "Donald Duck - Not Again! #106 (2)",
+   "2_178": "Donald Duck - Deep-Sea Diver #178 (2)",
+   "2_77": "Donald Duck - Perfect Gentleman #77 (2)",
+   "2_78": "Donald Duck - Sleepwalker #78 (2)",
+   "4_179": "Donald Duck - Buccaneer #179 (4)",
+   "4_8": "Donald Duck - Musketeer Soldier #8 (4)",
+   "5_107": "Donald Duck - Pie Slinger #107 (5)",
+   "5_122": "Donald Duck - Daisy's Date #122 (5)",
+   "5_155": "Donald Duck - Focused Flatfoot #155 (5)",
+   "6_80": "Donald Duck - First Mate #80 (6)",
+   "7_209": "Donald Duck - Flustered Sorcerer #209 (7)",
+   "7_73": "Donald Duck - Flustered Sorcerer #73 (7)",
+   "7_98": "Donald Duck - Lively Pirate #98 (7)",
+   "8_37": "Donald Duck - Coin Collector #37 (8)",
+   "9_83": "Donald Duck - Sleepwalker #83 (9)",
+   "9_85": "Donald Duck - Perfect Gentleman #85 (9)",
+   "Coconut_4": "Donald Duck - \"Fred Honeywell\" #4 (Coconut)",
+   "DIS_2": "Donald Duck - Pie Slinger #2 (DIS)",
+   "P1_13": "Donald Duck - Musketeer #13 (P1)",
+   "P3_15": "Donald Duck - Buccaneer #15 (P3)"
+  },
+  "target": "5_214"
+ },
+ "5|215|Robin Hood - Sharpshooter": {
+  "lorcast": "crd_d08869cde8294b0b9f73d0f7192e2335",
+  "siblings": {
+   "10_171": "Robin Hood - Ephemeral Archer #171 (10)",
+   "10_221": "Robin Hood - Ephemeral Archer #221 (10)",
+   "12_137": "Robin Hood - Desert Wanderer #137 (12)",
+   "13_159": "Robin Hood - Created by the Vine #159 (13)",
+   "1_157": "Robin Hood - Unrivaled Archer #157 (1)",
+   "2_193": "Robin Hood - Capable Fighter #193 (2)",
+   "3_189": "Robin Hood - Beloved Outlaw #189 (3)",
+   "3_190": "Robin Hood - Champion of Sherwood #190 (3)",
+   "3_221": "Robin Hood - Champion of Sherwood #221 (3)",
+   "3_84": "Robin Hood - Daydreamer #84 (3)",
+   "5_118": "Robin Hood - Sharpshooter #118 (5)",
+   "5_69": "Robin Hood - Timely Contestant #69 (5)",
+   "5_77": "Robin Hood - Archery Contestant #77 (5)",
+   "5_88": "Robin Hood - Sneaky Sleuth #88 (5)",
+   "7_170": "Robin Hood - Eye for Detail #170 (7)",
+   "9_162": "Robin Hood - Unrivaled Archer #162 (9)",
+   "9_177": "Robin Hood - Champion of Sherwood #177 (9)",
+   "9_184": "Robin Hood - Capable Fighter #184 (9)",
+   "9_220": "Robin Hood - Capable Fighter #220 (9)",
+   "9_70": "Robin Hood - Daydreamer #70 (9)",
+   "Coconut_5": "Robin Hood - \"Sneaky Sleuth\" #5 (Coconut)",
+   "P1_17": "Robin Hood - Capable Fighter #17 (P1)",
+   "P1_6": "Robin Hood - Unrivaled Archer #6 (P1)"
+  },
+  "target": "5_215"
+ },
+ "5|217|Mufasa - Ruler of Pride Rock": {
+  "lorcast": "crd_ca78ff510359490a862b871b577a5fec",
+  "siblings": {
+   "1_155": "Mufasa - King of the Pride Lands #155 (1)",
+   "2_14": "Mufasa - Betrayed Leader #14 (2)",
+   "3_185": "Mufasa - Champion of the Pride Lands #185 (3)",
+   "5_150": "Mufasa - Ruler of Pride Rock #150 (5)",
+   "7_196": "Mufasa - Respected King #196 (7)",
+   "7_79": "Mufasa - Among the Stars #79 (7)",
+   "9_144": "Mufasa - King of the Pride Lands #144 (9)",
+   "Coconut_8": "Mufasa - \"Ruler of Pride Rock\" #8 (Coconut)"
+  },
+  "target": "5_217"
+ },
+ "5|218|King Candy - Sweet Abomination": {
+  "lorcast": "crd_9c2a04a39aee4b989bf2b1f18bf923ba",
+  "siblings": {
+   "5_137": "King Candy - Sovereign of Sugar #137 (5)",
+   "5_154": "King Candy - Sweet Abomination #154 (5)",
+   "7_20": "King Candy - Royal Racer #20 (7)",
+   "8_23": "King Candy - Sugar Rush Nightmare #23 (8)"
+  },
+  "target": "5_218"
+ },
+ "5|220|Snow White - Fair-Hearted": {
+  "lorcast": "crd_222e3894d8c04d2899b047a97912b5c6",
+  "siblings": {
+   "12_37": "Snow White - Merry as the Morning #37 (12)",
+   "2_206": "Snow White - Well Wisher #206 (2)",
+   "2_23": "Snow White - Lost in the Forest #23 (2)",
+   "2_24": "Snow White - Unexpected Houseguest #24 (2)",
+   "2_25": "Snow White - Well Wisher #25 (2)",
+   "5_183": "Snow White - Fair-Hearted #183 (5)",
+   "7_33": "Snow White - Fairest in the Land #33 (7)",
+   "Coconut_11": "Snow White - \"Merry as the Morning\" #11 (Coconut)",
+   "P2_23": "Snow White - Fairest in the Land #23 (P2)",
+   "P2_42": "Snow White - Unexpected Houseguest #42 (P2)"
+  },
+  "target": "5_220"
+ },
+ "5|221|Arthur - King Victorious": {
+  "lorcast": "crd_ad336bbf94b74813aa25312a57af4525",
+  "siblings": {
+   "14_172": "Arthur - Merlin's Assistant #172 (14)",
+   "14_185": "Arthur - Novice Blacksmith #185 (14)",
+   "14_193": "Arthur - Jousting Knight #193 (14)",
+   "2_207": "Arthur - Wizard's Apprentice #207 (2)",
+   "2_35": "Arthur - Wizard's Apprentice #35 (2)",
+   "2_69": "Arthur - Trained Swordsman #69 (2)",
+   "5_121": "Arthur - Novice Sparrow #121 (5)",
+   "5_190": "Arthur - Wart #190 (5)",
+   "5_194": "Arthur - King Victorious #194 (5)",
+   "8_168": "Arthur - Determined Squire #168 (8)",
+   "RPH_3": "Arthur - Novice Blacksmith #3 (RPH)"
+  },
+  "target": "5_221"
+ },
+ "5|5|Vanellope von Schweetz - Sugar Rush Princess": {
+  "lorcast": "crd_b2e4820cbbda4610b54f3e9c00fa4576",
+  "siblings": {
+   "6_110": "Vanellope Von Schweetz - Gutsy Go-Getter #110 (6)",
+   "8_124": "Vanellope Von Schweetz - Spunky Speedster #124 (8)"
+  },
+  "target": "D23_5"
+ },
+ "6|205|Chip 'n' Dale - Recovery Rangers": {
+  "lorcast": "crd_c1cd26316f4948a382770ffb29440699",
+  "siblings": {
+   "6_14": "Chip 'n' Dale - Recovery Rangers #14 (6)"
+  },
+  "target": "6_205"
+ },
+ "6|206|Tiana - Restaurant Owner": {
+  "lorcast": "crd_4dfb12a1e5844317a783074a548bc8c7",
+  "siblings": {
+   "11_205": "Tiana - Warm and Happy #205 (11)",
+   "11_5": "Tiana - Warm and Happy #5 (11)",
+   "14_176": "Tiana - Restauranteur #176 (14)",
+   "14_196": "Tiana - Party Hostess #196 (14)",
+   "14_220": "Tiana - Restauranteur #220 (14)",
+   "14_239": "Tiana - Party Hostess #239 (14)",
+   "2_196": "Tiana - Celebrating Princess #196 (2)",
+   "2_197": "Tiana - Diligent Waitress #197 (2)",
+   "2_94": "Tiana - True Princess #94 (2)",
+   "6_16": "Tiana - Restaurant Owner #16 (6)",
+   "8_9": "Tiana - Natural Talent #9 (8)",
+   "9_179": "Tiana - Diligent Waitress #179 (9)"
+  },
+  "target": "6_206"
+ },
+ "6|208|Rafiki - Ethereal Guide": {
+  "lorcast": "crd_d5432572fd3d4dfc95b01b682c71943c",
+  "siblings": {
+   "1_54": "Rafiki - Mysterious Sage #54 (1)",
+   "3_54": "Rafiki - Mystical Fighter #54 (3)",
+   "5_55": "Rafiki - Shaman Duelist #55 (5)",
+   "6_42": "Rafiki - Shaman of the Savanna #42 (6)",
+   "6_52": "Rafiki - Ethereal Guide #52 (6)",
+   "9_36": "Rafiki - Mystical Fighter #36 (9)"
+  },
+  "target": "6_208"
+ },
+ "6|209|Yzma - Conniving Chemist": {
+  "lorcast": "crd_b8f5f89ae4fa49e29637b1fffd9c9e4c",
+  "siblings": {
+   "13_110": "Yzma - Choosy Customer #110 (13)",
+   "1_60": "Yzma - Alchemist #60 (1)",
+   "2_60": "Yzma - Scary Beyond All Reason #60 (2)",
+   "2_61": "Yzma - Without Beauty Sleep #61 (2)",
+   "5_184": "Yzma - Unjustly Treated #184 (5)",
+   "6_56": "Yzma - Conniving Chemist #56 (6)",
+   "7_101": "Yzma - Exasperated Schemer #101 (7)",
+   "7_59": "Yzma - Transformed Kitten #59 (7)",
+   "7_68": "Yzma - Above It All #68 (7)",
+   "8_68": "Yzma - On Edge #68 (8)",
+   "P1_10": "Yzma - Alchemist #10 (P1)",
+   "Q3_7": "Yzma - Made by the Vine #7 (Q3)"
+  },
+  "target": "6_209"
+ },
+ "6|211|Daisy Duck - Pirate Captain": {
+  "lorcast": "crd_21bfac43fba64c06ab62139f3befd6c1",
+  "siblings": {
+   "10_141": "Daisy Duck - Ghost Finder #141 (10)",
+   "10_154": "Daisy Duck - Paranormal Investigator #154 (10)",
+   "10_158": "Daisy Duck - Sapphire Champion #158 (10)",
+   "10_217": "Daisy Duck - Ghost Finder #217 (10)",
+   "11_144": "Daisy Duck - Isabel #144 (11)",
+   "12_115": "Daisy Duck - Trendy Traveler #115 (12)",
+   "12_216": "Daisy Duck - Trendy Traveler #216 (12)",
+   "14_149": "Daisy Duck - Savvy Investor #149 (14)",
+   "14_217": "Daisy Duck - Savvy Investor #217 (14)",
+   "2_76": "Daisy Duck - Secret Agent #76 (2)",
+   "4_6": "Daisy Duck - Lovely Lady #6 (4)",
+   "4_7": "Daisy Duck - Musketeer Spy #7 (4)",
+   "5_111": "Daisy Duck - Spotless Food-Fighter #111 (5)",
+   "5_16": "Daisy Duck - Donald's Date #16 (5)",
+   "6_81": "Daisy Duck - Pirate Captain #81 (6)",
+   "7_108": "Daisy Duck - Multitalented Pirate #108 (7)",
+   "9_11": "Daisy Duck - Musketeer Spy #11 (9)",
+   "9_93": "Daisy Duck - Secret Agent #93 (9)",
+   "P3_16": "Daisy Duck - Pirate Captain #16 (P3)",
+   "P3_23": "Daisy Duck - Paranormal Investigator #23 (P3)",
+   "P3_24": "Daisy Duck - Paranormal Investigator #24 (P3)",
+   "P4_7": "Daisy Duck - Paranormal Investigator #7 (P4)",
+   "P4_8": "Daisy Duck - Paranormal Investigator #8 (P4)"
+  },
+  "target": "6_211"
+ },
+ "6|212|Basil - Disguised Detective": {
+  "lorcast": "crd_03fecbc6607a4948a586ccf4f0915c79",
+  "siblings": {
+   "10_179": "Basil - Tenacious Mouse #179 (10)",
+   "2_138": "Basil - Great Mouse Detective #138 (2)",
+   "2_139": "Basil - Of Baker Street #139 (2)",
+   "2_140": "Basil - Perceptive Investigator #140 (2)",
+   "5_153": "Basil - Practiced Detective #153 (5)",
+   "6_79": "Basil - Hypnotized Mouse #79 (6)",
+   "6_91": "Basil - Disguised Detective #91 (6)",
+   "7_93": "Basil - Secret Informer #93 (7)",
+   "8_86": "Basil - Undercover Detective #86 (8)"
+  },
+  "target": "6_212"
+ },
+ "6|214|Raya - Kumandran Rider": {
+  "lorcast": "crd_b1ea1c67fc224e968a4906149590585c",
+  "siblings": {
+   "14_177": "Raya - Determined Explorer #177 (14)",
+   "14_240": "Raya - Determined Explorer #240 (14)",
+   "2_122": "Raya - Headstrong #122 (2)",
+   "2_123": "Raya - Leader of Heart #123 (2)",
+   "2_124": "Raya - Warrior of Kumandra #124 (2)",
+   "4_121": "Raya - Fierce Protector #121 (4)",
+   "4_122": "Raya - Guardian of the Dragon Gem #122 (4)",
+   "4_193": "Raya - Unstoppable Force #193 (4)",
+   "6_107": "Raya - Kumandran Rider #107 (6)",
+   "7_186": "Raya - Guidance Seeker #186 (7)",
+   "8_100": "Raya - Infiltration Expert #100 (8)",
+   "9_127": "Raya - Headstrong #127 (9)"
+  },
+  "target": "6_214"
+ },
+ "6|215|Tigger - In the Crow's Nest": {
+  "lorcast": "crd_865641f3cac34a65a36bb2404f4e39dd",
+  "siblings": {
+   "11_208": "Tigger - Bouncing All the Way #208 (11)",
+   "11_37": "Tigger - Bouncing All the Way #37 (11)",
+   "13_126": "Tigger - Hunny Barbarian #126 (13)",
+   "1_127": "Tigger - Wonderful Thing #127 (1)",
+   "2_127": "Tigger - One of a Kind #127 (2)",
+   "6_126": "Tigger - In the Crow's Nest #126 (6)",
+   "P4_12": "Tigger - Hunny Barbarian #12 (P4)"
+  },
+  "target": "6_215"
+ },
+ "6|217|Gadget Hackwrench - Brilliant Bosun": {
+  "lorcast": "crd_ae7e15af9559439ba734caac9aa567e5",
+  "siblings": {
+   "12_145": "Gadget Hackwrench - Resourceful Mechanic #145 (12)",
+   "12_147": "Gadget Hackwrench - Finder of Lost Parts #147 (12)",
+   "6_139": "Gadget Hackwrench - Creative Thinker #139 (6)",
+   "6_140": "Gadget Hackwrench - Brilliant Bosun #140 (6)",
+   "6_151": "Gadget Hackwrench - Perceptive Mouse #151 (6)",
+   "8_99": "Gadget Hackwrench - Quirky Scientist #99 (8)"
+  },
+  "target": "6_217"
+ },
+ "6|218|Baymax - Personal Healthcare Companion": {
+  "lorcast": "crd_7a1524eb2f994287ab6de2e677431724",
+  "siblings": {
+   "14_140": "Baymax - Qualified Physician #140 (14)",
+   "14_158": "Baymax - Amped Up #158 (14)",
+   "14_213": "Baymax - Lab Assistant #213 (14)",
+   "14_237": "Baymax - Amped Up #237 (14)",
+   "14_85": "Baymax - Lab Assistant #85 (14)",
+   "6_156": "Baymax - Personal Healthcare Companion #156 (6)",
+   "6_157": "Baymax - Armored Companion #157 (6)",
+   "7_104": "Baymax - Giant Robot #104 (7)",
+   "7_175": "Baymax - Upgraded Robot #175 (7)",
+   "7_87": "Baymax - Low Battery #87 (7)",
+   "cp_9": "Baymax - Armored Companion #9 (cp)"
+  },
+  "target": "6_218"
+ },
+ "6|220|Wreck-It Ralph - Ham Hands": {
+  "lorcast": "crd_98e2f67c2ee14092be9f89b31f20db4e",
+  "siblings": {
+   "5_104": "Wreck-It Ralph - Demolition Dude #104 (5)",
+   "5_21": "Wreck-It Ralph - Admiral Underpants #21 (5)",
+   "6_190": "Wreck-It Ralph - Ham Hands #190 (6)",
+   "7_27": "Wreck-It Ralph - Hero's Duty #27 (7)",
+   "8_135": "Wreck-It Ralph - Back Seat Driver #135 (8)",
+   "8_206": "Wreck-It Ralph - Big Lug #206 (8)",
+   "8_24": "Wreck-It Ralph - Big Lug #24 (8)"
+  },
+  "target": "6_220"
+ },
+ "6|221|Captain Amelia - Commander of the Legacy": {
+  "lorcast": "crd_eb10018264004dc59f9bf0f31295d757",
+  "siblings": {
+   "3_138": "Captain Amelia - First in Command #138 (3)",
+   "6_192": "Captain Amelia - Commander of the Legacy #192 (6)"
+  },
+  "target": "6_221"
+ },
+ "6|3|Jasmine - Royal Seafarer": {
+  "lorcast": "crd_f03ca16e877d48388ae735b3a78798a1",
+  "siblings": {
+   "10_149": "Jasmine - Soothing Princess #149 (10)",
+   "13_20": "Jasmine - Vine Expert #20 (13)",
+   "13_208": "Jasmine - Vine Expert #208 (13)",
+   "1_148": "Jasmine - Disguised #148 (1)",
+   "1_149": "Jasmine - Queen of Agrabah #149 (1)",
+   "2_151": "Jasmine - Heir of Agrabah #151 (2)",
+   "4_212": "Jasmine - Desert Warrior #212 (4)",
+   "4_78": "Jasmine - Desert Warrior #78 (4)",
+   "6_106": "Jasmine - Rebellious Princess #106 (6)",
+   "6_70": "Jasmine - Royal Seafarer #70 (6)",
+   "6_84": "Jasmine - Royal Commodore #84 (6)",
+   "7_173": "Jasmine - Inspired Researcher #173 (7)",
+   "8_162": "Jasmine - Resourceful Infiltrator #162 (8)",
+   "8_171": "Jasmine - Steady Strategist #171 (8)",
+   "8_221": "Jasmine - Steady Strategist #221 (8)",
+   "9_155": "Jasmine - Heir of Agrabah #155 (9)",
+   "9_178": "Jasmine - Fearless Princess #178 (9)",
+   "9_240": "Jasmine - Fearless Princess #240 (9)",
+   "P3_26": "Jasmine - Soothing Princess #26 (P3)"
+  },
+  "target": "CC1_3"
+ },
+ "6|4|Simba - Pride Protector": {
+  "lorcast": "crd_57f0cec68b0a49d7879d72637f8cb9e5",
+  "siblings": {
+   "10_20": "Simba - King in the Making #20 (10)",
+   "10_224": "Simba - King in the Making #224 (10)",
+   "11_23": "Simba - Playful Pouncer #23 (11)",
+   "1_188": "Simba - Future King #188 (1)",
+   "1_189": "Simba - Returned King #189 (1)",
+   "1_190": "Simba - Rightful Heir #190 (1)",
+   "1_20": "Simba - Protective Cub #20 (1)",
+   "1_215": "Simba - Returned King #215 (1)",
+   "3_123": "Simba - Scrappy Cub #123 (3)",
+   "3_192": "Simba - Fighting Prince #192 (3)",
+   "3_193": "Simba - Rightful King #193 (3)",
+   "5_125": "Simba - Adventurous Successor #125 (5)",
+   "5_173": "Simba - Lost Prince #173 (5)",
+   "5_192": "Simba - Son of Mufasa #192 (5)",
+   "6_20": "Simba - Pride Protector #20 (6)",
+   "6_5": "Simba - Happy-Go-Lucky #5 (6)",
+   "9_105": "Simba - Scrappy Cub #105 (9)",
+   "C2_8": "Simba - Pride Protector #8 (C2)"
+  },
+  "target": "C2_4"
+ },
+ "6|6|Oswald - The Lucky Rabbit": {
+  "lorcast": "crd_9093f79568f941ccaf0f4708a1b74133",
+  "siblings": {
+   "6_142": "Oswald - The Lucky Rabbit #142 (6)"
+  },
+  "target": "D23_6"
+ },
+ "6|8|Simba - Pride Protector": {
+  "lorcast": "crd_1cf3dd6de9ac4bc6b0a1ef39f7e6085f",
+  "siblings": {
+   "10_20": "Simba - King in the Making #20 (10)",
+   "10_224": "Simba - King in the Making #224 (10)",
+   "11_23": "Simba - Playful Pouncer #23 (11)",
+   "1_188": "Simba - Future King #188 (1)",
+   "1_189": "Simba - Returned King #189 (1)",
+   "1_190": "Simba - Rightful Heir #190 (1)",
+   "1_20": "Simba - Protective Cub #20 (1)",
+   "1_215": "Simba - Returned King #215 (1)",
+   "3_123": "Simba - Scrappy Cub #123 (3)",
+   "3_192": "Simba - Fighting Prince #192 (3)",
+   "3_193": "Simba - Rightful King #193 (3)",
+   "5_125": "Simba - Adventurous Successor #125 (5)",
+   "5_173": "Simba - Lost Prince #173 (5)",
+   "5_192": "Simba - Son of Mufasa #192 (5)",
+   "6_20": "Simba - Pride Protector #20 (6)",
+   "6_5": "Simba - Happy-Go-Lucky #5 (6)",
+   "9_105": "Simba - Scrappy Cub #105 (9)",
+   "C2_4": "Simba - Pride Protector #4 (C2)"
+  },
+  "target": "C2_8"
+ },
+ "6|9|Baymax - Armored Companion": {
+  "lorcast": "crd_361b2bbfc70b4eb5a934fc18f4653371",
+  "siblings": {
+   "14_140": "Baymax - Qualified Physician #140 (14)",
+   "14_158": "Baymax - Amped Up #158 (14)",
+   "14_213": "Baymax - Lab Assistant #213 (14)",
+   "14_237": "Baymax - Amped Up #237 (14)",
+   "14_85": "Baymax - Lab Assistant #85 (14)",
+   "6_156": "Baymax - Personal Healthcare Companion #156 (6)",
+   "6_157": "Baymax - Armored Companion #157 (6)",
+   "6_218": "Baymax - Personal Healthcare Companion #218 (6)",
+   "7_104": "Baymax - Giant Robot #104 (7)",
+   "7_175": "Baymax - Upgraded Robot #175 (7)",
+   "7_87": "Baymax - Low Battery #87 (7)"
+  },
+  "target": "cp_9"
+ },
+ "7|16|Mad Hatter - Unruly Eccentric": {
+  "lorcast": "crd_b01c656daf06443fb63d76d9df3ff108",
+  "siblings": {
+   "1_86": "Mad Hatter - Gracious Host #86 (1)",
+   "6_59": "Mad Hatter - Eccentric Host #59 (6)",
+   "7_213": "Mad Hatter - Unruly Eccentric #213 (7)",
+   "7_94": "Mad Hatter - Unruly Eccentric #94 (7)"
+  },
+  "target": "D23_16"
+ },
+ "7|205|Aurora - Waking Beauty": {
+  "lorcast": "crd_54102dba80604a609eed679b7f33fad3",
+  "siblings": {
+   "14_19": "Aurora - Delightful Musician #19 (14)",
+   "14_223": "Aurora - Delightful Musician #223 (14)",
+   "1_138": "Aurora - Briar Rose #138 (1)",
+   "1_139": "Aurora - Dreaming Guardian #139 (1)",
+   "1_140": "Aurora - Regal Princess #140 (1)",
+   "1_213": "Aurora - Dreaming Guardian #213 (1)",
+   "4_140": "Aurora - Lore Guardian #140 (4)",
+   "4_141": "Aurora - Tranquil Princess #141 (4)",
+   "7_14": "Aurora - Waking Beauty #14 (7)",
+   "9_153": "Aurora - Dreaming Guardian #153 (9)",
+   "9_154": "Aurora - Tranquil Princess #154 (9)",
+   "9_161": "Aurora - Regal Princess #161 (9)",
+   "9_206": "Aurora - Holding Court #206 (9)",
+   "9_6": "Aurora - Holding Court #6 (9)"
+  },
+  "target": "7_205"
+ },
+ "7|206|Mirabel Madrigal - Musically Talented": {
+  "lorcast": "crd_dbecb4ca526f46ac8faa1a361f1c8bdf",
+  "siblings": {
+   "12_142": "Mirabel Madrigal - Resourceful Daughter #142 (12)",
+   "13_25": "Mirabel Madrigal - Family Guardian #25 (13)",
+   "4_18": "Mirabel Madrigal - Gift of the Family #18 (4)",
+   "4_19": "Mirabel Madrigal - Prophecy Finder #19 (4)",
+   "5_14": "Mirabel Madrigal - Family Gatherer #14 (5)",
+   "7_13": "Mirabel Madrigal - Hopeful Dreamer #13 (7)",
+   "7_35": "Mirabel Madrigal - Musically Talented #35 (7)",
+   "8_10": "Mirabel Madrigal - Curious Child #10 (8)",
+   "P2_7": "Mirabel Madrigal - Family Gatherer #7 (P2)"
+  },
+  "target": "7_206"
+ },
+ "7|207|Bolt - Superdog": {
+  "lorcast": "crd_e8863a1965284a3bad897ee8614d2866",
+  "siblings": {
+   "7_18": "Bolt - Dependable Friend #18 (7)",
+   "7_184": "Bolt - Headstrong Dog #184 (7)",
+   "7_223": "Bolt - Superdog #223 (7)",
+   "7_4": "Bolt - Superdog #4 (7)",
+   "8_29": "Bolt - Down but Not Out #29 (8)"
+  },
+  "target": "7_207"
+ },
+ "7|209|Donald Duck - Flustered Sorcerer": {
+  "lorcast": "crd_ac531a6c2f3046d3adcffbd1b1e5228e",
+  "siblings": {
+   "10_121": "Donald Duck - Ruby Champion #121 (10)",
+   "10_172": "Donald Duck - Ghost Hunter #172 (10)",
+   "11_105": "Donald Duck - Nephew Fred #105 (11)",
+   "11_178": "Donald Duck - Along for the Ride #178 (11)",
+   "11_220": "Donald Duck - Along for the Ride #220 (11)",
+   "11_93": "Donald Duck - Fred Honeywell #93 (11)",
+   "12_212": "Donald Duck - Distracted Traveler #212 (12)",
+   "12_84": "Donald Duck - Distracted Traveler #84 (12)",
+   "13_124": "Donald Duck - Vineling Rider #124 (13)",
+   "14_110": "Donald Duck - Taxi Driver #110 (14)",
+   "1_108": "Donald Duck - Boisterous Fowl #108 (1)",
+   "1_144": "Donald Duck - Strutting His Stuff #144 (1)",
+   "1_177": "Donald Duck - Musketeer #177 (1)",
+   "2_106": "Donald Duck - Not Again! #106 (2)",
+   "2_178": "Donald Duck - Deep-Sea Diver #178 (2)",
+   "2_77": "Donald Duck - Perfect Gentleman #77 (2)",
+   "2_78": "Donald Duck - Sleepwalker #78 (2)",
+   "4_179": "Donald Duck - Buccaneer #179 (4)",
+   "4_8": "Donald Duck - Musketeer Soldier #8 (4)",
+   "5_107": "Donald Duck - Pie Slinger #107 (5)",
+   "5_122": "Donald Duck - Daisy's Date #122 (5)",
+   "5_155": "Donald Duck - Focused Flatfoot #155 (5)",
+   "5_214": "Donald Duck - Pie Slinger #214 (5)",
+   "6_80": "Donald Duck - First Mate #80 (6)",
+   "7_73": "Donald Duck - Flustered Sorcerer #73 (7)",
+   "7_98": "Donald Duck - Lively Pirate #98 (7)",
+   "8_37": "Donald Duck - Coin Collector #37 (8)",
+   "9_83": "Donald Duck - Sleepwalker #83 (9)",
+   "9_85": "Donald Duck - Perfect Gentleman #85 (9)",
+   "Coconut_4": "Donald Duck - \"Fred Honeywell\" #4 (Coconut)",
+   "DIS_2": "Donald Duck - Pie Slinger #2 (DIS)",
+   "P1_13": "Donald Duck - Musketeer #13 (P1)",
+   "P3_15": "Donald Duck - Buccaneer #15 (P3)"
+  },
+  "target": "7_209"
+ },
+ "7|210|Jafar - Newly Crowned": {
+  "lorcast": "crd_1cda76d2cbe84ccda25bd2dc1b21844b",
+  "siblings": {
+   "1_44": "Jafar - Keeper of Secrets #44 (1)",
+   "1_45": "Jafar - Wicked Sorcerer #45 (1)",
+   "2_183": "Jafar - Dreadnought #183 (2)",
+   "2_184": "Jafar - Royal Vizier #184 (2)",
+   "3_208": "Jafar - Striking Illusionist #208 (3)",
+   "3_41": "Jafar - Lamp Thief #41 (3)",
+   "3_42": "Jafar - Striking Illusionist #42 (3)",
+   "5_172": "Jafar - Tyrannical Hypnotist #172 (5)",
+   "6_193": "Jafar - Power-Hungry Vizier #193 (6)",
+   "7_190": "Jafar - Aspiring Ruler #190 (7)",
+   "7_51": "Jafar - Newly Crowned #51 (7)",
+   "8_74": "Jafar - High Sultan of Lorcana #74 (8)",
+   "9_181": "Jafar - Royal Vizier #181 (9)",
+   "9_38": "Jafar - Keeper of Secrets #38 (9)",
+   "9_59": "Jafar - Lamp Thief #59 (9)",
+   "P2_32": "Jafar - High Sultan of Lorcana #32 (P2)",
+   "P2_33": "Jafar - High Sultan of Lorcana #33 (P2)"
+  },
+  "target": "7_210"
+ },
+ "7|212|Tramp - Enterprising Dog": {
+  "lorcast": "crd_07d1ea2923ad44b9b2dddf78993e103b",
+  "siblings": {
+   "14_122": "Tramp - Quick on His Feet #122 (14)",
+   "7_10": "Tramp - Street-Smart Dog #10 (7)",
+   "7_110": "Tramp - Enterprising Dog #110 (7)",
+   "8_22": "Tramp - Dapper Rascal #22 (8)",
+   "8_87": "Tramp - Observant Guardian #87 (8)",
+   "RPH_2": "Tramp - Quick on His Feet #2 (RPH)"
+  },
+  "target": "7_212"
+ },
+ "7|213|Mad Hatter - Unruly Eccentric": {
+  "lorcast": "crd_6826d906dfc147e89f475f146034e75f",
+  "siblings": {
+   "1_86": "Mad Hatter - Gracious Host #86 (1)",
+   "6_59": "Mad Hatter - Eccentric Host #59 (6)",
+   "7_94": "Mad Hatter - Unruly Eccentric #94 (7)",
+   "D23_16": "Mad Hatter - Unruly Eccentric #16 (D23)"
+  },
+  "target": "7_213"
+ },
+ "7|214|Hiro Hamada - Armor Designer": {
+  "lorcast": "crd_434537e486234e2095f03c19628e07d4",
+  "siblings": {
+   "14_150": "Hiro Hamada - Pioneering Inventor #150 (14)",
+   "14_71": "Hiro Hamada - Versatile Inventor #71 (14)",
+   "6_145": "Hiro Hamada - Robotics Prodigy #145 (6)",
+   "6_154": "Hiro Hamada - Team Leader #154 (6)",
+   "7_90": "Hiro Hamada - Future Champion #90 (7)",
+   "7_96": "Hiro Hamada - Armor Designer #96 (7)",
+   "8_106": "Hiro Hamada - Intuitive Thinker #106 (8)",
+   "P2_24": "Hiro Hamada - Armor Designer #24 (P2)",
+   "P2_24B": "Hiro Hamada - Armor Designer #24B (P2)"
+  },
+  "target": "7_214"
+ },
+ "7|216|Ratigan - Nefarious Criminal": {
+  "lorcast": "crd_c43f19388b414266aeddb6cd78f7c020",
+  "siblings": {
+   "2_121": "Ratigan - Very Large Mouse #121 (2)",
+   "2_91": "Ratigan - Criminal Mastermind #91 (2)",
+   "5_113": "Ratigan - Raging Rat #113 (5)",
+   "5_123": "Ratigan - Party Crasher #123 (5)",
+   "7_143": "Ratigan - Nefarious Criminal #143 (7)",
+   "8_167": "Ratigan - Greedy Genius #167 (8)"
+  },
+  "target": "7_216"
+ },
+ "7|217|Belle - Mechanic Extraordinaire": {
+  "lorcast": "crd_0d38ed42e8f14a299f6efefb250350d3",
+  "siblings": {
+   "11_158": "Belle - Snowfield Strategist #158 (11)",
+   "11_236": "Belle - Snowfield Strategist #236 (11)",
+   "13_148": "Belle - Always Reading #148 (13)",
+   "14_212": "Belle - Reflective Writer #212 (14)",
+   "14_230": "Belle - Exceptional Writer #230 (14)",
+   "14_75": "Belle - Reflective Writer #75 (14)",
+   "14_90": "Belle - Exceptional Writer #90 (14)",
+   "1_141": "Belle - Inventive Engineer #141 (1)",
+   "1_142": "Belle - Strange but Special #142 (1)",
+   "1_214": "Belle - Strange but Special #214 (1)",
+   "2_71": "Belle - Bookworm #71 (2)",
+   "2_72": "Belle - Hidden Archer #72 (2)",
+   "4_36": "Belle - Accomplished Mystic #36 (4)",
+   "4_37": "Belle - Untrained Mystic #37 (4)",
+   "5_158": "Belle - Of the Ball #158 (5)",
+   "7_126": "Belle - Mechanic Extraordinaire #126 (7)",
+   "7_159": "Belle - Apprentice Inventor #159 (7)",
+   "9_156": "Belle - Inventive Engineer #156 (9)",
+   "9_226": "Belle - Accomplished Mystic #226 (9)",
+   "9_39": "Belle - Untrained Mystic #39 (9)",
+   "9_40": "Belle - Accomplished Mystic #40 (9)",
+   "P3_37": "Belle - Apprentice Inventor #37 (P3)",
+   "P3_41": "Belle - Accomplished Mystic #41 (P3)",
+   "P4_13": "Belle - Always Reading #13 (P4)"
+  },
+  "target": "7_217"
+ },
+ "7|219|Tamatoa - Happy as a Clam": {
+  "lorcast": "crd_f2493d13b19a45559af0e7ce96f079bc",
+  "siblings": {
+   "11_156": "Tamatoa - Seeker of Shine #156 (11)",
+   "11_237": "Tamatoa - Seeker of Shine #237 (11)",
+   "1_159": "Tamatoa - So Shiny! #159 (1)",
+   "1_92": "Tamatoa - Drab Little Crab #92 (1)",
+   "7_162": "Tamatoa - Happy as a Clam #162 (7)"
+  },
+  "target": "7_219"
+ },
+ "7|221|Mickey Mouse - Inspirational Warrior": {
+  "lorcast": "crd_ec8ba95c2c20470ab00ef4f03c8db8ee",
+  "siblings": {
+   "10_160": "Mickey Mouse - Detective #160 (10)",
+   "10_23": "Mickey Mouse - Amber Champion #23 (10)",
+   "11_159": "Mickey Mouse - Bob Cratchit #159 (11)",
+   "11_219": "Mickey Mouse - Bob Cratchit #219 (11)",
+   "11_91": "Mickey Mouse - Snowboard Ace #91 (11)",
+   "12_26": "Mickey Mouse - Expedition Leader #26 (12)",
+   "12_52": "Mickey Mouse - Experienced Traveler #52 (12)",
+   "13_155": "Mickey Mouse - Inquisitive Explorer #155 (13)",
+   "14_23": "Mickey Mouse - Best in Town #23 (14)",
+   "14_241": "Mickey Mouse - Best in Town #241 (14)",
+   "1_115": "Mickey Mouse - Brave Little Tailor #115 (1)",
+   "1_154": "Mickey Mouse - Detective #154 (1)",
+   "1_186": "Mickey Mouse - Musketeer #186 (1)",
+   "1_210": "Mickey Mouse - Artful Rogue #210 (1)",
+   "1_88": "Mickey Mouse - Artful Rogue #88 (1)",
+   "2_13": "Mickey Mouse - Friendly Face #13 (2)",
+   "4_15": "Mickey Mouse - Leader of the Band #15 (4)",
+   "4_16": "Mickey Mouse - Musketeer Captain #16 (4)",
+   "4_187": "Mickey Mouse - Playful Sorcerer #187 (4)",
+   "4_225": "Mickey Mouse - Playful Sorcerer #225 (4)",
+   "5_112": "Mickey Mouse - Enthusiastic Dancer #112 (5)",
+   "5_176": "Mickey Mouse - Food Fight Defender #176 (5)",
+   "6_103": "Mickey Mouse - Pirate Captain #103 (6)",
+   "6_115": "Mickey Mouse - Courageous Sailor #115 (6)",
+   "6_187": "Mickey Mouse - Night Watch #187 (6)",
+   "7_200": "Mickey Mouse - Inspirational Warrior #200 (7)",
+   "8_199": "Mickey Mouse - Giant Mouse #199 (8)",
+   "9_111": "Mickey Mouse - Brave Little Prince #111 (9)",
+   "9_242": "Mickey Mouse - Brave Little Prince #242 (9)",
+   "Coconut_13": "Mickey Mouse - \"Brave Little Tailor\" #13 (Coconut)",
+   "D23_1": "Mickey Mouse - Brave Little Tailor #1 (D23)",
+   "D23_7": "Mickey Mouse - Playful Sorcerer #7 (D23)",
+   "P1_1": "Mickey Mouse - Brave Little Tailor #1 (P1)",
+   "P1_11": "Mickey Mouse - Musketeer #11 (P1)",
+   "P1_18": "Mickey Mouse - Friendly Face #18 (P1)",
+   "P1_34": "Mickey Mouse - Leader of the Band #34 (P1)",
+   "P1_8": "Mickey Mouse - Detective #8 (P1)",
+   "P2_18": "Mickey Mouse - Pirate Captain #18 (P2)",
+   "P3_13": "Mickey Mouse - Pirate Captain #13 (P3)",
+   "Q3_1": "Mickey Mouse - Rescued from the Entrance #1 (Q3)"
+  },
+  "target": "7_221"
+ },
+ "7|2|Elsa - Ice Maker": {
+  "lorcast": "crd_eecd3c671cd84d7d8a3700c687e1e362",
+  "siblings": {
+   "10_208": "Elsa - Exploring the Unknown #208 (10)",
+   "10_45": "Elsa - Exploring the Unknown #45 (10)",
+   "11_123": "Elsa - Ice Artisan #123 (11)",
+   "11_125": "Elsa - Concerned Sister #125 (11)",
+   "11_215": "Elsa - Concerned Sister #215 (11)",
+   "11_233": "Elsa - Ice Artisan #233 (11)",
+   "1_109": "Elsa - Ice Surfer #109 (1)",
+   "1_207": "Elsa - Spirit of Winter #207 (1)",
+   "1_40": "Elsa - Queen Regent #40 (1)",
+   "1_41": "Elsa - Snow Queen #41 (1)",
+   "1_42": "Elsa - Spirit of Winter #42 (1)",
+   "2_39": "Elsa - Gloves Off #39 (2)",
+   "4_42": "Elsa - Storm Chaser #42 (4)",
+   "5_48": "Elsa - The Fifth Spirit #48 (5)",
+   "7_224": "Elsa - Ice Maker #224 (7)",
+   "7_55": "Elsa - Trusted Sister #55 (7)",
+   "7_69": "Elsa - Ice Maker #69 (7)",
+   "8_60": "Elsa - Fierce Protector #60 (8)",
+   "9_210": "Elsa - Snow Queen #210 (9)",
+   "9_43": "Elsa - Spirit of Winter #43 (9)",
+   "9_48": "Elsa - Gloves Off #48 (9)",
+   "9_53": "Elsa - Snow Queen #53 (9)",
+   "C2_6": "Elsa - Ice Maker #6 (C2)",
+   "CC1_2": "Elsa - Trusted Sister #2 (CC1)",
+   "P1_19": "Elsa - Gloves Off #19 (P1)",
+   "P1_3": "Elsa - Snow Queen #3 (P1)",
+   "P2_38": "Elsa - Snow Queen #38 (P2)",
+   "P3_22": "Elsa - Exploring the Unknown #22 (P3)",
+   "P3_6": "Elsa - The Fifth Spirit #6 (P3)"
+  },
+  "target": "C2_2"
+ },
+ "7|2|Elsa - Trusted Sister": {
+  "lorcast": "crd_19f369d68227447d89e02d4f90af8219",
+  "siblings": {
+   "10_208": "Elsa - Exploring the Unknown #208 (10)",
+   "10_45": "Elsa - Exploring the Unknown #45 (10)",
+   "11_123": "Elsa - Ice Artisan #123 (11)",
+   "11_125": "Elsa - Concerned Sister #125 (11)",
+   "11_215": "Elsa - Concerned Sister #215 (11)",
+   "11_233": "Elsa - Ice Artisan #233 (11)",
+   "1_109": "Elsa - Ice Surfer #109 (1)",
+   "1_207": "Elsa - Spirit of Winter #207 (1)",
+   "1_40": "Elsa - Queen Regent #40 (1)",
+   "1_41": "Elsa - Snow Queen #41 (1)",
+   "1_42": "Elsa - Spirit of Winter #42 (1)",
+   "2_39": "Elsa - Gloves Off #39 (2)",
+   "4_42": "Elsa - Storm Chaser #42 (4)",
+   "5_48": "Elsa - The Fifth Spirit #48 (5)",
+   "7_224": "Elsa - Ice Maker #224 (7)",
+   "7_55": "Elsa - Trusted Sister #55 (7)",
+   "7_69": "Elsa - Ice Maker #69 (7)",
+   "8_60": "Elsa - Fierce Protector #60 (8)",
+   "9_210": "Elsa - Snow Queen #210 (9)",
+   "9_43": "Elsa - Spirit of Winter #43 (9)",
+   "9_48": "Elsa - Gloves Off #48 (9)",
+   "9_53": "Elsa - Snow Queen #53 (9)",
+   "C2_2": "Elsa - Ice Maker #2 (C2)",
+   "C2_6": "Elsa - Ice Maker #6 (C2)",
+   "P1_19": "Elsa - Gloves Off #19 (P1)",
+   "P1_3": "Elsa - Snow Queen #3 (P1)",
+   "P2_38": "Elsa - Snow Queen #38 (P2)",
+   "P3_22": "Elsa - Exploring the Unknown #22 (P3)",
+   "P3_6": "Elsa - The Fifth Spirit #6 (P3)"
+  },
+  "target": "CC1_2"
+ },
+ "7|6|Elsa - Ice Maker": {
+  "lorcast": "crd_be9f1031cbc84de7a5a4a388a036857a",
+  "siblings": {
+   "10_208": "Elsa - Exploring the Unknown #208 (10)",
+   "10_45": "Elsa - Exploring the Unknown #45 (10)",
+   "11_123": "Elsa - Ice Artisan #123 (11)",
+   "11_125": "Elsa - Concerned Sister #125 (11)",
+   "11_215": "Elsa - Concerned Sister #215 (11)",
+   "11_233": "Elsa - Ice Artisan #233 (11)",
+   "1_109": "Elsa - Ice Surfer #109 (1)",
+   "1_207": "Elsa - Spirit of Winter #207 (1)",
+   "1_40": "Elsa - Queen Regent #40 (1)",
+   "1_41": "Elsa - Snow Queen #41 (1)",
+   "1_42": "Elsa - Spirit of Winter #42 (1)",
+   "2_39": "Elsa - Gloves Off #39 (2)",
+   "4_42": "Elsa - Storm Chaser #42 (4)",
+   "5_48": "Elsa - The Fifth Spirit #48 (5)",
+   "7_224": "Elsa - Ice Maker #224 (7)",
+   "7_55": "Elsa - Trusted Sister #55 (7)",
+   "7_69": "Elsa - Ice Maker #69 (7)",
+   "8_60": "Elsa - Fierce Protector #60 (8)",
+   "9_210": "Elsa - Snow Queen #210 (9)",
+   "9_43": "Elsa - Spirit of Winter #43 (9)",
+   "9_48": "Elsa - Gloves Off #48 (9)",
+   "9_53": "Elsa - Snow Queen #53 (9)",
+   "C2_2": "Elsa - Ice Maker #2 (C2)",
+   "CC1_2": "Elsa - Trusted Sister #2 (CC1)",
+   "P1_19": "Elsa - Gloves Off #19 (P1)",
+   "P1_3": "Elsa - Snow Queen #3 (P1)",
+   "P2_38": "Elsa - Snow Queen #38 (P2)",
+   "P3_22": "Elsa - Exploring the Unknown #22 (P3)",
+   "P3_6": "Elsa - The Fifth Spirit #6 (P3)"
+  },
+  "target": "C2_6"
+ },
+ "8|205|Lady - Decisive Dog": {
+  "lorcast": "crd_d5c56759b4164f8d98eac7c93c8514b2",
+  "siblings": {
+   "14_79": "Lady - Relaxed and Rested #79 (14)",
+   "7_100": "Lady - Elegant Spaniel #100 (7)",
+   "7_28": "Lady - Miss Park Avenue #28 (7)",
+   "8_11": "Lady - Family Dog #11 (8)",
+   "8_33": "Lady - Decisive Dog #33 (8)",
+   "P2_28": "Lady - Decisive Dog #28 (P2)"
+  },
+  "target": "8_205"
+ },
+ "8|206|Wreck-It Ralph - Big Lug": {
+  "lorcast": "crd_5615e8aef96941acb0e5cf1cfc8988c0",
+  "siblings": {
+   "5_104": "Wreck-It Ralph - Demolition Dude #104 (5)",
+   "5_21": "Wreck-It Ralph - Admiral Underpants #21 (5)",
+   "6_190": "Wreck-It Ralph - Ham Hands #190 (6)",
+   "6_220": "Wreck-It Ralph - Ham Hands #220 (6)",
+   "7_27": "Wreck-It Ralph - Hero's Duty #27 (7)",
+   "8_135": "Wreck-It Ralph - Back Seat Driver #135 (8)",
+   "8_24": "Wreck-It Ralph - Big Lug #24 (8)"
+  },
+  "target": "8_206"
+ },
+ "8|207|Perdita - Determined Mother": {
+  "lorcast": "crd_db4137ebc57046a3ba7736adbdb01d44",
+  "siblings": {
+   "3_15": "Perdita - Devoted Mother #15 (3)",
+   "7_2": "Perdita - Playful Mother #2 (7)",
+   "8_14": "Perdita - On the Lookout #14 (8)",
+   "8_27": "Perdita - Determined Mother #27 (8)",
+   "P2_21": "Perdita - Playful Mother #21 (P2)"
+  },
+  "target": "8_207"
+ },
+ "8|209|Bambi - Little Prince": {
+  "lorcast": "crd_6527615670294d2a8a23873bc964cec0",
+  "siblings": {
+   "11_24": "Bambi - Ethereal Fawn #24 (11)",
+   "8_57": "Bambi - Prince of the Forest #57 (8)",
+   "8_63": "Bambi - Little Prince #63 (8)"
+  },
+  "target": "8_209"
+ },
+ "8|210|Kuzco - Impulsive Llama": {
+  "lorcast": "crd_7f8ab8154a444fb69a3eed9c7647b623",
+  "siblings": {
+   "13_111": "Kuzco - Picky Customer #111 (13)",
+   "1_84": "Kuzco - Temperamental Emperor #84 (1)",
+   "2_45": "Kuzco - Wanted Llama #45 (2)",
+   "5_149": "Kuzco - Selfish Emperor #149 (5)",
+   "7_45": "Kuzco - Temporary Whale #45 (7)",
+   "7_71": "Kuzco - Panicked Llama #71 (7)",
+   "8_53": "Kuzco - Bored Royal #53 (8)",
+   "8_67": "Kuzco - Impulsive Llama #67 (8)",
+   "9_209": "Kuzco - Wanted Llama #209 (9)",
+   "9_49": "Kuzco - Wanted Llama #49 (9)",
+   "9_69": "Kuzco - Temperamental Emperor #69 (9)",
+   "cp_8": "Kuzco - Temperamental Emperor #8 (cp)"
+  },
+  "target": "8_210"
+ },
+ "8|211|Mother Gothel - Knows What's Best": {
+  "lorcast": "crd_a44f1da598c94ec18b4060bb1e932c66",
+  "siblings": {
+   "10_110": "Mother Gothel - Underhanded Schemer #110 (10)",
+   "13_214": "Mother Gothel - Evil as Ever #214 (13)",
+   "13_93": "Mother Gothel - Evil as Ever #93 (13)",
+   "1_90": "Mother Gothel - Selfish Manipulator #90 (1)",
+   "2_116": "Mother Gothel - Withered and Wicked #116 (2)",
+   "5_89": "Mother Gothel - Conceited Manipulator #89 (5)",
+   "5_92": "Mother Gothel - Unwavering Schemer #92 (5)",
+   "7_64": "Mother Gothel - Vain Sorceress #64 (7)",
+   "8_70": "Mother Gothel - Knows What's Best #70 (8)"
+  },
+  "target": "8_211"
+ },
+ "8|214|Rapunzel - High Climber": {
+  "lorcast": "crd_cf079ada81bd48cdb9290647f227982c",
+  "siblings": {
+   "10_143": "Rapunzel - Creative Captor #143 (10)",
+   "10_3": "Rapunzel - Ready for Adventure #3 (10)",
+   "11_171": "Rapunzel - Ethereal Protector #171 (11)",
+   "11_222": "Rapunzel - Ethereal Protector #222 (11)",
+   "13_80": "Rapunzel - Tower Defender #80 (13)",
+   "13_95": "Rapunzel - Escaping the Tower #95 (13)",
+   "14_226": "Rapunzel - Outgoing Artist #226 (14)",
+   "14_55": "Rapunzel - Outgoing Artist #55 (14)",
+   "1_121": "Rapunzel - Letting Down Her Hair #121 (1)",
+   "1_18": "Rapunzel - Gifted with Healing #18 (1)",
+   "2_19": "Rapunzel - Gifted Artist #19 (2)",
+   "2_20": "Rapunzel - Sunshine #20 (2)",
+   "4_153": "Rapunzel - Appreciative Artist #153 (4)",
+   "8_101": "Rapunzel - High Climber #101 (8)",
+   "9_124": "Rapunzel - Letting Down Her Hair #124 (9)",
+   "9_8": "Rapunzel - Sunshine #8 (9)",
+   "DIS_1": "Rapunzel - Appreciative Artist #1 (DIS)",
+   "P1_31": "Rapunzel - Gifted Artist #31 (P1)",
+   "P4_15": "Rapunzel - Escaping the Tower #15 (P4)",
+   "P4_16": "Rapunzel - Escaping the Tower #16 (P4)",
+   "PD1_2": "Rapunzel - Ethereal Protector #2 (PD1)",
+   "Q3_17": "Rapunzel - Made by the Vine #17 (Q3)",
+   "Q3_2": "Rapunzel - Rescued from the Darkness #2 (Q3)",
+   "cp_43": "Rapunzel - Gifted with Healing #43 (cp)"
+  },
+  "target": "8_214"
+ },
+ "8|215|Captain Hook - The Pirate King": {
+  "lorcast": "crd_0a53330fb9424adcab9e92d04aa428a0",
+  "siblings": {
+   "13_130": "Captain Hook - Conniving Pirate #130 (13)",
+   "14_77": "Captain Hook - Concerned Captain #77 (14)",
+   "1_107": "Captain Hook - Ruthless Pirate #107 (1)",
+   "1_173": "Captain Hook - Captain of the Jolly Roger #173 (1)",
+   "1_174": "Captain Hook - Forceful Duelist #174 (1)",
+   "1_175": "Captain Hook - Thinking a Happy Thought #175 (1)",
+   "3_105": "Captain Hook - Master Swordsman #105 (3)",
+   "3_214": "Captain Hook - Master Swordsman #214 (3)",
+   "6_71": "Captain Hook - Underhanded #71 (6)",
+   "8_109": "Captain Hook - The Pirate King #109 (8)",
+   "8_186": "Captain Hook - Forceful Duelist #186 (8)",
+   "9_190": "Captain Hook - Captain of the Jolly Roger #190 (9)",
+   "P1_7": "Captain Hook - Forceful Duelist #7 (P1)"
+  },
+  "target": "8_215"
+ },
+ "8|217|Lilo - Causing an Uproar": {
+  "lorcast": "crd_95167fa28eb2442c8d04fc67d2db7fa7",
+  "siblings": {
+   "11_17": "Lilo - Rock Star #17 (11)",
+   "11_195": "Lilo - Bundled Up #195 (11)",
+   "11_2": "Lilo - Snow Artist #2 (11)",
+   "11_223": "Lilo - Rock Star #223 (11)",
+   "13_10": "Lilo - Patient Weaver #10 (13)",
+   "1_184": "Lilo - Galactic Hero #184 (1)",
+   "1_9": "Lilo - Making a Wish #9 (1)",
+   "5_8": "Lilo - Junior Cake Decorator #8 (5)",
+   "6_2": "Lilo - Escape Artist #2 (6)",
+   "8_137": "Lilo - Causing an Uproar #137 (8)",
+   "9_174": "Lilo - Best Explorer Ever #174 (9)",
+   "9_238": "Lilo - Best Explorer Ever #238 (9)",
+   "P2_25": "Lilo - Escape Artist #25 (P2)"
+  },
+  "target": "8_217"
+ },
+ "8|218|Mushu - Your Worst Nightmare": {
+  "lorcast": "crd_4ea909f6818d4776ae936aa51aed88b8",
+  "siblings": {
+   "10_46": "Mushu - Braggin' Dragon #46 (10)",
+   "11_212": "Mushu - Sneaky Dragon #212 (11)",
+   "11_82": "Mushu - Sneaky Dragon #82 (11)",
+   "13_97": "Mushu - Stealthy Dragon #97 (13)",
+   "7_137": "Mushu - Majestic Dragon #137 (7)",
+   "8_130": "Mushu - Fast-Talking Dragon #130 (8)",
+   "8_142": "Mushu - Your Worst Nightmare #142 (8)",
+   "D23_12": "Mushu - Stealthy Dragon #12 (D23)"
+  },
+  "target": "8_218"
+ },
+ "8|220|Stitch - Experiment 626": {
+  "lorcast": "crd_1a6358dd0385477eb83213749cb5d38f",
+  "siblings": {
+   "11_185": "Stitch - High Badness Level #185 (11)",
+   "11_207": "Stitch - Carefree Snowboarder #207 (11)",
+   "11_7": "Stitch - Carefree Snowboarder #7 (11)",
+   "11_70": "Stitch - Naughty Experiment #70 (11)",
+   "13_180": "Stitch - Protector of Frogs #180 (13)",
+   "1_125": "Stitch - Abomination #125 (1)",
+   "1_206": "Stitch - Carefree Surfer #206 (1)",
+   "1_21": "Stitch - Carefree Surfer #21 (1)",
+   "1_22": "Stitch - New Dog #22 (1)",
+   "1_23": "Stitch - Rock Star #23 (1)",
+   "3_125": "Stitch - Little Rocket #125 (3)",
+   "3_89": "Stitch - Covert Agent #89 (3)",
+   "4_23": "Stitch - Alien Dancer #23 (4)",
+   "5_171": "Stitch - Team Underdog #171 (5)",
+   "6_26": "Stitch - Little Trickster #26 (6)",
+   "6_72": "Stitch - Alien Buccaneer #72 (6)",
+   "8_166": "Stitch - Experiment 626 #166 (8)",
+   "8_200": "Stitch - Alien Troublemaker #200 (8)",
+   "9_207": "Stitch - Alien Dancer #207 (9)",
+   "9_24": "Stitch - Carefree Surfer #24 (9)",
+   "9_3": "Stitch - Rock Star #3 (9)",
+   "9_9": "Stitch - Alien Dancer #9 (9)",
+   "Coconut_3": "Stitch - \"Rock Star\" #3 (Coconut)",
+   "DIS_3": "Stitch - Rock Star #3 (DIS)",
+   "P1_2": "Stitch - Rock Star #2 (P1)",
+   "P1_21": "Stitch - Abomination #21 (P1)",
+   "P1_30": "Stitch - Rock Star #30 (P1)",
+   "P2_43": "Stitch - Little Rocket #43 (P2)",
+   "P2_6": "Stitch - Team Underdog #6 (P2)",
+   "P2_8": "Stitch - Alien Buccaneer #8 (P2)",
+   "P3_35": "Stitch - High Badness Level #35 (P3)",
+   "P3_42": "Stitch - Carefree Snowboarder #42 (P3)"
+  },
+  "target": "8_220"
+ },
+ "8|221|Jasmine - Steady Strategist": {
+  "lorcast": "crd_a8b66e0b4abe48f58f9c47dc25593197",
+  "siblings": {
+   "10_149": "Jasmine - Soothing Princess #149 (10)",
+   "13_20": "Jasmine - Vine Expert #20 (13)",
+   "13_208": "Jasmine - Vine Expert #208 (13)",
+   "1_148": "Jasmine - Disguised #148 (1)",
+   "1_149": "Jasmine - Queen of Agrabah #149 (1)",
+   "2_151": "Jasmine - Heir of Agrabah #151 (2)",
+   "4_212": "Jasmine - Desert Warrior #212 (4)",
+   "4_78": "Jasmine - Desert Warrior #78 (4)",
+   "6_106": "Jasmine - Rebellious Princess #106 (6)",
+   "6_70": "Jasmine - Royal Seafarer #70 (6)",
+   "6_84": "Jasmine - Royal Commodore #84 (6)",
+   "7_173": "Jasmine - Inspired Researcher #173 (7)",
+   "8_162": "Jasmine - Resourceful Infiltrator #162 (8)",
+   "8_171": "Jasmine - Steady Strategist #171 (8)",
+   "9_155": "Jasmine - Heir of Agrabah #155 (9)",
+   "9_178": "Jasmine - Fearless Princess #178 (9)",
+   "9_240": "Jasmine - Fearless Princess #240 (9)",
+   "CC1_3": "Jasmine - Royal Seafarer #3 (CC1)",
+   "P3_26": "Jasmine - Soothing Princess #26 (P3)"
+  },
+  "target": "8_221"
+ },
+ "8|3|Mulan - Charging Ahead": {
+  "lorcast": "crd_6b9217913aae4b99b17abc19fccb1a62",
+  "siblings": {
+   "10_126": "Mulan - Standing Her Ground #126 (10)",
+   "10_215": "Mulan - Standing Her Ground #215 (10)",
+   "11_108": "Mulan - Ready for Battle #108 (11)",
+   "11_229": "Mulan - Resourceful Recruit #229 (11)",
+   "11_69": "Mulan - Resourceful Recruit #69 (11)",
+   "13_192": "Mulan - Created by the Vine #192 (13)",
+   "13_224": "Mulan - Created by the Vine #224 (13)",
+   "14_127": "Mulan - Martial Arts Master #127 (14)",
+   "14_234": "Mulan - Martial Arts Master #234 (14)",
+   "1_118": "Mulan - Imperial Soldier #118 (1)",
+   "2_117": "Mulan - Soldier in Training #117 (2)",
+   "2_15": "Mulan - Free Spirit #15 (2)",
+   "2_16": "Mulan - Reflecting #16 (2)",
+   "4_114": "Mulan - Elite Archer #114 (4)",
+   "4_115": "Mulan - Enemy of Entanglement #115 (4)",
+   "4_116": "Mulan - Injured Soldier #116 (4)",
+   "4_189": "Mulan - Armored Fighter #189 (4)",
+   "4_224": "Mulan - Elite Archer #224 (4)",
+   "7_141": "Mulan - Imperial General #141 (7)",
+   "7_193": "Mulan - Disguised Soldier #193 (7)",
+   "8_141": "Mulan - Charging Ahead #141 (8)",
+   "9_10": "Mulan - Free Spirit #10 (9)",
+   "9_125": "Mulan - Injured Soldier #125 (9)",
+   "9_126": "Mulan - Elite Archer #126 (9)",
+   "9_142": "Mulan - Considerate Diplomat #142 (9)",
+   "9_235": "Mulan - Considerate Diplomat #235 (9)",
+   "C2_7": "Mulan - Charging Ahead #7 (C2)",
+   "CC1_4": "Mulan - Elite Archer #4 (CC1)",
+   "P1_37": "Mulan - Enemy of Entanglement #37 (P1)",
+   "P3_38": "Mulan - Disguised Soldier #38 (P3)"
+  },
+  "target": "C2_3"
+ },
+ "8|5|Anna - Trusting Sister": {
+  "lorcast": "crd_cb9c6ff9f1cb4f7bbf88c20f3b6ed5b4",
+  "siblings": {
+   "10_139": "Anna - Making Snow Plans #139 (10)",
+   "11_209": "Anna - Little Sister #209 (11)",
+   "11_227": "Anna - Soothing Sister #227 (11)",
+   "11_50": "Anna - Soothing Sister #50 (11)",
+   "11_52": "Anna - Little Sister #52 (11)",
+   "1_35": "Anna - Heir to Arendelle #35 (1)",
+   "4_137": "Anna - Braving the Storm #137 (4)",
+   "4_138": "Anna - True-Hearted #138 (4)",
+   "4_217": "Anna - True-Hearted #217 (4)",
+   "5_46": "Anna - Mystical Majesty #46 (5)",
+   "5_56": "Anna - Eager Acolyte #56 (5)",
+   "5_85": "Anna - Diplomatic Queen #85 (5)",
+   "7_72": "Anna - Ice Breaker #72 (7)",
+   "8_157": "Anna - Trusting Sister #157 (8)",
+   "8_72": "Anna - Magical Mission #72 (8)",
+   "9_137": "Anna - True-Hearted #137 (9)",
+   "9_146": "Anna - Braving the Storm #146 (9)",
+   "9_218": "Anna - Braving the Storm #218 (9)",
+   "P2_17": "Anna - Braving the Storm #17 (P2)",
+   "P2_19": "Anna - Ice Breaker #19 (P2)"
+  },
+  "target": "CC1_5"
+ },
+ "8|7|Mulan - Charging Ahead": {
+  "lorcast": "crd_47c0a77fd61a4c98a3d2e4608bcbc844",
+  "siblings": {
+   "10_126": "Mulan - Standing Her Ground #126 (10)",
+   "10_215": "Mulan - Standing Her Ground #215 (10)",
+   "11_108": "Mulan - Ready for Battle #108 (11)",
+   "11_229": "Mulan - Resourceful Recruit #229 (11)",
+   "11_69": "Mulan - Resourceful Recruit #69 (11)",
+   "13_192": "Mulan - Created by the Vine #192 (13)",
+   "13_224": "Mulan - Created by the Vine #224 (13)",
+   "14_127": "Mulan - Martial Arts Master #127 (14)",
+   "14_234": "Mulan - Martial Arts Master #234 (14)",
+   "1_118": "Mulan - Imperial Soldier #118 (1)",
+   "2_117": "Mulan - Soldier in Training #117 (2)",
+   "2_15": "Mulan - Free Spirit #15 (2)",
+   "2_16": "Mulan - Reflecting #16 (2)",
+   "4_114": "Mulan - Elite Archer #114 (4)",
+   "4_115": "Mulan - Enemy of Entanglement #115 (4)",
+   "4_116": "Mulan - Injured Soldier #116 (4)",
+   "4_189": "Mulan - Armored Fighter #189 (4)",
+   "4_224": "Mulan - Elite Archer #224 (4)",
+   "7_141": "Mulan - Imperial General #141 (7)",
+   "7_193": "Mulan - Disguised Soldier #193 (7)",
+   "8_141": "Mulan - Charging Ahead #141 (8)",
+   "9_10": "Mulan - Free Spirit #10 (9)",
+   "9_125": "Mulan - Injured Soldier #125 (9)",
+   "9_126": "Mulan - Elite Archer #126 (9)",
+   "9_142": "Mulan - Considerate Diplomat #142 (9)",
+   "9_235": "Mulan - Considerate Diplomat #235 (9)",
+   "C2_3": "Mulan - Charging Ahead #3 (C2)",
+   "CC1_4": "Mulan - Elite Archer #4 (CC1)",
+   "P1_37": "Mulan - Enemy of Entanglement #37 (P1)",
+   "P3_38": "Mulan - Disguised Soldier #38 (P3)"
+  },
+  "target": "C2_7"
+ },
+ "8|8|Iago - Out of Reach": {
+  "lorcast": "crd_a2a3f642e4704e159e4e65233aacc2fb",
+  "siblings": {
+   "10_43": "Iago - Stompin' Mad #43 (10)",
+   "1_80": "Iago - Loud-Mouthed Parrot #80 (1)",
+   "3_40": "Iago - Pretty Polly #40 (3)",
+   "5_79": "Iago - Fake Flamingo #79 (5)",
+   "6_45": "Iago - Reappearing Parrot #45 (6)",
+   "7_49": "Iago - Giant Spectral Parrot #49 (7)",
+   "8_195": "Iago - Out of Reach #195 (8)"
+  },
+  "target": "D23_8"
+ },
+ "9|1|Pegasus - Gift for Hercules": {
+  "lorcast": "crd_6fdc49b664264148aab790e83e3466a7",
+  "siblings": {
+   "12_106": "Pegasus - Searching High and Low #106 (12)",
+   "4_120": "Pegasus - Flying Steed #120 (4)",
+   "4_83": "Pegasus - Cloud Racer #83 (4)",
+   "4_84": "Pegasus - Gift for Hercules #84 (4)",
+   "9_212": "Pegasus - Gift for Hercules #212 (9)",
+   "9_84": "Pegasus - Gift for Hercules #84 (9)",
+   "C2_5": "Pegasus - Gift for Hercules #5 (C2)"
+  },
+  "target": "C2_1"
+ },
+ "9|223|Pongo - Determined Father": {
+  "lorcast": "crd_c233fd3627b24b02bd616aa62bbdc83a",
+  "siblings": {
+   "1_120": "Pongo - Ol' Rascal #120 (1)",
+   "3_19": "Pongo - Determined Father #19 (3)",
+   "7_29": "Pongo - Dear Old Dad #29 (7)",
+   "9_2": "Pongo - Determined Father #2 (9)"
+  },
+  "target": "9_223"
+ },
+ "9|224|Beast - Gracious Prince": {
+  "lorcast": "crd_8016f590ebb344a2934d76f614fedbba",
+  "siblings": {
+   "10_113": "Beast - Aggressive Lord #113 (10)",
+   "11_118": "Beast - Snowfield Troublemaker #118 (11)",
+   "13_122": "Beast - Fierce Defender #122 (13)",
+   "1_172": "Beast - Hardheaded #172 (1)",
+   "1_70": "Beast - Wolfsbane #70 (1)",
+   "2_171": "Beast - Forbidding Recluse #171 (2)",
+   "2_172": "Beast - Selfless Protector #172 (2)",
+   "2_173": "Beast - Tragic Hero #173 (2)",
+   "2_210": "Beast - Relentless #210 (2)",
+   "2_70": "Beast - Relentless #70 (2)",
+   "4_103": "Beast - Wounded #103 (4)",
+   "4_176": "Beast - Thick-Skinned #176 (4)",
+   "7_136": "Beast - Frustrated Designer #136 (7)",
+   "9_4": "Beast - Gracious Prince #4 (9)",
+   "P3_31": "Beast - Snowfield Troublemaker #31 (P3)",
+   "P3_40": "Beast - Gracious Prince #40 (P3)",
+   "PD1_1": "Beast - Snowfield Troublemaker #1 (PD1)"
+  },
+  "target": "9_224"
+ },
+ "9|226|Belle - Accomplished Mystic": {
+  "lorcast": "crd_c51b6a26015b45f298d1664787f37234",
+  "siblings": {
+   "11_158": "Belle - Snowfield Strategist #158 (11)",
+   "11_236": "Belle - Snowfield Strategist #236 (11)",
+   "13_148": "Belle - Always Reading #148 (13)",
+   "14_212": "Belle - Reflective Writer #212 (14)",
+   "14_230": "Belle - Exceptional Writer #230 (14)",
+   "14_75": "Belle - Reflective Writer #75 (14)",
+   "14_90": "Belle - Exceptional Writer #90 (14)",
+   "1_141": "Belle - Inventive Engineer #141 (1)",
+   "1_142": "Belle - Strange but Special #142 (1)",
+   "1_214": "Belle - Strange but Special #214 (1)",
+   "2_71": "Belle - Bookworm #71 (2)",
+   "2_72": "Belle - Hidden Archer #72 (2)",
+   "4_36": "Belle - Accomplished Mystic #36 (4)",
+   "4_37": "Belle - Untrained Mystic #37 (4)",
+   "5_158": "Belle - Of the Ball #158 (5)",
+   "7_126": "Belle - Mechanic Extraordinaire #126 (7)",
+   "7_159": "Belle - Apprentice Inventor #159 (7)",
+   "7_217": "Belle - Mechanic Extraordinaire #217 (7)",
+   "9_156": "Belle - Inventive Engineer #156 (9)",
+   "9_39": "Belle - Untrained Mystic #39 (9)",
+   "9_40": "Belle - Accomplished Mystic #40 (9)",
+   "P3_37": "Belle - Apprentice Inventor #37 (P3)",
+   "P3_41": "Belle - Accomplished Mystic #41 (P3)",
+   "P4_13": "Belle - Always Reading #13 (P4)"
+  },
+  "target": "9_226"
+ },
+ "9|227|Winnie the Pooh - Hunny Wizard": {
+  "lorcast": "crd_69d9b22e10244e2fb65ffbdb5f99da83",
+  "siblings": {
+   "11_151": "Winnie the Pooh - Hungry Bear #151 (11)",
+   "11_217": "Winnie the Pooh - Hungry Bear #217 (11)",
+   "13_212": "Winnie the Pooh - Hunny Archmage #212 (13)",
+   "13_40": "Winnie the Pooh - Hunny Archmage #40 (13)",
+   "2_161": "Winnie the Pooh - Having a Think #161 (2)",
+   "2_59": "Winnie the Pooh - Hunny Wizard #59 (2)",
+   "6_3": "Winnie the Pooh - Hunny Pirate #3 (6)",
+   "9_159": "Winnie the Pooh - Having a Think #159 (9)",
+   "9_41": "Winnie the Pooh - Hunny Wizard #41 (9)",
+   "Coconut_12": "Winnie the Pooh - \"Hunny Wizard\" #12 (Coconut)"
+  },
+  "target": "9_227"
+ },
+ "9|228|Dumbo - Ninth Wonder of the Universe": {
+  "lorcast": "crd_aa13ad9fe176464bac51e72c45dd6914",
+  "siblings": {
+   "9_45": "Dumbo - Ninth Wonder of the Universe #45 (9)",
+   "9_46": "Dumbo - The Flying Elephant #46 (9)",
+   "Coconut_10": "Dumbo - \"Ninth Wonder of the Universe\" #10 (Coconut)",
+   "P3_1": "Dumbo - The Flying Elephant #1 (P3)"
+  },
+  "target": "9_228"
+ },
+ "9|229|Genie - Of the Lamp": {
+  "lorcast": "crd_aed92d8e19b14ef19a92fb436dde357c",
+  "siblings": {
+   "10_146": "Genie - Investigative Mind #146 (10)",
+   "11_210": "Genie - Magical Researcher #210 (11)",
+   "11_49": "Genie - Magical Researcher #49 (11)",
+   "13_45": "Genie - Hard to Grasp #45 (13)",
+   "1_209": "Genie - On the Job #209 (1)",
+   "1_75": "Genie - On the Job #75 (1)",
+   "1_76": "Genie - Powers Unleashed #76 (1)",
+   "1_77": "Genie - The Ever Impressive #77 (1)",
+   "3_141": "Genie - Cramped in the Lamp #141 (3)",
+   "3_38": "Genie - Supportive Friend #38 (3)",
+   "5_49": "Genie - Main Attraction #49 (5)",
+   "6_38": "Genie - Excited Shipbuilder #38 (6)",
+   "6_53": "Genie - Wish Fulfilled #53 (6)",
+   "6_61": "Genie - Wonderful Trickster #61 (6)",
+   "8_189": "Genie - Satisfied Dragon #189 (8)",
+   "9_54": "Genie - Supportive Friend #54 (9)",
+   "9_76": "Genie - Of the Lamp #76 (9)",
+   "P1_20": "Genie - Powers Unleashed #20 (P1)"
+  },
+  "target": "9_229"
+ },
+ "9|230|Max Goof - Chart Topper": {
+  "lorcast": "crd_b5087f60fdf4442686a00fb4243fcf48",
+  "siblings": {
+   "14_229": "Max Goof - Karaoke Star #229 (14)",
+   "14_3": "Max Goof - Music Lover #3 (14)",
+   "14_89": "Max Goof - Karaoke Star #89 (14)",
+   "9_112": "Max Goof - Rockin' Teen #112 (9)",
+   "9_214": "Max Goof - Rockin' Teen #214 (9)",
+   "9_75": "Max Goof - Rebellious Teen #75 (9)",
+   "9_77": "Max Goof - Chart Topper #77 (9)"
+  },
+  "target": "9_230"
+ },
+ "9|231|Mickey Mouse - Steamboat Pilot": {
+  "lorcast": "crd_d72f9b00497a4ff0ac7ddb0f85da659d",
+  "siblings": {
+   "10_160": "Mickey Mouse - Detective #160 (10)",
+   "10_23": "Mickey Mouse - Amber Champion #23 (10)",
+   "11_159": "Mickey Mouse - Bob Cratchit #159 (11)",
+   "11_219": "Mickey Mouse - Bob Cratchit #219 (11)",
+   "12_26": "Mickey Mouse - Expedition Leader #26 (12)",
+   "12_52": "Mickey Mouse - Experienced Traveler #52 (12)",
+   "13_155": "Mickey Mouse - Inquisitive Explorer #155 (13)",
+   "14_23": "Mickey Mouse - Best in Town #23 (14)",
+   "14_241": "Mickey Mouse - Best in Town #241 (14)",
+   "1_115": "Mickey Mouse - Brave Little Tailor #115 (1)",
+   "1_154": "Mickey Mouse - Detective #154 (1)",
+   "1_186": "Mickey Mouse - Musketeer #186 (1)",
+   "1_210": "Mickey Mouse - Artful Rogue #210 (1)",
+   "1_88": "Mickey Mouse - Artful Rogue #88 (1)",
+   "2_13": "Mickey Mouse - Friendly Face #13 (2)",
+   "4_15": "Mickey Mouse - Leader of the Band #15 (4)",
+   "4_16": "Mickey Mouse - Musketeer Captain #16 (4)",
+   "4_187": "Mickey Mouse - Playful Sorcerer #187 (4)",
+   "4_225": "Mickey Mouse - Playful Sorcerer #225 (4)",
+   "5_112": "Mickey Mouse - Enthusiastic Dancer #112 (5)",
+   "5_176": "Mickey Mouse - Food Fight Defender #176 (5)",
+   "6_103": "Mickey Mouse - Pirate Captain #103 (6)",
+   "6_115": "Mickey Mouse - Courageous Sailor #115 (6)",
+   "6_187": "Mickey Mouse - Night Watch #187 (6)",
+   "7_200": "Mickey Mouse - Inspirational Warrior #200 (7)",
+   "7_221": "Mickey Mouse - Inspirational Warrior #221 (7)",
+   "8_199": "Mickey Mouse - Giant Mouse #199 (8)",
+   "9_111": "Mickey Mouse - Brave Little Prince #111 (9)",
+   "9_242": "Mickey Mouse - Brave Little Prince #242 (9)",
+   "Coconut_13": "Mickey Mouse - \"Brave Little Tailor\" #13 (Coconut)",
+   "D23_1": "Mickey Mouse - Brave Little Tailor #1 (D23)",
+   "D23_7": "Mickey Mouse - Playful Sorcerer #7 (D23)",
+   "P1_1": "Mickey Mouse - Brave Little Tailor #1 (P1)",
+   "P1_11": "Mickey Mouse - Musketeer #11 (P1)",
+   "P1_18": "Mickey Mouse - Friendly Face #18 (P1)",
+   "P1_34": "Mickey Mouse - Leader of the Band #34 (P1)",
+   "P1_8": "Mickey Mouse - Detective #8 (P1)",
+   "P2_18": "Mickey Mouse - Pirate Captain #18 (P2)",
+   "P3_13": "Mickey Mouse - Pirate Captain #13 (P3)",
+   "Q3_1": "Mickey Mouse - Rescued from the Entrance #1 (Q3)"
+  },
+  "target": "9_231"
+ },
+ "9|232|Ariel - Adventurous Collector": {
+  "lorcast": "crd_e6a1d03334964fb78033020d86a5f502",
+  "siblings": {
+   "10_17": "Ariel - Ethereal Voice #17 (10)",
+   "10_241": "Ariel - Ethereal Voice #241 (10)",
+   "12_18": "Ariel - Curious Traveler #18 (12)",
+   "14_156": "Ariel - Collector of Oddities #156 (14)",
+   "14_236": "Ariel - Collector of Oddities #236 (14)",
+   "1_1": "Ariel - On Human Legs #1 (1)",
+   "1_137": "Ariel - Whoseit Collector #137 (1)",
+   "1_2": "Ariel - Spectacular Singer #2 (1)",
+   "3_103": "Ariel - Adventurous Collector #103 (3)",
+   "4_139": "Ariel - Treasure Collector #139 (4)",
+   "4_174": "Ariel - Determined Mermaid #174 (4)",
+   "4_175": "Ariel - Sonic Warrior #175 (4)",
+   "4_220": "Ariel - Sonic Warrior #220 (4)",
+   "4_3": "Ariel - Singing Mermaid #3 (4)",
+   "9_107": "Ariel - Adventurous Collector #107 (9)",
+   "9_15": "Ariel - Singing Mermaid #15 (9)",
+   "9_195": "Ariel - Sonic Warrior #195 (9)",
+   "9_196": "Ariel - Determined Mermaid #196 (9)",
+   "CC1_1": "Ariel - Spectacular Singer #1 (CC1)",
+   "Coconut_1": "Ariel - \"Spectacular Singer\" #1 (Coconut)",
+   "P3_43": "Ariel - Curious Traveler #43 (P3)"
+  },
+  "target": "9_232"
+ },
+ "9|233|Powerline - World's Greatest Rock Star": {
+  "lorcast": "crd_be9c85638bda44878c44cf4cc7e7cfb0",
+  "siblings": {
+   "14_17": "Powerline - Megastar #17 (14)",
+   "9_109": "Powerline - Taking the Stage #109 (9)",
+   "9_110": "Powerline - World's Greatest Rock Star #110 (9)",
+   "9_117": "Powerline - Musical Superstar #117 (9)",
+   "9_215": "Powerline - Musical Superstar #215 (9)"
+  },
+  "target": "9_233"
+ },
+ "9|235|Mulan - Considerate Diplomat": {
+  "lorcast": "crd_08b670dabf3b4ff0a56cb4525b0b57db",
+  "siblings": {
+   "10_126": "Mulan - Standing Her Ground #126 (10)",
+   "10_215": "Mulan - Standing Her Ground #215 (10)",
+   "11_108": "Mulan - Ready for Battle #108 (11)",
+   "11_229": "Mulan - Resourceful Recruit #229 (11)",
+   "11_69": "Mulan - Resourceful Recruit #69 (11)",
+   "13_192": "Mulan - Created by the Vine #192 (13)",
+   "13_224": "Mulan - Created by the Vine #224 (13)",
+   "14_127": "Mulan - Martial Arts Master #127 (14)",
+   "14_234": "Mulan - Martial Arts Master #234 (14)",
+   "1_118": "Mulan - Imperial Soldier #118 (1)",
+   "2_117": "Mulan - Soldier in Training #117 (2)",
+   "2_15": "Mulan - Free Spirit #15 (2)",
+   "2_16": "Mulan - Reflecting #16 (2)",
+   "4_114": "Mulan - Elite Archer #114 (4)",
+   "4_115": "Mulan - Enemy of Entanglement #115 (4)",
+   "4_116": "Mulan - Injured Soldier #116 (4)",
+   "4_189": "Mulan - Armored Fighter #189 (4)",
+   "4_224": "Mulan - Elite Archer #224 (4)",
+   "7_141": "Mulan - Imperial General #141 (7)",
+   "7_193": "Mulan - Disguised Soldier #193 (7)",
+   "8_141": "Mulan - Charging Ahead #141 (8)",
+   "9_10": "Mulan - Free Spirit #10 (9)",
+   "9_125": "Mulan - Injured Soldier #125 (9)",
+   "9_126": "Mulan - Elite Archer #126 (9)",
+   "9_142": "Mulan - Considerate Diplomat #142 (9)",
+   "C2_3": "Mulan - Charging Ahead #3 (C2)",
+   "C2_7": "Mulan - Charging Ahead #7 (C2)",
+   "CC1_4": "Mulan - Elite Archer #4 (CC1)",
+   "P1_37": "Mulan - Enemy of Entanglement #37 (P1)",
+   "P3_38": "Mulan - Disguised Soldier #38 (P3)"
+  },
+  "target": "9_235"
+ },
+ "9|236|Cruella De Vil - Style Icon": {
+  "lorcast": "crd_f5d62175b09243eda1bf9f34ea01d884",
+  "siblings": {
+   "12_92": "Cruella De Vil - Judgmental Traveler #92 (12)",
+   "14_113": "Cruella De Vil - Dodging Traffic #113 (14)",
+   "1_72": "Cruella De Vil - Miserable as Usual #72 (1)",
+   "2_144": "Cruella De Vil - Fashionable Cruiser #144 (2)",
+   "2_145": "Cruella De Vil - Perfectly Wretched #145 (2)",
+   "9_143": "Cruella De Vil - Style Icon #143 (9)",
+   "9_145": "Cruella De Vil - Fashionable Cruiser #145 (9)",
+   "P1_4": "Cruella De Vil - Miserable As Usual #4 (P1)",
+   "P3_45": "Cruella De Vil - Judgmental Traveler #45 (P3)",
+   "Q3_15": "Cruella De Vil - Made by the Vine #15 (Q3)"
+  },
+  "target": "9_236"
+ },
+ "9|237|Hades - Infernal Schemer": {
+  "lorcast": "crd_050ae6da90154532905911c8c2569802",
+  "siblings": {
+   "10_242": "Hades - Looking for a Deal #242 (10)",
+   "10_56": "Hades - Looking for a Deal #56 (10)",
+   "13_156": "Hades - Meticulous Schemer #156 (13)",
+   "1_147": "Hades - Infernal Schemer #147 (1)",
+   "1_205": "Hades - King of Olympus #205 (1)",
+   "1_5": "Hades - King of Olympus #5 (1)",
+   "1_6": "Hades - Lord of the Underworld #6 (1)",
+   "3_174": "Hades - Hotheaded Ruler #174 (3)",
+   "4_145": "Hades - Meticulous Plotter #145 (4)",
+   "4_74": "Hades - Double Dealer #74 (4)",
+   "6_125": "Hades - Strong Arm #125 (6)",
+   "6_36": "Hades - Lord of the Dead #36 (6)",
+   "7_52": "Hades - Fast Talker #52 (7)",
+   "8_48": "Hades - Ruthless Tyrant #48 (8)",
+   "9_151": "Hades - Infernal Schemer #151 (9)"
+  },
+  "target": "9_237"
+ },
+ "9|238|Lilo - Best Explorer Ever": {
+  "lorcast": "crd_fbccd8fc95fa45009665824b0731c3d3",
+  "siblings": {
+   "11_17": "Lilo - Rock Star #17 (11)",
+   "11_195": "Lilo - Bundled Up #195 (11)",
+   "11_2": "Lilo - Snow Artist #2 (11)",
+   "11_223": "Lilo - Rock Star #223 (11)",
+   "13_10": "Lilo - Patient Weaver #10 (13)",
+   "1_184": "Lilo - Galactic Hero #184 (1)",
+   "1_9": "Lilo - Making a Wish #9 (1)",
+   "5_8": "Lilo - Junior Cake Decorator #8 (5)",
+   "6_2": "Lilo - Escape Artist #2 (6)",
+   "8_137": "Lilo - Causing an Uproar #137 (8)",
+   "8_217": "Lilo - Causing an Uproar #217 (8)",
+   "9_174": "Lilo - Best Explorer Ever #174 (9)",
+   "P2_25": "Lilo - Escape Artist #25 (P2)"
+  },
+  "target": "9_238"
+ },
+ "9|239|Scar - Finally King": {
+  "lorcast": "crd_3d02b1019aa34f70b5e0da64191d9326",
+  "siblings": {
+   "10_153": "Scar - Eerily Prepared #153 (10)",
+   "13_194": "Scar - Created by the Vine #194 (13)",
+   "13_243": "Scar - Created by the Vine #243 (13)",
+   "1_122": "Scar - Fiery Usurper #122 (1)",
+   "1_123": "Scar - Shameless Firebrand #123 (1)",
+   "1_158": "Scar - Mastermind #158 (1)",
+   "2_125": "Scar - Vicious Cheater #125 (2)",
+   "5_109": "Scar - Betrayer #109 (5)",
+   "5_212": "Scar - Vengeful Lion #212 (5)",
+   "5_93": "Scar - Vengeful Lion #93 (5)",
+   "6_127": "Scar - Heartless Hunter #127 (6)",
+   "6_47": "Scar - Tempestuous Lion #47 (6)",
+   "9_175": "Scar - Finally King #175 (9)",
+   "Coconut_17": "Scar - \"Finally King\" #17 (Coconut)",
+   "P2_14": "Scar - Heartless Hunter #14 (P2)",
+   "P3_21": "Scar - Eerily Prepared #21 (P3)"
+  },
+  "target": "9_239"
+ },
+ "9|240|Jasmine - Fearless Princess": {
+  "lorcast": "crd_7e0b8f2e97fc4d6ca8badbb552024f58",
+  "siblings": {
+   "10_149": "Jasmine - Soothing Princess #149 (10)",
+   "13_20": "Jasmine - Vine Expert #20 (13)",
+   "13_208": "Jasmine - Vine Expert #208 (13)",
+   "1_148": "Jasmine - Disguised #148 (1)",
+   "1_149": "Jasmine - Queen of Agrabah #149 (1)",
+   "2_151": "Jasmine - Heir of Agrabah #151 (2)",
+   "4_212": "Jasmine - Desert Warrior #212 (4)",
+   "4_78": "Jasmine - Desert Warrior #78 (4)",
+   "6_106": "Jasmine - Rebellious Princess #106 (6)",
+   "6_70": "Jasmine - Royal Seafarer #70 (6)",
+   "6_84": "Jasmine - Royal Commodore #84 (6)",
+   "7_173": "Jasmine - Inspired Researcher #173 (7)",
+   "8_162": "Jasmine - Resourceful Infiltrator #162 (8)",
+   "8_171": "Jasmine - Steady Strategist #171 (8)",
+   "8_221": "Jasmine - Steady Strategist #221 (8)",
+   "9_155": "Jasmine - Heir of Agrabah #155 (9)",
+   "9_178": "Jasmine - Fearless Princess #178 (9)",
+   "CC1_3": "Jasmine - Royal Seafarer #3 (CC1)",
+   "P3_26": "Jasmine - Soothing Princess #26 (P3)"
+  },
+  "target": "9_240"
+ },
+ "9|241|Minnie Mouse - Sweetheart Princess": {
+  "lorcast": "crd_77b92f4bb7d2460ea85b9d547cb8e72f",
+  "siblings": {
+   "10_181": "Minnie Mouse - Ghost Hunter #181 (10)",
+   "10_220": "Minnie Mouse - Ghost Hunter #220 (10)",
+   "10_35": "Minnie Mouse - Amethyst Champion #35 (10)",
+   "11_141": "Minnie Mouse - Tiny Tim's Mother #141 (11)",
+   "11_213": "Minnie Mouse - Mrs. Cratchit #213 (11)",
+   "11_72": "Minnie Mouse - Spinning Skater #72 (11)",
+   "11_88": "Minnie Mouse - Mrs. Cratchit #88 (11)",
+   "12_159": "Minnie Mouse - Practical Traveler #159 (12)",
+   "12_219": "Minnie Mouse - Practical Traveler #219 (12)",
+   "13_87": "Minnie Mouse - Curious Adventurer #87 (13)",
+   "14_155": "Minnie Mouse - Urban Visionary #155 (14)",
+   "14_92": "Minnie Mouse - Busy Go-Getter #92 (14)",
+   "1_116": "Minnie Mouse - Always Classy #116 (1)",
+   "1_13": "Minnie Mouse - Beloved Princess #13 (1)",
+   "2_113": "Minnie Mouse - Stylish Surfer #113 (2)",
+   "2_114": "Minnie Mouse - Wide-Eyed Diver #114 (2)",
+   "2_115": "Minnie Mouse - Zipping Around #115 (2)",
+   "3_183": "Minnie Mouse - Funky Spelunker #183 (3)",
+   "3_9": "Minnie Mouse - Musical Artist #9 (3)",
+   "4_17": "Minnie Mouse - Musketeer Champion #17 (4)",
+   "4_206": "Minnie Mouse - Musketeer Champion #206 (4)",
+   "5_126": "Minnie Mouse - Dazzling Dancer #126 (5)",
+   "5_15": "Minnie Mouse - Drum Major #15 (5)",
+   "5_152": "Minnie Mouse - Quick-Thinking Inventor #152 (5)",
+   "5_24": "Minnie Mouse - Compassionate Friend #24 (5)",
+   "6_120": "Minnie Mouse - Pirate Lookout #120 (6)",
+   "7_31": "Minnie Mouse - Storyteller #31 (7)",
+   "8_6": "Minnie Mouse - Daring Defender #6 (8)",
+   "9_5": "Minnie Mouse - Sweetheart Princess #5 (9)",
+   "P1_16": "Minnie Mouse - Wide-Eyed Diver #16 (P1)",
+   "P2_12": "Minnie Mouse - Pirate Lookout #12 (P2)",
+   "P2_35": "Minnie Mouse - Daring Defender #35 (P2)",
+   "P3_17": "Minnie Mouse - Pirate Lookout #17 (P3)",
+   "RPH_4": "Minnie Mouse - Urban Visionary #4 (RPH)"
+  },
+  "target": "9_241"
+ },
+ "9|242|Mickey Mouse - Brave Little Prince": {
+  "lorcast": "crd_4d10d4cd91454ff389318fd9a19a879f",
+  "siblings": {
+   "10_160": "Mickey Mouse - Detective #160 (10)",
+   "10_23": "Mickey Mouse - Amber Champion #23 (10)",
+   "11_159": "Mickey Mouse - Bob Cratchit #159 (11)",
+   "11_219": "Mickey Mouse - Bob Cratchit #219 (11)",
+   "11_91": "Mickey Mouse - Snowboard Ace #91 (11)",
+   "12_26": "Mickey Mouse - Expedition Leader #26 (12)",
+   "12_52": "Mickey Mouse - Experienced Traveler #52 (12)",
+   "13_155": "Mickey Mouse - Inquisitive Explorer #155 (13)",
+   "14_23": "Mickey Mouse - Best in Town #23 (14)",
+   "14_241": "Mickey Mouse - Best in Town #241 (14)",
+   "1_115": "Mickey Mouse - Brave Little Tailor #115 (1)",
+   "1_154": "Mickey Mouse - Detective #154 (1)",
+   "1_186": "Mickey Mouse - Musketeer #186 (1)",
+   "1_210": "Mickey Mouse - Artful Rogue #210 (1)",
+   "1_88": "Mickey Mouse - Artful Rogue #88 (1)",
+   "2_13": "Mickey Mouse - Friendly Face #13 (2)",
+   "4_15": "Mickey Mouse - Leader of the Band #15 (4)",
+   "4_16": "Mickey Mouse - Musketeer Captain #16 (4)",
+   "4_187": "Mickey Mouse - Playful Sorcerer #187 (4)",
+   "4_225": "Mickey Mouse - Playful Sorcerer #225 (4)",
+   "5_112": "Mickey Mouse - Enthusiastic Dancer #112 (5)",
+   "5_176": "Mickey Mouse - Food Fight Defender #176 (5)",
+   "6_103": "Mickey Mouse - Pirate Captain #103 (6)",
+   "6_115": "Mickey Mouse - Courageous Sailor #115 (6)",
+   "6_187": "Mickey Mouse - Night Watch #187 (6)",
+   "7_200": "Mickey Mouse - Inspirational Warrior #200 (7)",
+   "7_221": "Mickey Mouse - Inspirational Warrior #221 (7)",
+   "8_199": "Mickey Mouse - Giant Mouse #199 (8)",
+   "9_111": "Mickey Mouse - Brave Little Prince #111 (9)",
+   "Coconut_13": "Mickey Mouse - \"Brave Little Tailor\" #13 (Coconut)",
+   "D23_1": "Mickey Mouse - Brave Little Tailor #1 (D23)",
+   "D23_7": "Mickey Mouse - Playful Sorcerer #7 (D23)",
+   "P1_1": "Mickey Mouse - Brave Little Tailor #1 (P1)",
+   "P1_11": "Mickey Mouse - Musketeer #11 (P1)",
+   "P1_18": "Mickey Mouse - Friendly Face #18 (P1)",
+   "P1_34": "Mickey Mouse - Leader of the Band #34 (P1)",
+   "P1_8": "Mickey Mouse - Detective #8 (P1)",
+   "P2_18": "Mickey Mouse - Pirate Captain #18 (P2)",
+   "P3_13": "Mickey Mouse - Pirate Captain #13 (P3)",
+   "Q3_1": "Mickey Mouse - Rescued from the Entrance #1 (Q3)"
+  },
+  "target": "9_242"
+ },
+ "9|4|Mulan - Elite Archer": {
+  "lorcast": "crd_cc7245fe6887454fb31fa94f4b346a5c",
+  "siblings": {
+   "10_126": "Mulan - Standing Her Ground #126 (10)",
+   "10_215": "Mulan - Standing Her Ground #215 (10)",
+   "11_108": "Mulan - Ready for Battle #108 (11)",
+   "11_229": "Mulan - Resourceful Recruit #229 (11)",
+   "11_69": "Mulan - Resourceful Recruit #69 (11)",
+   "13_192": "Mulan - Created by the Vine #192 (13)",
+   "13_224": "Mulan - Created by the Vine #224 (13)",
+   "14_127": "Mulan - Martial Arts Master #127 (14)",
+   "14_234": "Mulan - Martial Arts Master #234 (14)",
+   "1_118": "Mulan - Imperial Soldier #118 (1)",
+   "2_117": "Mulan - Soldier in Training #117 (2)",
+   "2_15": "Mulan - Free Spirit #15 (2)",
+   "2_16": "Mulan - Reflecting #16 (2)",
+   "4_114": "Mulan - Elite Archer #114 (4)",
+   "4_115": "Mulan - Enemy of Entanglement #115 (4)",
+   "4_116": "Mulan - Injured Soldier #116 (4)",
+   "4_189": "Mulan - Armored Fighter #189 (4)",
+   "4_224": "Mulan - Elite Archer #224 (4)",
+   "7_141": "Mulan - Imperial General #141 (7)",
+   "7_193": "Mulan - Disguised Soldier #193 (7)",
+   "8_141": "Mulan - Charging Ahead #141 (8)",
+   "9_10": "Mulan - Free Spirit #10 (9)",
+   "9_125": "Mulan - Injured Soldier #125 (9)",
+   "9_126": "Mulan - Elite Archer #126 (9)",
+   "9_142": "Mulan - Considerate Diplomat #142 (9)",
+   "9_235": "Mulan - Considerate Diplomat #235 (9)",
+   "C2_3": "Mulan - Charging Ahead #3 (C2)",
+   "C2_7": "Mulan - Charging Ahead #7 (C2)",
+   "P1_37": "Mulan - Enemy of Entanglement #37 (P1)",
+   "P3_38": "Mulan - Disguised Soldier #38 (P3)"
+  },
+  "target": "CC1_4"
+ },
+ "9|5|Pegasus - Gift for Hercules": {
+  "lorcast": "crd_6da933a64900487e99028f2a59b09754",
+  "siblings": {
+   "12_106": "Pegasus - Searching High and Low #106 (12)",
+   "4_120": "Pegasus - Flying Steed #120 (4)",
+   "4_83": "Pegasus - Cloud Racer #83 (4)",
+   "4_84": "Pegasus - Gift for Hercules #84 (4)",
+   "9_212": "Pegasus - Gift for Hercules #212 (9)",
+   "9_84": "Pegasus - Gift for Hercules #84 (9)",
+   "C2_1": "Pegasus - Gift for Hercules #1 (C2)"
+  },
+  "target": "C2_5"
+ },
+ "9|6|Tinker Bell - Giant Fairy": {
+  "lorcast": "crd_b379b6dbf8f14fa886a99b625e3c42a9",
+  "siblings": {
+   "10_106": "Tinker Bell - Fancy Footwork #106 (10)",
+   "10_115": "Tinker Bell - Temperamental Fairy #115 (10)",
+   "10_214": "Tinker Bell - Fancy Footwork #214 (10)",
+   "11_48": "Tinker Bell - Snowflake Collector #48 (11)",
+   "13_56": "Tinker Bell - Finding a Way #56 (13)",
+   "14_209": "Tinker Bell - Curious Fairy #209 (14)",
+   "14_45": "Tinker Bell - Curious Fairy #45 (14)",
+   "1_193": "Tinker Bell - Giant Fairy #193 (1)",
+   "1_194": "Tinker Bell - Tiny Tactician #194 (1)",
+   "1_216": "Tinker Bell - Giant Fairy #216 (1)",
+   "1_58": "Tinker Bell - Peter Pan's Ally #58 (1)",
+   "1_93": "Tinker Bell - Most Helpful #93 (1)",
+   "3_157": "Tinker Bell - Very Clever Fairy #157 (3)",
+   "3_22": "Tinker Bell - Generous Fairy #22 (3)",
+   "6_43": "Tinker Bell - Fast Flier #43 (6)",
+   "6_48": "Tinker Bell - Queen of the Azurite Fairies #48 (6)",
+   "8_136": "Tinker Bell - Insistent Fairy #136 (8)",
+   "9_12": "Tinker Bell - Generous Fairy #12 (9)",
+   "9_188": "Tinker Bell - Giant Fairy #188 (9)",
+   "9_189": "Tinker Bell - Tiny Tactician #189 (9)",
+   "9_88": "Tinker Bell - Most Helpful #88 (9)",
+   "C2_18": "Tinker Bell - Insistent Fairy #18 (C2)",
+   "Coconut_18": "Tinker Bell - \"Giant Fairy\" #18 (Coconut)",
+   "P3_11": "Tinker Bell - Giant Fairy #11 (P3)",
+   "P3_33": "Tinker Bell - Snowflake Collector #33 (P3)",
+   "P3_34": "Tinker Bell - Snowflake Collector #34 (P3)"
+  },
+  "target": "CC1_6"
+ }
+}
