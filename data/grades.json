@@ -11,7 +11,8 @@
   "photos_needed": [
    "One photo tilted under a light so the foil shows (print lines)"
   ],
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|860220065639|0": {
   "chance_9_plus": 0.55,
@@ -39,7 +40,8 @@
   "photos_needed": [
    "One photo tilted under a light so the foil shows (print lines)"
   ],
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|820460683460|0": {
   "chance_9_plus": 0.5,
@@ -54,7 +56,8 @@
    "Close-up of the back bottom-left corner",
    "One photo tilted under a light so the foil shows (print lines)"
   ],
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|820460652076|0": {
   "chance_9_plus": 0.68,
@@ -68,7 +71,8 @@
   "photos_needed": [
    "One photo tilted under a light so the foil shows (print lines)"
   ],
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|860219861219|0": {
   "chance_9_plus": 0.55,
@@ -125,7 +129,8 @@
    "Close-up of the front top-right corner and top edge",
    "Back photo with the bottom edge visible"
   ],
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|128224047600|0": {
   "chance_9_plus": 0.58,
@@ -140,7 +145,8 @@
    "Close-up of the back left edge",
    "One photo tilted under a light so the foil shows (print lines)"
   ],
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|960150552367|0": {
   "chance_9_plus": 0.55,
@@ -237,7 +243,8 @@
    "Front and back out of the sleeve",
    "Close-ups of all 4 front and back corners"
   ],
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|860219855882|0": {
   "chance_9_plus": 0.45,
@@ -252,7 +259,8 @@
    "Front and back out of the sleeve",
    "Close-ups of all 4 front and back corners"
   ],
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|366871605629|0": {
   "chance_9_plus": 0.4,
@@ -281,7 +289,8 @@
    "A back photo without glare",
    "Close-ups of all 4 front and back corners"
   ],
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|206641532341|0": {
   "chance_9_plus": 0.55,
@@ -323,7 +332,8 @@
    "Close-ups of all 4 front and back corners"
   ],
   "photo_hash": "9bdae350ac6d",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|307213984523|0": {
   "chance_9_plus": 0.5,
@@ -437,7 +447,8 @@
    "Close-ups of all 4 front and back corners"
   ],
   "photo_hash": "ae9a799096a7",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|227651417232|0": {
   "chance_9_plus": 0.55,
@@ -535,7 +546,8 @@
    "One photo tilted under a light so the foil shows (print lines)"
   ],
   "photo_hash": "dcb5fe0b4df5",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|377604307855|0": {
   "chance_9_plus": 0.6,
@@ -670,7 +682,8 @@
    "One photo tilted under a light so the foil shows (print lines)"
   ],
   "photo_hash": "f3b4ca3389f6",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|227431116796|0": {
   "chance_9_plus": 0.6,
@@ -712,7 +725,8 @@
    "One photo tilted under a light so the foil shows (print lines)"
   ],
   "photo_hash": "edc7795b771f",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|920056144623|0": {
   "chance_9_plus": 0.62,
@@ -727,7 +741,8 @@
    "One photo tilted under a light so the foil shows (print lines)"
   ],
   "photo_hash": "94aadb51437e",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|168465278027|0": {
   "chance_9_plus": 0.55,
@@ -811,7 +826,8 @@
    "Back photo with the bottom edge visible"
   ],
   "photo_hash": "ac86717ec1b0",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|147629627825|0": {
   "chance_9_plus": 0.5,
@@ -937,7 +953,8 @@
    "Close-ups of all 4 front and back corners"
   ],
   "photo_hash": "241c4cd17359",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|840104831672|0": {
   "chance_9_plus": 0.55,
@@ -1007,7 +1024,8 @@
    "One photo tilted under a light so the foil shows (print lines)"
   ],
   "photo_hash": "34fdc026c7ee",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|336694911516|0": {
   "chance_9_plus": 0.55,
@@ -1089,7 +1107,8 @@
    "One photo tilted under a light so the foil shows (print lines)"
   ],
   "photo_hash": "286730088146",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|407411216161|0": {
   "chance_9_plus": 0.5,
@@ -1144,7 +1163,8 @@
    "One photo tilted under a light so the foil shows (print lines)"
   ],
   "photo_hash": "4e4c44244532",
-  "zoomed": true
+  "zoomed": true,
+  "spot": true
  },
  "v1|128029591193|0": {
   "chance_9_plus": 0.0,
