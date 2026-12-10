@@ -1,8 +1,50 @@
 {
- "updated": "2026-12-10T21:50+00:00",
- "checked": 0,
- "agree": 0,
- "agreement": null,
- "pairs": {},
- "misses": []
+ "updated": "2026-12-10T21:57+00:00",
+ "checked": 20,
+ "agree": 16,
+ "agreement": 0.8,
+ "pairs": {
+  "good|good": 5,
+  "maybe|maybe": 1,
+  "maybe|need_photos": 5,
+  "maybe|unlikely": 1,
+  "need_photos|need_photos": 3,
+  "good|need_photos": 2,
+  "unlikely|need_photos": 1,
+  "maybe|good": 2
+ },
+ "misses": [
+  {
+   "id": "v1|920056144623|0",
+   "card": "NM buzz lightyear - jungle ranger iconic 241/204",
+   "claude": "good",
+   "github": "need_photos",
+   "agree": false,
+   "date": ""
+  },
+  {
+   "id": "v1|237130819829|0",
+   "card": "Disney Lorcana TCG - Olaf - Happy Passenger - Ench",
+   "claude": "maybe",
+   "github": "good",
+   "agree": false,
+   "date": ""
+  },
+  {
+   "id": "v1|377689758076|0",
+   "card": "Jasmine - Desert Warrior (Enchanted) 212/204 Ursul",
+   "claude": "maybe",
+   "github": "good",
+   "agree": false,
+   "date": ""
+  },
+  {
+   "id": "v1|407263918440|0",
+   "card": "Ravensburger Disney Lorcana Cinderella - Stouthear",
+   "claude": "good",
+   "github": "need_photos",
+   "agree": false,
+   "date": ""
+  }
+ ]
 }
