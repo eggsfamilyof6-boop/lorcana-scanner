@@ -1,0 +1,10 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in "https://www.pricecharting.com/game/lorcana-rise-of-the-floodborn/cinderella-ballroom-sensation-205" "https://tcgcsv.com/tcgplayer/categories" "https://tcgcsv.com/tcgplayer/71/groups" "https://api.lorcast.com/v0/cards/search?q=cinderella%20ballroom" ; do
+            code=$(curl -s -o /tmp/o -w "%{http_code}" -A "Mozilla/5.0" "$u"); echo "$code $(wc -c </tmp/o) $u"; head -c 600 /tmp/o; echo; echo ----; done
+          curl -s -A "Mozilla/5.0" "https://www.pricecharting.com/game/lorcana-rise-of-the-floodborn/cinderella-ballroom-sensation-205" | grep -o 'completed-auctions-used.*' | head -c 3000
