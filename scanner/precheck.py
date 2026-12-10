@@ -491,6 +491,26 @@ def run(listings, max_n=None, workers=4, eb=None):
     return done
 
 
+def dedupe(listings):
+    """Same seller, same card, several copies: keep their best one (passed the photo check first, then the
+    cheapest, then the newest) and cut the rest."""
+    rank = {"pass": 0, "needs_photos": 1, "fail": 2}
+    groups = collections.defaultdict(list)
+    for r in listings.values():
+        if r.get("status") == "live" and not r.get("excluded"):
+            groups[(r.get("seller"), r.get("card_key"))].append(r)
+    cut = 0
+    for rows in groups.values():
+        if len(rows) < 2:
+            continue
+        rows.sort(key=lambda r: (rank.get((r.get("precheck") or {}).get("status"), 3), r.get("total") or 1e9,
+                                 -(datetime.fromisoformat((r.get("created") or "1970-01-01T00:00:00Z").replace("Z", "+00:00")).timestamp())))
+        for r in rows[1:]:
+            r.setdefault("excluded", []).append("duplicate (same seller has a better copy listed)")
+            cut += 1
+    return cut
+
+
 def pick_to_grade(listings, cards, eb=None):
     """Today's Claude grading queue: pre-check passes not graded yet, most valuable cards first."""
     from .find import needs_grade
@@ -565,6 +585,7 @@ def main(argv=None):
     except Exception:
         eb = None
     n = run(listings, a.max, a.workers, eb)
+    print(f"duplicates cut: {dedupe(listings)}")
     live = [r for r in listings.values() if r.get("status") == "live"]
     counts = collections.Counter("excluded" if r.get("excluded") else (r.get("precheck") or {}).get("status", "not checked")
                                  for r in live)

@@ -20489,6 +20489,9 @@
   "created": "2026-12-02T18:26:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 279,
   "first_seen": "2026-12-09",
@@ -56512,6 +56515,9 @@
   "created": "2026-09-16T07:32:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -57344,6 +57350,9 @@
   "created": "2026-10-01T02:06:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653387,
   "first_seen": "2026-12-09",
@@ -57533,6 +57542,9 @@
   "created": "2026-10-01T02:07:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -57624,6 +57636,9 @@
   "created": "2026-10-01T02:07:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -57812,6 +57827,9 @@
   "created": "2026-10-01T02:09:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -58094,6 +58112,9 @@
   "created": "2026-10-01T02:09:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -58188,6 +58209,9 @@
   "created": "2026-10-01T02:10:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -60618,6 +60642,9 @@
   "created": "2026-10-27T03:44:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -61081,6 +61108,9 @@
   "created": "2026-10-27T03:46:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653387,
   "first_seen": "2026-12-09",
@@ -61482,6 +61512,9 @@
   "created": "2026-10-29T04:04:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -71836,6 +71869,9 @@
   "created": "2026-08-01T05:15:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 70361,
   "first_seen": "2026-12-09",
@@ -77759,6 +77795,9 @@
   "created": "2026-08-22T23:35:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 163,
   "first_seen": "2026-12-09",
@@ -82892,6 +82931,9 @@
   "created": "2026-06-20T22:35:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 239,
   "first_seen": "2026-12-09",
@@ -87999,6 +88041,9 @@
   "created": "2026-06-28T23:29:20.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 239,
   "first_seen": "2026-12-09",
@@ -89142,6 +89187,9 @@
   "created": "2026-07-09T18:36:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 239,
   "first_seen": "2026-12-09",
@@ -110886,6 +110934,9 @@
   "created": "2026-08-16T17:36:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 346,
   "first_seen": "2026-12-09",
@@ -132428,6 +132479,9 @@
   "created": "2026-10-23T06:03:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 688,
   "first_seen": "2026-12-09",
@@ -132524,6 +132578,9 @@
   "created": "2026-10-23T06:03:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 688,
   "first_seen": "2026-12-09",
@@ -132618,6 +132675,9 @@
   "created": "2026-10-23T06:04:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 688,
   "first_seen": "2026-12-09",
@@ -132910,6 +132970,9 @@
   "created": "2026-10-23T06:17:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 688,
   "first_seen": "2026-12-09",
@@ -133100,6 +133163,9 @@
   "created": "2026-10-23T11:00:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 686,
   "first_seen": "2026-12-09",
@@ -133559,6 +133625,9 @@
   "created": "2026-10-23T11:29:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 688,
   "first_seen": "2026-12-09",
@@ -133654,6 +133723,9 @@
   "created": "2026-10-23T11:29:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 688,
   "first_seen": "2026-12-09",
@@ -133842,6 +133914,9 @@
   "created": "2026-10-23T11:41:56.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 686,
   "first_seen": "2026-12-09",
@@ -133940,6 +134015,9 @@
   "created": "2026-10-23T11:42:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 686,
   "first_seen": "2026-12-09",
@@ -134036,6 +134114,9 @@
   "created": "2026-10-23T11:43:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 686,
   "first_seen": "2026-12-09",
@@ -134134,6 +134215,9 @@
   "created": "2026-10-23T12:04:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 686,
   "first_seen": "2026-12-09",
@@ -135040,6 +135124,9 @@
   "created": "2026-11-03T17:23:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 98.6,
   "fb_score": 71,
   "first_seen": "2026-12-09",
@@ -138938,6 +139025,9 @@
   "created": "2026-07-20T18:28:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.9,
   "fb_score": 37429,
   "first_seen": "2026-12-09",
@@ -145712,6 +145802,9 @@
   "created": "2026-12-09T22:44:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.2,
   "fb_score": 652,
   "first_seen": "2026-12-09",
@@ -174733,6 +174826,9 @@
   "created": "2026-06-28T21:59:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1789,
   "first_seen": "2026-12-09",
@@ -176826,6 +176922,9 @@
   "created": "2026-08-20T20:19:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2035,
   "first_seen": "2026-12-09",
@@ -197118,6 +197217,9 @@
   "created": "2026-10-01T02:07:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653387,
   "first_seen": "2026-12-09",
@@ -197212,6 +197314,9 @@
   "created": "2026-10-01T02:08:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -197397,6 +197502,9 @@
   "created": "2026-10-01T02:09:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -197488,6 +197596,9 @@
   "created": "2026-10-01T02:10:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -197579,6 +197690,9 @@
   "created": "2026-10-01T02:10:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -197767,6 +197881,9 @@
   "created": "2026-10-01T02:11:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653387,
   "first_seen": "2026-12-09",
@@ -200867,6 +200984,9 @@
   "created": "2026-10-09T17:36:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -202013,6 +202133,9 @@
   "created": "2026-10-20T18:55:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -223563,6 +223686,9 @@
   "created": "2026-07-12T22:01:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 68,
   "first_seen": "2026-12-09",
@@ -230848,6 +230974,9 @@
   "created": "2026-10-01T02:07:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653387,
   "first_seen": "2026-12-09",
@@ -230942,6 +231071,9 @@
   "created": "2026-10-01T02:07:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653387,
   "first_seen": "2026-12-09",
@@ -231131,6 +231263,9 @@
   "created": "2026-10-01T02:07:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -231222,6 +231357,9 @@
   "created": "2026-10-01T02:08:38.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -231316,6 +231454,9 @@
   "created": "2026-10-01T02:09:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -231511,6 +231652,9 @@
   "created": "2026-10-01T02:10:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -231606,6 +231750,9 @@
   "created": "2026-10-01T02:10:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -233715,6 +233862,9 @@
   "created": "2026-10-27T03:44:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -233806,6 +233956,9 @@
   "created": "2026-10-27T03:44:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -234094,6 +234247,9 @@
   "created": "2026-10-27T03:46:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653387,
   "first_seen": "2026-12-09",
@@ -234469,6 +234625,9 @@
   "created": "2026-10-29T04:04:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -250476,6 +250635,9 @@
   "created": "2026-06-23T13:24:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 26,
   "first_seen": "2026-12-09",
@@ -261617,6 +261779,9 @@
   "created": "2026-08-14T22:29:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.5,
   "fb_score": 1017,
   "first_seen": "2026-12-09",
@@ -263640,6 +263805,9 @@
   "created": "2026-09-08T22:56:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.6,
   "fb_score": 1751,
   "first_seen": "2026-12-09",
@@ -273470,6 +273638,9 @@
   "created": "2026-11-29T17:39:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 314,
   "first_seen": "2026-12-09",
@@ -273932,6 +274103,9 @@
   "created": "2026-11-29T18:37:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 314,
   "first_seen": "2026-12-09",
@@ -311654,6 +311828,9 @@
   "created": "2026-12-04T05:04:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 68,
   "first_seen": "2026-12-09",
@@ -320929,6 +321106,9 @@
   "created": "2026-10-27T03:44:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -321663,6 +321843,9 @@
   "created": "2026-10-29T04:04:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -323722,6 +323905,9 @@
   "created": "2026-11-17T17:15:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 98.8,
   "fb_score": 15262,
   "first_seen": "2026-12-09",
@@ -327726,6 +327912,9 @@
   "created": "2026-10-12T16:43:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.4,
   "fb_score": 835,
   "first_seen": "2026-12-09",
@@ -328119,6 +328308,9 @@
   "created": "2026-10-16T00:22:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 107,
   "first_seen": "2026-12-09",
@@ -330407,6 +330599,9 @@
   "created": "2026-11-12T18:54:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.5,
   "fb_score": 333,
   "first_seen": "2026-12-09",
@@ -331730,6 +331925,9 @@
   "created": "2026-11-26T08:10:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 1370,
   "first_seen": "2026-12-09",
@@ -339891,6 +340089,9 @@
   "created": "2026-10-20T03:42:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 23,
   "first_seen": "2026-12-09",
@@ -351075,6 +351276,9 @@
   "created": "2026-10-14T23:12:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2248,
   "first_seen": "2026-12-09",
@@ -352513,6 +352717,9 @@
   "created": "2026-10-27T03:31:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "duplicate (same seller has a better copy listed)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 31,
   "first_seen": "2026-12-09",
