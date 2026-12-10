@@ -549,10 +549,10 @@
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw on mat; looks clean, back photo slightly tilted",
+   "notes": "Zoomed: back photo angled with glare on the top half; front and bottom corners clean",
    "photo_hash": "9bdae350ac6d",
    "photos_needed": [
-    "A straight-on back photo to check centering",
+    "A straight-on back photo without glare",
     "Close-ups of all 4 front and back corners"
    ],
    "possible_fake": false
@@ -15534,16 +15534,17 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.1,
+   "chance_9_plus": 0.42,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw; front and back look clean",
+   "notes": "Zoomed: thin white line along the back top edge (possible edge whitening); bottom hidden by the stand",
    "photo_hash": "ac86717ec1b0",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "Close-up of the back top edge",
+    "Back photo with the bottom edge visible"
    ],
    "possible_fake": false
   },
@@ -18425,15 +18426,17 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.15,
+   "chance_9_plus": 0.5,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw on stand with close-ups; looks clean",
+   "notes": "Zoomed: front photo cropped and tilted, back top half glare, stand covers the bottom edge",
    "photo_hash": "ae9a799096a7",
    "photos_needed": [
+    "Full straight-on front photo",
+    "Back photo without the stand and glare",
     "Close-ups of all 4 front and back corners"
    ],
    "possible_fake": false
@@ -19805,16 +19808,17 @@
   "format": "Buy It Now",
   "grade": {
    "centering": "",
-   "chance_10": 0.15,
-   "chance_9_plus": 0.5,
+   "chance_10": 0.22,
+   "chance_9_plus": 0.58,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw on felt with close-ups; back left/right a little uneven",
+   "notes": "Zoomed: corners crisp, back centering ~56/44 (fine); small light speck on the back left edge",
    "photo_hash": "27024cb2cf7c",
    "photos_needed": [
-    "A straight-on back photo to check left/right centering"
+    "Close-up of the back left edge",
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -47697,15 +47701,16 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.12,
+   "chance_9_plus": 0.45,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
-   "needs_photos": false,
-   "notes": "Raw; front and back look clean, centered",
+   "needs_photos": true,
+   "notes": "Zoomed: photos too soft and cropped to check corners or edges",
    "photo_hash": "241c4cd17359",
    "photos_needed": [
+    "Sharp, in-focus front and back",
     "Close-ups of all 4 front and back corners"
    ],
    "possible_fake": false
@@ -105485,16 +105490,16 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.32,
+   "chance_9_plus": 0.72,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw, sharp; back centered, clean",
+   "notes": "Zoomed: all 8 corners sharp, edges clean, back centering close to 50/50 both ways. Best of the 20. Confidence: medium",
    "photo_hash": "f3b4ca3389f6",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -132879,16 +132884,17 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.12,
+   "chance_9_plus": 0.48,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw on stand, sharp; back centered",
+   "notes": "Zoomed: small light spot on the back top-left corner (possible whitening); rest clean",
    "photo_hash": "34fdc026c7ee",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "Close-up of the back top-left corner",
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -238968,16 +238974,16 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.3,
+   "chance_9_plus": 0.68,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw, sharp; back centered, corners look sharp",
+   "notes": "Zoomed: all corners and edges clean, back centering ~60/40 T/B (fine for a 10). Confidence: medium",
    "photo_hash": "dcb5fe0b4df5",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -250124,16 +250130,17 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.22,
+   "chance_9_plus": 0.58,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw on stand, sharp; looks clean",
+   "notes": "Zoomed: back right corners look slightly squared (ding or photo angle?); centering fine",
    "photo_hash": "286730088146",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "Close-ups of the back right corners",
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -266888,16 +266895,17 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
+   "chance_10": 0.22,
    "chance_9_plus": 0.6,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw; front and back look clean",
+   "notes": "Zoomed: back top half has glare; bottom corners clean, centering close to even",
    "photo_hash": "4e4c44244532",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "A back photo without glare",
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -313600,16 +313608,17 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.2,
+   "chance_9_plus": 0.58,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Scans; clean, centering close",
+   "notes": "Zoomed: corners clean, but back top/bottom looks ~65/35 to 70/30 (still inside PSA 10's 75/25, close); scan slightly tilted",
    "photo_hash": "edc7795b771f",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "A straight-on back photo to confirm centering",
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -315727,16 +315736,16 @@
   "format": "Buy It Now",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.3,
+   "chance_9_plus": 0.7,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw on black, 2 photos; front and back look clean, no close-ups of corners",
+   "notes": "Zoomed: all 8 corners sharp, edges clean, back centering ~57/43 L/R and even T/B. Surface not visible (foil glare). Confidence: medium",
    "photo_hash": "80f510cf0cb0",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -315838,16 +315847,16 @@
   "format": "Buy It Now",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.28,
+   "chance_9_plus": 0.65,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw, back looks centered; clean surface, no close-ups",
+   "notes": "Zoomed: corners and edges clean, back centering ~58/42. Surface not visible. Confidence: medium",
    "photo_hash": "552a8fcb9fac",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -315953,16 +315962,16 @@
   "format": "Buy It Now",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.3,
+   "chance_9_plus": 0.68,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw, 2 photos; looks clean, no close-ups",
+   "notes": "Zoomed: all corners and edges clean, back centering close to even. Confidence: medium",
    "photo_hash": "7f729b5e78b4",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -316065,16 +316074,17 @@
   "format": "Buy It Now",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.15,
+   "chance_9_plus": 0.5,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw, 2 photos; looks clean, no close-ups",
+   "notes": "Zoomed: possible tiny white spot on the back bottom-left corner; rest clean, centering fine",
    "photo_hash": "dd1aacc88c7e",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "Close-up of the back bottom-left corner",
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -316178,16 +316188,17 @@
   "format": "Buy It Now",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.2,
+   "chance_9_plus": 0.55,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw, 2 photos; looks clean, no close-ups",
+   "notes": "Zoomed: thin light line along the front top-right edge (whitening or glare?); back bottom edge hidden by the stand",
    "photo_hash": "8a22f9b1dfa4",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "Close-up of the front top-right corner and top edge",
+    "Back photo with the bottom edge visible"
    ],
    "possible_fake": false
   },
@@ -330178,16 +330189,16 @@
   "format": "Buy It Now",
   "grade": {
    "centering": "",
-   "chance_10": 0.2,
-   "chance_9_plus": 0.55,
+   "chance_10": 0.12,
+   "chance_9_plus": 0.45,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
-   "needs_photos": false,
-   "notes": "Front raw, back sleeved; corners look sharp, centering roughly even",
+   "needs_photos": true,
+   "notes": "Zoomed: card is actually in a clear sleeve (not raw), so corners and edges can't be checked",
    "photo_hash": "91ce041082e4",
    "photos_needed": [
-    "Back out of the sleeve",
+    "Front and back out of the sleeve",
     "Close-ups of all 4 front and back corners"
    ],
    "possible_fake": false
@@ -330292,16 +330303,16 @@
   "format": "Buy It Now",
   "grade": {
    "centering": "",
-   "chance_10": 0.2,
-   "chance_9_plus": 0.55,
+   "chance_10": 0.12,
+   "chance_9_plus": 0.45,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
-   "needs_photos": false,
-   "notes": "Front raw, back sleeved; looks clean, centering roughly even",
+   "needs_photos": true,
+   "notes": "Zoomed: card is actually in a clear sleeve (not raw), so corners and edges can't be checked",
    "photo_hash": "7d1b8a44fb7e",
    "photos_needed": [
-    "Back out of the sleeve",
+    "Front and back out of the sleeve",
     "Close-ups of all 4 front and back corners"
    ],
    "possible_fake": false
@@ -343448,15 +343459,16 @@
   "grade": {
    "centering": "",
    "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_9_plus": 0.62,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw on stand, sharp; back centered",
+   "notes": "Zoomed: back corners and edges clean, centering even; front photo cuts off the left side",
    "photo_hash": "94aadb51437e",
    "photos_needed": [
-    "Close-ups of all 4 front and back corners"
+    "Full front photo showing all 4 corners",
+    "One photo tilted under a light so the foil shows (print lines)"
    ],
    "possible_fake": false
   },
@@ -349825,15 +349837,16 @@
   "format": "Buy It Now + Best Offer",
   "grade": {
    "centering": "",
-   "chance_10": 0.25,
-   "chance_9_plus": 0.6,
+   "chance_10": 0.2,
+   "chance_9_plus": 0.55,
    "exclude": "",
    "flaws": "",
    "graded_on": "2026-12-10",
    "needs_photos": false,
-   "notes": "Raw on stand, sharp photos; corners and edges look clean, back close to even",
+   "notes": "Zoomed: back top half washed out by glare, can't check those corners; bottom corners clean",
    "photo_hash": "ce2f2760c4d2",
    "photos_needed": [
+    "A back photo without glare",
     "Close-ups of all 4 front and back corners"
    ],
    "possible_fake": false
