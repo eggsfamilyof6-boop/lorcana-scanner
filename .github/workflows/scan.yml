@@ -2,7 +2,11 @@ name: scan
 
 on:
   schedule:
-    - cron: "17 9 * * *"    # 2:17 AM Arizona (UTC-7): find every listing, then rank
+    # GitHub's timer often starts late or skips a night, so there are three chances; a later one
+    # stops right away if that night's scan already finished (see the check job)
+    - cron: "17 9 * * *"    # 2:17 AM Arizona (UTC-7)
+    - cron: "17 10 * * *"   # 3:17 AM backup
+    - cron: "47 11 * * *"   # 4:47 AM backup
   workflow_dispatch:
 
 permissions:
@@ -13,7 +17,23 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      done: ${{ steps.c.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: reports
+      - id: c
+        run: |
+          t=$(python3 -c "import json;print(json.load(open('reports/precheck_summary.json')).get('time',''))" 2>/dev/null || echo "")
+          today=$(date -u +%Y-%m-%d)
+          # a scan that finished after 1 AM Arizona (08:00 UTC) today counts as tonight's
+          if [ "${{ github.event_name }}" = "schedule" ] && [[ "$t" > "${today}T08:00" ]]; then echo "done=yes" >> "$GITHUB_OUTPUT"; echo "already scanned tonight ($t)"; else echo "done=no" >> "$GITHUB_OUTPUT"; fi
   scan:
+    needs: check
+    if: needs.check.outputs.done != 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
