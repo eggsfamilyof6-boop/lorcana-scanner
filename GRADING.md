@@ -6,14 +6,20 @@ changed the main photo) that passed the free photo pre-check (`scanner/precheck.
 1. Clone this repo, then: `git fetch origin photos && git worktree add ../photos origin/photos`
    (`../photos/to_grade.json` + `../photos/photos/<item id>/1.jpg, 2.jpg, ...`).
    If `to_grade.json`'s `time` is more than 6 hours old, or the branch is missing, stop: nothing to grade.
-2. For every listing in `to_grade.json`, open every photo with the Read tool and judge it like a PSA grader:
-   - **Centering** front and back. PSA 9 needs about 60/40 or better; PSA 10 about 55/45 front, 75/25 back.
-     `scanner/centering.py` measures it (`pip install opencv-python-headless`; see its `--help`). If the photo
-     is angled, sleeved or blurry at the edges, say centering is unmeasured rather than guess.
-   - **Corners** (all that are visible), **edges**, **surface** (scratches, print lines, dents; look hardest at
-     the front foil), **flatness** (curl, warp).
-   - **Fakes**: wrong or off-color back, flat foil, blurry text, wrong number or set symbol.
-   - Read `title_flags` and `seller_notes` too: "LP", "damaged" and the like lower the odds.
+2. Grade in two passes to keep usage low (most listings are settled in the first pass):
+   - **Quick look**: for every listing, open only the photos the pre-check found the card in
+     (`precheck_photos` in to_grade.json lists which are the front and back; usually 2). Look for anything
+     that rules out a PSA 10: visible whitening, chipped edges, scratches or print lines on the front foil,
+     dents, curl, or off-center you can see. The pre-check's centering and any "possible whitening" notes
+     are in `precheck` and `precheck_notes`: confirm or overrule them by eye. If something rules out a 10,
+     grade it from these photos and stop.
+   - **Full look** only for listings still in the running: open the rest of their photos (corner close-ups,
+     angled shots) and judge like a PSA grader:
+     - **Centering** front and back. PSA 9 needs about 60/40 or better; PSA 10 about 55/45 front, 75/25 back.
+     - **Corners** (all that are visible), **edges**, **surface** (scratches, print lines, dents; look hardest
+       at the front foil), **flatness** (curl, warp).
+     - **Fakes**: wrong or off-color back, flat foil, blurry text, wrong number or set symbol.
+     - Read `title_flags` and `seller_notes` too: "LP", "damaged" and the like lower the odds.
 3. Give two honest, conservative numbers from 0 to 1:
    - `chance_9_plus`: chance it grades PSA 9 or 10.
    - `chance_10`: chance it grades PSA 10 (never more than `chance_9_plus`).

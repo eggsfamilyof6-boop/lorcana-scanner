@@ -40,7 +40,7 @@ LISTINGS = ROOT / "data" / "listings.json"
 TO_GRADE = ROOT / "reports" / "to_grade.json"
 SUMMARY = ROOT / "reports" / "precheck_summary.json"
 
-VERSION = 4                 # bump to re-check everything after changing the rules
+VERSION = 5                 # bump to re-check everything after changing the rules
 MAX_GRADE_PER_DAY = 30      # Claude photo grades per morning (pass only)
 PHOTOS_PER_LISTING = 6      # photos checked per listing (from its full photo set)
 MAX_ITEM_CALLS = 3500       # eBay item lookups per run to get full photo sets (eBay allows 5,000 calls a day)
@@ -227,7 +227,11 @@ def check_photo(data):
     except Exception:
         out.update(ok=False, why="couldn't straighten card")
         return out
-    inner_card = refine(card)
+    # only look for a card inside the box when the box's edge looks like clear plastic or a white background;
+    # a dark back border or a colored front edge means we're already at the card's edge (and the back's gold
+    # frame line, which is card-shaped too, must not be mistaken for the card)
+    edge_strip, _ = back_wear(card)
+    inner_card = refine(card) if max(edge_strip.values()) > EDGE_BAD else None
     if inner_card is not None:   # card found inside a toploader/sleeve outline
         card = inner_card
         out["inside_holder"] = True
@@ -402,8 +406,9 @@ def pick_to_grade(listings, cards, eb=None):
     out = todo[:MAX_GRADE_PER_DAY]
     if eb:
         for r in out:
-            if r.get("all_images"):
-                r["grade_images"] = r["all_images"]
+            if r.get("all_images"):   # pre-checked photos first, so photo n in to_grade = pre-check photo n
+                first = photos_for(r)
+                r["grade_images"] = first + [x for x in r["all_images"] if x not in first]
                 continue
             try:  # search results carry only a few photos; the listing itself has all of them
                 it = eb.item(r["id"])
@@ -441,7 +446,7 @@ def save_samples(listings, out_dir, per_status=20):
                     card = cv2.resize(img, (int(C.H * ww / hh), C.H))   # keep its shape
                 else:
                     card = C.straighten(img, q)
-                inner = refine(card) if q is not None else None
+                inner = refine(card) if q is not None and max(back_wear(card)[0].values()) > EDGE_BAD else None
                 card = inner if inner is not None else card
                 name = f"{status}_{r['id'].replace('|', '_')}_{i + 1}.jpg"
                 cv2.imwrite(str(out / name), card, [cv2.IMWRITE_JPEG_QUALITY, 80])
@@ -486,7 +491,9 @@ def main(argv=None):
             listings=[dict(id=r["id"], card=by_key.get(r["card_key"], {}).get("card"), card_key=r["card_key"],
                            title=r["title"], url=r["url"], total=r["total"], condition=r.get("condition"),
                            seller_notes=r.get("description_condition", ""), title_flags=r.get("title_flags", []),
-                           precheck=r["precheck"]["centering"], photo_hash=r["photo_hash"],
+                           precheck=r["precheck"]["centering"], precheck_notes=r["precheck"].get("notes", []),
+                           precheck_photos=[dict(n=i + 1, side=p.get("side")) for i, p in enumerate(r["precheck"]["photos"]) if p.get("ok")],
+                           photo_hash=r["photo_hash"],
                            photos=r.get("photo_files", [])) for r in to_grade]), indent=1))
         for r in to_grade:
             r.pop("photo_files", None)
