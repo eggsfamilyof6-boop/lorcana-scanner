@@ -555,7 +555,8 @@
     "A straight-on back photo without glare",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|117254876657|0",
@@ -3740,7 +3741,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|117389454732|0",
@@ -11263,7 +11265,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|127966217196|0",
@@ -12505,7 +12508,8 @@
    "notes": "Photos show a JAPANESE card with a signature on it: not English, skip",
    "photo_hash": "264e9a861aeb",
    "photos_needed": [],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "No",
   "id": "v1|128029591193|0",
@@ -15546,7 +15550,8 @@
     "Close-up of the back top edge",
     "Back photo with the bottom edge visible"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|128101687050|0",
@@ -18439,7 +18444,8 @@
     "Back photo without the stand and glare",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|128185850733|0",
@@ -19820,7 +19826,8 @@
     "Close-up of the back left edge",
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|128224047600|0",
@@ -20625,7 +20632,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|128229515037|0",
@@ -37509,7 +37517,8 @@
     "A straight-on back photo to check centering",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|147629627825|0",
@@ -47602,7 +47611,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|158362893527|0",
@@ -47713,7 +47723,8 @@
     "Sharp, in-focus front and back",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|158362908827|0",
@@ -49003,7 +49014,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|168465278027|0",
@@ -60689,7 +60701,8 @@
     "A brighter back photo",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|168814277589|0",
@@ -77304,7 +77317,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|188586265832|0",
@@ -83848,7 +83862,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|198444556249|0",
@@ -97192,7 +97207,8 @@
     "Sharp front and back out of the toploader, no glare",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|198858430647|0",
@@ -104685,7 +104701,8 @@
     "Front and back out of the magnetic holder",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|206641532341|0",
@@ -105049,7 +105066,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "No",
   "id": "v1|206650713912|0",
@@ -105501,7 +105519,8 @@
    "photos_needed": [
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|206665828035|0",
@@ -109336,7 +109355,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|227431116796|0",
@@ -120170,7 +120190,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|227611423015|0",
@@ -125719,7 +125740,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "No",
   "id": "v1|227651417232|0",
@@ -132896,7 +132918,8 @@
     "Close-up of the back top-left corner",
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|237130819829|0",
@@ -137071,7 +137094,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|237215541617|0",
@@ -142037,7 +142061,8 @@
     "Front and back out of the toploader",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|257732123005|0",
@@ -145023,7 +145048,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|257838694680|0",
@@ -146689,7 +146715,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|257882633676|0",
@@ -157981,7 +158008,8 @@
     "Front and back out of the toploader",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|267864752251|0",
@@ -163852,7 +163880,8 @@
     "A straight-on back photo to check centering",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|287523984080|0",
@@ -172279,7 +172308,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|287756297711|0",
@@ -174650,7 +174680,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|287788253587|0",
@@ -174760,7 +174791,8 @@
     "Front and back out of the sleeve",
     "A straight-on back photo to check centering"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|287788273809|0",
@@ -184366,7 +184398,8 @@
     "A straight-on back photo to check centering",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|307213984523|0",
@@ -187364,7 +187397,8 @@
     "Front and back out of the toploader",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|307270268955|0",
@@ -189291,7 +189325,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|307284022220|0",
@@ -189912,7 +189947,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|307300299521|0",
@@ -200942,7 +200978,8 @@
     "A straight-on back photo to check centering",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|327305242358|0",
@@ -210616,7 +210653,8 @@
     "Front out of the toploader",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|336694911516|0",
@@ -211387,7 +211425,8 @@
     "Real photos of this exact card, front and back",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|336706213943|0",
@@ -212793,7 +212832,8 @@
     "Front and back out of the toploader",
     "A straight-on back photo to check centering"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|336750881668|0",
@@ -216221,7 +216261,8 @@
     "Sharp, in-focus front and back",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|336907936561|0",
@@ -224907,7 +224948,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|358711023422|0",
@@ -228741,7 +228783,8 @@
     "Front and back out of the toploader",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|366486368344|0",
@@ -238985,7 +239028,8 @@
    "photos_needed": [
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|366861979103|0",
@@ -239835,7 +239879,8 @@
     "Sharp, in-focus front and back",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|366871605629|0",
@@ -244579,7 +244624,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|377525291440|0",
@@ -247176,7 +247222,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|377604307855|0",
@@ -249879,7 +249926,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|377687277174|0",
@@ -250142,7 +250190,8 @@
     "Close-ups of the back right corners",
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|377689758076|0",
@@ -262641,7 +262690,8 @@
     "Front and back out of the magnetic holder",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|407093859835|0",
@@ -266907,7 +266957,8 @@
     "A back photo without glare",
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|407263918440|0",
@@ -289883,7 +289934,8 @@
     "Sharp, in-focus front and back",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|407411216161|0",
@@ -291624,7 +291676,8 @@
     "Back out of the toploader",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|407423148612|0",
@@ -300733,7 +300786,8 @@
     "Front and back out of the toploader",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|800998583465|0",
@@ -300868,7 +300922,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|800999232386|0",
@@ -301267,7 +301322,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|801000034109|0",
@@ -304110,7 +304166,8 @@
     "Sharp, in-focus front and back",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|801024643833|0",
@@ -304226,7 +304283,8 @@
     "Back out of the toploader",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|801025255999|0",
@@ -313620,7 +313678,8 @@
     "A straight-on back photo to confirm centering",
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|820413903536|0",
@@ -315388,7 +315447,8 @@
     "Close-up of the back center (mark near the emblem?)",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|820446009919|0",
@@ -315747,7 +315807,8 @@
    "photos_needed": [
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|820460610094|0",
@@ -315858,7 +315919,8 @@
    "photos_needed": [
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|820460626031|0",
@@ -315973,7 +316035,8 @@
    "photos_needed": [
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|820460652076|0",
@@ -316086,7 +316149,8 @@
     "Close-up of the back bottom-left corner",
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|820460683460|0",
@@ -316200,7 +316264,8 @@
     "Close-up of the front top-right corner and top edge",
     "Back photo with the bottom edge visible"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|820460696647|0",
@@ -316402,7 +316467,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|840010944810|0",
@@ -318234,7 +318300,8 @@
     "Front and back out of the toploader",
     "A straight-on back photo to check centering"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|840104805517|0",
@@ -318433,7 +318500,8 @@
     "Front and back out of the toploader",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|840104831672|0",
@@ -320163,7 +320231,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|840172310186|0",
@@ -323315,7 +323384,8 @@
     "Front and back out of the sleeve",
     "A straight-on back photo to check centering"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "No",
   "id": "v1|860063666235|0",
@@ -325008,7 +325078,8 @@
     "A straight-on back photo to check centering",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|860096089910|0",
@@ -330201,7 +330272,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "No",
   "id": "v1|860219853397|0",
@@ -330315,7 +330387,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|860219855882|0",
@@ -330426,7 +330499,8 @@
    "photos_needed": [
     "Front out of the toploader"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|860219857673|0",
@@ -330537,7 +330611,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|860219861219|0",
@@ -330651,7 +330726,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|860220065639|0",
@@ -330795,7 +330871,8 @@
     "Front and back out of the card saver",
     "A straight-on back photo"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|860220291972|0",
@@ -330954,7 +331031,8 @@
    "photos_needed": [
     "Front and back out of the sleeve"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|860220352245|0",
@@ -336177,7 +336255,8 @@
     "Sharp, in-focus front and back",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|880155941724|0",
@@ -336388,7 +336467,8 @@
     "Front and back out of the sleeve",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|880156033837|0",
@@ -337882,7 +337962,8 @@
     "Front and back out of the toploader",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|880181598115|0",
@@ -338968,7 +339049,8 @@
     "Straight-on front and back photos (not angled)",
     "Close-ups of all 4 back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|880195124290|0",
@@ -343470,7 +343552,8 @@
     "Full front photo showing all 4 corners",
     "One photo tilted under a light so the foil shows (print lines)"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|920056144623|0",
@@ -349849,7 +349932,8 @@
     "A back photo without glare",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": true
   },
   "graded_field": "",
   "id": "v1|920238336805|0",
@@ -352436,7 +352520,8 @@
     "Sharp, in-focus front and back",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "No",
   "id": "v1|940100370423|0",
@@ -353370,7 +353455,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|940140459240|0",
@@ -356682,7 +356768,8 @@
     "Front and back out of the magnetic holder",
     "Close-ups of the edges"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|960150552367|0",
@@ -358229,7 +358316,8 @@
     "Full front photo showing all 4 corners",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|960183923111|0",
@@ -359790,7 +359878,8 @@
    "photos_needed": [
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|960254892785|0",
@@ -361575,7 +361664,8 @@
     "Real photo of the front of this exact card",
     "Close-ups of all 4 front and back corners"
    ],
-   "possible_fake": false
+   "possible_fake": false,
+   "zoomed": false
   },
   "graded_field": "",
   "id": "v1|960278875396|0",
