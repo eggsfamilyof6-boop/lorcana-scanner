@@ -1,11 +1,12 @@
 # Step 3: photo grading (Claude, every morning)
 
 The 2:17 AM scan downloads the photos of every listing that needs a grade (never graded, or the seller
-changed the main photo) that passed the free photo pre-check (`scanner/precheck.py`) to the `photos` branch, up to 30 a day, most valuable cards first. The pre-check already measured centering and back whitening; its result is in each listing's `precheck` field in to_grade.json.
+changed the main photo) that passed the free photo pre-check (`scanner/precheck.py`) to the `photos` branch, up to 40 a day: the listings that are new since the last few scans (about 15-25 a day), newest first. The pre-check already measured centering and back whitening; its result is in each listing's `precheck` field in to_grade.json.
 
 1. Clone this repo, then: `git fetch origin photos && git worktree add ../photos origin/photos`
    (`../photos/to_grade.json` + `../photos/photos/<item id>/1.jpg, 2.jpg, ...`).
    If `to_grade.json`'s `time` is more than 6 hours old, or the branch is missing, stop: nothing to grade.
+   Grade only listings that are new: skip any id already in `data/grades.json` with the same `photo_hash`.
 2. Grade in two passes to keep usage low (most listings are settled in the first pass):
    - **Quick look**: for every listing, open only the photos the pre-check found the card in
      (`precheck_photos` in to_grade.json lists which are the front and back; usually 2). Look for anything
@@ -25,6 +26,13 @@ changed the main photo) that passed the free photo pre-check (`scanner/precheck.
    - `chance_10`: chance it grades PSA 10 (never more than `chance_9_plus`).
    Missing angles, glare, a sleeve or a stock photo all lower them. If the photos are too poor to judge,
    set `needs_photos: true` and keep both numbers low.
+   Calibration: from ordinary eBay photos (no corner close-ups, can't see the surface), don't go above
+   about 0.60 / 0.25 even if the card looks clean, because fine surface scratches and print lines don't show.
+   Only sharp out-of-sleeve photos with close-ups of all 4 corners and the foil can justify 0.75+ for a 9 or 10.
+   Also list `photos_needed`: the specific photos that would settle it, short and plain, e.g.
+   "Back out of the sleeve", "Close-ups of all 4 back corners", "Sharp front and back, no glare",
+   "A straight-on back photo to check centering", "Front out of the toploader". Use [] if nothing is missing.
+   These go into Steven's "Ask the seller" checklist and the offer message, so write them as things a seller can do.
 4. Write `data/grades.json` (format at the top of `scanner/grade.py`; copy each listing's `photo_hash`),
    then run `python -m scanner.grade && python -m scanner.rank` (`pip install openpyxl` first).
 5. Commit `data/grades.json`, `data/listings.json` and `reports/` and push (`git pull --rebase` first).
