@@ -1,0 +1,31 @@
+name: trainset
+# Builds the training set for the learned grader (corner cutouts + label sheets) on the trainset branch.
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        description: "How many cards"
+        default: "220"
+      seed:
+        description: "Random seed (change it for a different set)"
+        default: "7"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install opencv-python-headless numpy "rembg[cpu]" pillow
+      - run: python -m scanner.trainset --n ${{ github.event.inputs.n || 220 }} --seed ${{ github.event.inputs.seed || 7 }} --out ../trainset
+      - name: Push to the trainset branch
+        run: |
+          cd ../trainset
+          git init -q -b trainset
+          git config user.name "lorcana-scanner"; git config user.email "actions@users.noreply.github.com"
+          git add . && git commit -qm "training set $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" trainset
