@@ -42,6 +42,7 @@ SUMMARY = ROOT / "reports" / "precheck_summary.json"
 
 VERSION = 6                 # bump to re-check everything after changing the rules
 MAX_GRADE_PER_DAY = 40      # Claude photo grades per morning: the newest listings that pass the rules
+BACKLOG_PER_DAY = 30        # plus this many older, never-graded listings, best candidates first
 PHOTOS_PER_LISTING = 6      # photos checked per listing (from its full photo set)
 MAX_AGE_DAYS = 182          # listings older than ~6 months are treated as dead (Steven, Dec 10)
 MAX_ITEM_CALLS = 3500       # eBay item lookups per run to get full photo sets (eBay allows 5,000 calls a day)
@@ -532,7 +533,19 @@ def dedupe(listings):
     return cut
 
 
-def pick_to_grade(listings, cards, eb=None):
+def backlog(listings, cards, skip, n):
+    """Older listings never graded: clear photos first, then Best Offer, then the current ranking."""
+    from .find import needs_grade
+    from .rank import ranked, load_points
+    order = {x["id"]: i for i, x in enumerate(ranked(listings, cards, load_points()))}
+    todo = [r for r in listings.values() if r["id"] in order and r["id"] not in skip and needs_grade(r)
+            and (r.get("precheck") or {}).get("status") in ("pass", "needs_photos")]
+    todo.sort(key=lambda r: ((r.get("precheck") or {}).get("status") != "pass",
+                             "Best Offer" not in (r.get("format") or ""), order[r["id"]]))
+    return todo[:n]
+
+
+def pick_to_grade(listings, cards, eb=None, n_backlog=BACKLOG_PER_DAY):
     """Today's Claude grading queue: pre-check passes not graded yet, most valuable cards first."""
     from .find import needs_grade
     by_key = {c["key"]: c for c in cards}
@@ -544,6 +557,8 @@ def pick_to_grade(listings, cards, eb=None):
             and (r.get("precheck") or {}).get("status") in ("pass", "needs_photos")]
     todo.sort(key=lambda r: (r.get("first_seen") or "", card_value(r, by_key)), reverse=True)
     out = todo[:MAX_GRADE_PER_DAY]
+    if n_backlog:
+        out += backlog(listings, cards, {r["id"] for r in out}, n_backlog)
     if True:
         for r in out:
             if r.get("all_images"):   # pre-checked photos first, so photo n in to_grade = pre-check photo n
@@ -603,6 +618,7 @@ def main(argv=None):
     ap.add_argument("--samples", default=None, help="also save example straightened cards here")
     ap.add_argument("--no-queue", action="store_true", help="don't pick today's grading queue")
     ap.add_argument("--queue-only", action="store_true", help="only pick the grading queue and download its photos")
+    ap.add_argument("--backlog", type=int, default=BACKLOG_PER_DAY, help="older ungraded listings to add to the queue")
     a = ap.parse_args(argv)
     listings = json.loads(LISTINGS.read_text())
     cards = load_cards()
@@ -627,7 +643,7 @@ def main(argv=None):
             reasons[re.sub(r"[:(].*", "", x).strip()] += 1
     if not a.no_queue:
         from .find import save_photos
-        to_grade = pick_to_grade(listings, cards, eb)
+        to_grade = pick_to_grade(listings, cards, eb, a.backlog)
         for r in to_grade:  # full photo set for Claude, then restore the search photos
             keep = r.get("images")
             r["images"] = r.get("grade_images") or keep

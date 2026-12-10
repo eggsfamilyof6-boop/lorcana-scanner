@@ -3,6 +3,10 @@ name: grading queue
 # The nightly scan does this too; this is for a fresh queue during the day. No eBay API calls.
 on:
   workflow_dispatch:
+    inputs:
+      backlog:
+        description: "Older ungraded listings to add"
+        default: "30"
 permissions:
   contents: write
 concurrency:
@@ -18,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install openpyxl opencv-python-headless numpy
-      - run: python -m scanner.precheck --queue-only
+      - run: python -m scanner.precheck --queue-only --backlog ${{ github.event.inputs.backlog || 30 }}
       - name: Photos to grade (photos branch)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
