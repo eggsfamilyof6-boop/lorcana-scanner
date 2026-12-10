@@ -19710,6 +19710,17 @@
   "fb_score": 8689,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.15,
+   "chance_9_plus": 0.5,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Raw on felt with close-ups; back left/right a little uneven",
+   "photo_hash": "27024cb2cf7c",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|128224047600|0",
   "images": [
@@ -96943,6 +96954,17 @@
   "fb_score": 9,
   "first_seen": "2026-12-10",
   "format": "Buy It Now + Best Offer",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.1,
+   "chance_9_plus": 0.4,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": true,
+   "notes": "Toploader, blurry with glare; can't judge edges or surface",
+   "photo_hash": "b42231c3f85f",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|198858430647|0",
   "images": [
@@ -239131,6 +239153,17 @@
   "fb_score": 48,
   "first_seen": "2026-12-10",
   "format": "Buy It Now + Best Offer",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.1,
+   "chance_9_plus": 0.4,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": true,
+   "notes": "Photos soft/blurry; can't judge corners or surface, ask for sharper photos",
+   "photo_hash": "77caf3bcdc53",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|366871605629|0",
   "images": [
@@ -290795,6 +290828,17 @@
   "fb_score": 1393,
   "first_seen": "2026-12-10",
   "format": "Buy It Now + Best Offer",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.15,
+   "chance_9_plus": 0.5,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": true,
+   "notes": "Toploader with close-ups; front slightly off left/right, surface looks clean",
+   "photo_hash": "5981c508e434",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|407423148612|0",
   "images": [
@@ -303317,6 +303361,17 @@
   "fb_score": 9,
   "first_seen": "2026-12-10",
   "format": "Buy It Now + Best Offer",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.2,
+   "chance_9_plus": 0.55,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": true,
+   "notes": "Toploader, many close-ups; front looks clean, back photo only through holder",
+   "photo_hash": "8e6f2d54f1fc",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|801025255999|0",
   "images": [
@@ -314790,6 +314845,17 @@
   "fb_score": 361,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.25,
+   "chance_9_plus": 0.6,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Raw on black, 2 photos; front and back look clean, no close-ups of corners",
+   "photo_hash": "80f510cf0cb0",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|820460610094|0",
   "images": [
@@ -314886,6 +314952,17 @@
   "fb_score": 361,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.25,
+   "chance_9_plus": 0.6,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Raw, back looks centered; clean surface, no close-ups",
+   "photo_hash": "552a8fcb9fac",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|820460626031|0",
   "images": [
@@ -314986,6 +315063,17 @@
   "fb_score": 365,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.25,
+   "chance_9_plus": 0.6,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Raw, 2 photos; looks clean, no close-ups",
+   "photo_hash": "7f729b5e78b4",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|820460652076|0",
   "images": [
@@ -315083,6 +315171,17 @@
   "fb_score": 365,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.25,
+   "chance_9_plus": 0.6,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Raw, 2 photos; looks clean, no close-ups",
+   "photo_hash": "dd1aacc88c7e",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|820460683460|0",
   "images": [
@@ -315181,6 +315280,17 @@
   "fb_score": 361,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.25,
+   "chance_9_plus": 0.6,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Raw, 2 photos; looks clean, no close-ups",
+   "photo_hash": "8a22f9b1dfa4",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|820460696647|0",
   "images": [
@@ -329072,6 +329182,17 @@
   "fb_score": 396,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.2,
+   "chance_9_plus": 0.55,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Front raw, back sleeved; corners look sharp, centering roughly even",
+   "photo_hash": "91ce041082e4",
+   "possible_fake": false
+  },
   "graded_field": "No",
   "id": "v1|860219853397|0",
   "images": [
@@ -329170,6 +329291,17 @@
   "fb_score": 396,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.2,
+   "chance_9_plus": 0.55,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Front raw, back sleeved; looks clean, centering roughly even",
+   "photo_hash": "7d1b8a44fb7e",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|860219855882|0",
   "images": [
@@ -329266,6 +329398,17 @@
   "fb_score": 396,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.2,
+   "chance_9_plus": 0.55,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Front in toploader, back raw; back looks fairly centered, corners look clean",
+   "photo_hash": "00e1a7340562",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|860219857673|0",
   "images": [
@@ -329361,6 +329504,17 @@
   "fb_score": 396,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.2,
+   "chance_9_plus": 0.55,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": true,
+   "notes": "In sleeve; back looks centered, edges hard to see through sleeve",
+   "photo_hash": "0ae9a113340f",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|860219861219|0",
   "images": [
@@ -329459,6 +329613,17 @@
   "fb_score": 322,
   "first_seen": "2026-12-10",
   "format": "Buy It Now",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.2,
+   "chance_9_plus": 0.55,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": true,
+   "notes": "Front sleeved, back sleeved on stand; centering looks even, ask for out-of-sleeve photos",
+   "photo_hash": "53c360bf5915",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|860220065639|0",
   "images": [
@@ -329587,6 +329752,17 @@
   "fb_score": 31,
   "first_seen": "2026-12-10",
   "format": "Buy It Now + Best Offer",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.15,
+   "chance_9_plus": 0.5,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": true,
+   "notes": "Card saver, loose fit; front centering ok, back bottom border looks a bit thin",
+   "photo_hash": "d344e6b5a13b",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|860220291972|0",
   "images": [
@@ -329731,6 +329907,17 @@
   "fb_score": 31,
   "first_seen": "2026-12-10",
   "format": "Buy It Now + Best Offer",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.15,
+   "chance_9_plus": 0.5,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": true,
+   "notes": "Penny sleeve; front a bit heavy on the left border",
+   "photo_hash": "e95ca0abb4b1",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|860220352245|0",
   "images": [
@@ -337680,6 +337867,17 @@
   "fb_score": 79,
   "first_seen": "2026-12-10",
   "format": "Buy It Now + Best Offer",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.2,
+   "chance_9_plus": 0.5,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Raw in hand, angled shots; back corners look sharp, centering hard to judge",
+   "photo_hash": "9c3c65f88dc4",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|880195124290|0",
   "images": [
@@ -348529,6 +348727,17 @@
   "fb_score": 41,
   "first_seen": "2026-12-10",
   "format": "Buy It Now + Best Offer",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.25,
+   "chance_9_plus": 0.6,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": false,
+   "notes": "Raw on stand, sharp photos; corners and edges look clean, back close to even",
+   "photo_hash": "ce2f2760c4d2",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|920238336805|0",
   "images": [
@@ -355315,6 +355524,17 @@
   "fb_score": 126,
   "first_seen": "2026-12-10",
   "format": "Buy It Now + Best Offer",
+  "grade": {
+   "centering": "",
+   "chance_10": 0.2,
+   "chance_9_plus": 0.55,
+   "flaws": "",
+   "graded_on": "2026-12-10",
+   "needs_photos": true,
+   "notes": "Magnetic one-touch, sharp photos; centering looks good front and back, edges hidden by holder",
+   "photo_hash": "8a3dc9cd2b6c",
+   "possible_fake": false
+  },
   "graded_field": "",
   "id": "v1|960150552367|0",
   "images": [

@@ -1,0 +1,202 @@
+{
+ "v1|820460610094|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on black, 2 photos; front and back look clean, no close-ups of corners",
+  "photo_hash": "80f510cf0cb0"
+ },
+ "v1|860220065639|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Front sleeved, back sleeved on stand; centering looks even, ask for out-of-sleeve photos",
+  "photo_hash": "53c360bf5915"
+ },
+ "v1|820460626031|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw, back looks centered; clean surface, no close-ups",
+  "photo_hash": "552a8fcb9fac"
+ },
+ "v1|820460683460|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw, 2 photos; looks clean, no close-ups",
+  "photo_hash": "dd1aacc88c7e"
+ },
+ "v1|820460652076|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw, 2 photos; looks clean, no close-ups",
+  "photo_hash": "7f729b5e78b4"
+ },
+ "v1|860219861219|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "In sleeve; back looks centered, edges hard to see through sleeve",
+  "photo_hash": "0ae9a113340f"
+ },
+ "v1|880195124290|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw in hand, angled shots; back corners look sharp, centering hard to judge",
+  "photo_hash": "9c3c65f88dc4"
+ },
+ "v1|198858430647|0": {
+  "chance_9_plus": 0.4,
+  "chance_10": 0.1,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader, blurry with glare; can't judge edges or surface",
+  "photo_hash": "b42231c3f85f"
+ },
+ "v1|820460696647|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw, 2 photos; looks clean, no close-ups",
+  "photo_hash": "8a22f9b1dfa4"
+ },
+ "v1|128224047600|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on felt with close-ups; back left/right a little uneven",
+  "photo_hash": "27024cb2cf7c"
+ },
+ "v1|960150552367|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Magnetic one-touch, sharp photos; centering looks good front and back, edges hidden by holder",
+  "photo_hash": "8a3dc9cd2b6c"
+ },
+ "v1|860219857673|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Front in toploader, back raw; back looks fairly centered, corners look clean",
+  "photo_hash": "00e1a7340562"
+ },
+ "v1|801025255999|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader, many close-ups; front looks clean, back photo only through holder",
+  "photo_hash": "8e6f2d54f1fc"
+ },
+ "v1|860220291972|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Card saver, loose fit; front centering ok, back bottom border looks a bit thin",
+  "photo_hash": "d344e6b5a13b"
+ },
+ "v1|407423148612|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader with close-ups; front slightly off left/right, surface looks clean",
+  "photo_hash": "5981c508e434"
+ },
+ "v1|860220352245|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Penny sleeve; front a bit heavy on the left border",
+  "photo_hash": "e95ca0abb4b1"
+ },
+ "v1|860219853397|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Front raw, back sleeved; corners look sharp, centering roughly even",
+  "photo_hash": "91ce041082e4"
+ },
+ "v1|860219855882|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Front raw, back sleeved; looks clean, centering roughly even",
+  "photo_hash": "7d1b8a44fb7e"
+ },
+ "v1|366871605629|0": {
+  "chance_9_plus": 0.4,
+  "chance_10": 0.1,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Photos soft/blurry; can't judge corners or surface, ask for sharper photos",
+  "photo_hash": "77caf3bcdc53"
+ },
+ "v1|920238336805|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on stand, sharp photos; corners and edges look clean, back close to even",
+  "photo_hash": "ce2f2760c4d2"
+ }
+}
