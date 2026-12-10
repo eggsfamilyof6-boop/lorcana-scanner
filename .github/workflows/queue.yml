@@ -6,7 +6,7 @@ on:
     inputs:
       backlog:
         description: "Older ungraded listings to add"
-        default: "30"
+        default: "10"
 permissions:
   contents: write
 concurrency:
@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install openpyxl opencv-python-headless numpy
-      - run: python -m scanner.precheck --queue-only --backlog ${{ github.event.inputs.backlog || 30 }}
+      - run: python -m scanner.precheck --queue-only --backlog ${{ github.event.inputs.backlog || 10 }}
       - name: Photos to grade (photos branch)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

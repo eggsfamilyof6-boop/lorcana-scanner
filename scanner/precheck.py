@@ -42,7 +42,7 @@ SUMMARY = ROOT / "reports" / "precheck_summary.json"
 
 VERSION = 6                 # bump to re-check everything after changing the rules
 MAX_GRADE_PER_DAY = 40      # Claude photo grades per morning: the newest listings that pass the rules
-BACKLOG_PER_DAY = 30        # plus this many older, never-graded listings, best candidates first
+BACKLOG_PER_DAY = 10        # plus this many older, never-graded listings (full zoom grading; raise when usage allows)
 PHOTOS_PER_LISTING = 6      # photos checked per listing (from its full photo set)
 MAX_AGE_DAYS = 182          # listings older than ~6 months are treated as dead (Steven, Dec 10)
 MAX_ITEM_CALLS = 3500       # eBay item lookups per run to get full photo sets (eBay allows 5,000 calls a day)
