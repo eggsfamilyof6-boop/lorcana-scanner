@@ -398,8 +398,11 @@ def exclusions(r):
     out = []
     if (r.get("condition") or "") != "Ungraded" or (r.get("graded_field") or "").lower() == "yes":
         out.append("not ungraded (" + (r.get("condition") or "?") + ")")
-    lang = (r.get("language") or "").lower()
-    if (lang and "english" not in lang) or (not lang and NON_ENGLISH.search(r.get("title", "").lower())):
+    lang = (r.get("language") or "").strip().lower()
+    if lang in ("na", "n/a", "none", "unknown", "-"):
+        lang = ""                                   # seller didn't really say: go by the title
+    is_en = "english" in lang or lang in ("en", "eng", "en-us", "us")
+    if (lang and not is_en) or (not lang and NON_ENGLISH.search(r.get("title", "").lower())):
         out.append("not English (" + (r.get("language") or "title") + ")")
     cc = (r.get("card_condition") or "").lower()
     if cc and "near mint" not in cc:
