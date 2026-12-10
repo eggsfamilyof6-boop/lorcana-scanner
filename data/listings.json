@@ -1324,6 +1324,9 @@
   "created": "2026-07-17T17:17:56.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 191,
   "first_seen": "2026-12-09",
@@ -2097,6 +2100,9 @@
   "created": "2026-08-09T20:37:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 194,
   "first_seen": "2026-12-09",
@@ -2312,6 +2318,9 @@
   "created": "2026-08-10T17:50:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 27774,
   "first_seen": "2026-12-09",
@@ -2748,6 +2757,9 @@
   "created": "2026-08-16T06:02:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 429,
   "first_seen": "2026-12-09",
@@ -2876,6 +2888,9 @@
   "created": "2026-08-17T00:25:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 34,
   "first_seen": "2026-12-09",
@@ -2977,6 +2992,9 @@
   "created": "2026-08-18T03:37:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 365,
   "first_seen": "2026-12-09",
@@ -3875,6 +3893,9 @@
   "created": "2026-09-01T17:12:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1382,
   "first_seen": "2026-12-09",
@@ -4094,6 +4115,9 @@
   "created": "2026-09-18T23:42:38.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 409,
   "first_seen": "2026-12-09",
@@ -4423,6 +4447,9 @@
   "created": "2026-10-08T18:47:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 720,
   "first_seen": "2026-12-09",
@@ -5234,6 +5261,9 @@
   "created": "2026-11-08T16:49:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2645,
   "first_seen": "2026-12-09",
@@ -5535,6 +5565,9 @@
   "created": "2026-11-29T23:57:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 272,
   "first_seen": "2026-12-09",
@@ -12278,6 +12311,9 @@
   "created": "2026-08-15T09:33:38.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 1639,
   "first_seen": "2026-12-09",
@@ -12697,6 +12733,9 @@
   "created": "2026-08-17T03:25:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 21,
   "first_seen": "2026-12-09",
@@ -12779,6 +12818,9 @@
   "created": "2026-08-17T19:31:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 5764,
   "first_seen": "2026-12-09",
@@ -13038,6 +13080,9 @@
   "created": "2026-08-18T05:40:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 227,
   "first_seen": "2026-12-09",
@@ -13252,6 +13297,9 @@
   "created": "2026-08-20T19:28:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.3,
   "fb_score": 2609,
   "first_seen": "2026-12-09",
@@ -13548,6 +13596,9 @@
   "created": "2026-08-25T20:20:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1642,
   "first_seen": "2026-12-09",
@@ -13687,6 +13738,9 @@
   "created": "2026-08-25T20:23:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1642,
   "first_seen": "2026-12-09",
@@ -13940,6 +13994,9 @@
   "created": "2026-08-30T13:33:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 1639,
   "first_seen": "2026-12-09",
@@ -14069,6 +14126,9 @@
   "created": "2026-08-30T13:34:34.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1642,
   "first_seen": "2026-12-09",
@@ -14202,6 +14262,9 @@
   "created": "2026-08-30T13:36:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1642,
   "first_seen": "2026-12-09",
@@ -14341,6 +14404,9 @@
   "created": "2026-08-30T13:47:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1642,
   "first_seen": "2026-12-09",
@@ -14471,6 +14537,9 @@
   "created": "2026-08-30T13:52:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 1639,
   "first_seen": "2026-12-09",
@@ -14592,6 +14661,9 @@
   "created": "2026-09-07T15:40:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 97,
   "first_seen": "2026-12-09",
@@ -14678,6 +14750,9 @@
   "created": "2026-09-08T16:39:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.6,
   "fb_score": 269,
   "first_seen": "2026-12-09",
@@ -15979,6 +16054,9 @@
   "created": "2026-10-06T20:52:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1642,
   "first_seen": "2026-12-09",
@@ -16120,6 +16198,9 @@
   "created": "2026-10-06T20:54:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1642,
   "first_seen": "2026-12-09",
@@ -16903,6 +16984,9 @@
   "created": "2026-10-18T21:58:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2378,
   "first_seen": "2026-12-09",
@@ -17016,6 +17100,9 @@
   "created": "2026-10-22T00:02:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1421,
   "first_seen": "2026-12-09",
@@ -17103,6 +17190,9 @@
   "created": "2026-10-25T16:13:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 114,
   "first_seen": "2026-12-09",
@@ -17465,6 +17555,9 @@
   "created": "2026-10-28T00:12:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1642,
   "first_seen": "2026-12-09",
@@ -17874,6 +17967,9 @@
   "created": "2026-11-04T13:30:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 5,
   "first_seen": "2026-12-09",
@@ -18159,6 +18255,9 @@
   "created": "2026-11-06T23:20:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1152,
   "first_seen": "2026-12-09",
@@ -19013,6 +19112,9 @@
   "created": "2026-11-21T23:05:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 28,
   "first_seen": "2026-12-09",
@@ -20140,6 +20242,9 @@
   "created": "2026-12-02T15:40:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 232,
   "first_seen": "2026-12-09",
@@ -20221,6 +20326,9 @@
   "created": "2026-12-02T15:46:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 232,
   "first_seen": "2026-12-09",
@@ -20303,6 +20411,9 @@
   "created": "2026-12-02T15:48:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 232,
   "first_seen": "2026-12-09",
@@ -20490,7 +20601,7 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "duplicate (same seller has a better copy listed)"
+   "no back photo"
   ],
   "fb_pct": 100.0,
   "fb_score": 279,
@@ -20628,6 +20739,9 @@
   "created": "2026-12-02T18:44:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 279,
   "first_seen": "2026-12-09",
@@ -22181,6 +22295,9 @@
   "created": "2026-12-08T18:42:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 47,
   "first_seen": "2026-12-09",
@@ -23167,6 +23284,9 @@
   "created": "2026-06-13T20:18:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 283,
   "first_seen": "2026-12-09",
@@ -23903,6 +24023,9 @@
   "created": "2026-06-30T00:09:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 125,
   "first_seen": "2026-12-09",
@@ -24714,6 +24837,9 @@
   "created": "2026-07-19T19:32:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 1365,
   "first_seen": "2026-12-09",
@@ -25149,6 +25275,9 @@
   "created": "2026-08-04T19:47:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -25478,6 +25607,9 @@
   "created": "2026-08-16T20:35:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 366,
   "first_seen": "2026-12-09",
@@ -25865,6 +25997,9 @@
   "created": "2026-09-09T00:26:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 342,
   "first_seen": "2026-12-09",
@@ -26034,6 +26169,9 @@
   "created": "2026-09-15T01:30:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 367,
   "first_seen": "2026-12-09",
@@ -26516,6 +26654,9 @@
   "created": "2026-10-12T04:53:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 1365,
   "first_seen": "2026-12-09",
@@ -26644,6 +26785,9 @@
   "created": "2026-10-16T22:57:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 342,
   "first_seen": "2026-12-09",
@@ -26783,6 +26927,9 @@
   "created": "2026-10-16T23:01:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 145,
   "first_seen": "2026-12-09",
@@ -26909,6 +27056,9 @@
   "created": "2026-10-17T00:01:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 342,
   "first_seen": "2026-12-09",
@@ -27049,6 +27199,9 @@
   "created": "2026-10-17T00:44:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 342,
   "first_seen": "2026-12-09",
@@ -27192,6 +27345,9 @@
   "created": "2026-10-17T01:49:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 342,
   "first_seen": "2026-12-09",
@@ -27389,6 +27545,9 @@
   "created": "2026-10-17T23:16:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1627,
   "first_seen": "2026-12-09",
@@ -27733,6 +27892,9 @@
   "created": "2026-10-20T15:17:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 7,
   "first_seen": "2026-12-09",
@@ -27929,6 +28091,9 @@
   "created": "2026-10-22T19:38:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 13,
   "first_seen": "2026-12-09",
@@ -28059,6 +28224,9 @@
   "created": "2026-10-22T19:40:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 13,
   "first_seen": "2026-12-09",
@@ -28182,6 +28350,9 @@
   "created": "2026-10-23T22:10:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 13,
   "first_seen": "2026-12-09",
@@ -28297,6 +28468,9 @@
   "created": "2026-10-23T22:18:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 13,
   "first_seen": "2026-12-09",
@@ -28507,6 +28681,9 @@
   "created": "2026-11-04T05:24:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 12,
   "first_seen": "2026-12-09",
@@ -28992,6 +29169,9 @@
   "created": "2026-11-15T22:05:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6,
   "first_seen": "2026-12-09",
@@ -29070,6 +29250,9 @@
   "created": "2026-11-15T22:09:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6,
   "first_seen": "2026-12-09",
@@ -29148,6 +29331,9 @@
   "created": "2026-11-15T22:16:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6,
   "first_seen": "2026-12-09",
@@ -33223,6 +33409,9 @@
   "created": "2026-06-21T20:49:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 701,
   "first_seen": "2026-12-09",
@@ -33348,6 +33537,9 @@
   "created": "2026-06-22T22:29:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 9,
   "first_seen": "2026-12-09",
@@ -34213,6 +34405,9 @@
   "created": "2026-07-24T22:57:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 8,
   "first_seen": "2026-12-09",
@@ -35262,6 +35457,9 @@
   "created": "2026-08-09T19:08:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 701,
   "first_seen": "2026-12-09",
@@ -35797,6 +35995,9 @@
   "created": "2026-08-19T15:54:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 4250,
   "first_seen": "2026-12-09",
@@ -35964,6 +36165,9 @@
   "created": "2026-08-21T13:28:48.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 241,
   "first_seen": "2026-12-09",
@@ -36086,6 +36290,9 @@
   "created": "2026-09-06T02:59:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 59,
   "first_seen": "2026-12-09",
@@ -36373,6 +36580,9 @@
   "created": "2026-09-14T03:02:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 532,
   "first_seen": "2026-12-09",
@@ -37588,6 +37798,9 @@
   "created": "2026-10-24T04:42:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 405,
   "first_seen": "2026-12-09",
@@ -38232,6 +38445,9 @@
   "created": "2026-10-26T00:40:56.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 13,
   "first_seen": "2026-12-09",
@@ -38416,6 +38632,9 @@
   "created": "2026-10-26T02:13:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 30,
   "first_seen": "2026-12-09",
@@ -39130,6 +39349,9 @@
   "created": "2026-11-05T02:18:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1240,
   "first_seen": "2026-12-09",
@@ -39647,6 +39869,9 @@
   "created": "2026-11-09T18:19:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 13,
   "first_seen": "2026-12-09",
@@ -39835,6 +40060,9 @@
   "created": "2026-11-14T02:27:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 30,
   "first_seen": "2026-12-09",
@@ -40070,6 +40298,9 @@
   "created": "2026-11-15T04:39:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 8,
   "first_seen": "2026-12-09",
@@ -41181,6 +41412,9 @@
   "created": "2026-06-14T05:20:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 53,
   "first_seen": "2026-12-09",
@@ -41317,6 +41551,9 @@
   "created": "2026-06-18T04:45:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 167,
   "first_seen": "2026-12-09",
@@ -41871,6 +42108,9 @@
   "created": "2026-07-04T13:36:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 89,
   "first_seen": "2026-12-09",
@@ -43163,6 +43403,9 @@
   "created": "2026-07-18T15:01:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 128,
   "first_seen": "2026-12-09",
@@ -44102,6 +44345,9 @@
   "created": "2026-07-25T14:01:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 103,
   "first_seen": "2026-12-09",
@@ -44238,6 +44484,9 @@
   "created": "2026-07-25T14:05:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 103,
   "first_seen": "2026-12-09",
@@ -44606,6 +44855,9 @@
   "created": "2026-07-28T20:49:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 447,
   "first_seen": "2026-12-09",
@@ -44685,6 +44937,9 @@
   "created": "2026-08-03T23:20:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 27,
   "first_seen": "2026-12-09",
@@ -45711,6 +45966,9 @@
   "created": "2026-08-21T12:28:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 103,
   "first_seen": "2026-12-09",
@@ -45837,6 +46095,9 @@
   "created": "2026-08-24T17:35:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.0,
   "fb_score": 261,
   "first_seen": "2026-12-09",
@@ -45920,6 +46181,9 @@
   "created": "2026-08-26T04:58:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 308,
   "first_seen": "2026-12-09",
@@ -46175,6 +46439,9 @@
   "created": "2026-09-02T14:10:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 103,
   "first_seen": "2026-12-09",
@@ -46256,6 +46523,9 @@
   "created": "2026-09-03T22:36:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1074,
   "first_seen": "2026-12-09",
@@ -46331,6 +46601,9 @@
   "created": "2026-09-12T20:42:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 5,
   "first_seen": "2026-12-09",
@@ -46732,6 +47005,9 @@
   "created": "2026-09-25T19:14:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 103,
   "first_seen": "2026-12-09",
@@ -47355,6 +47631,9 @@
   "created": "2026-09-29T15:12:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.0,
   "fb_score": 261,
   "first_seen": "2026-12-09",
@@ -49021,6 +49300,9 @@
   "created": "2026-06-19T12:33:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 243,
   "first_seen": "2026-12-09",
@@ -49878,6 +50160,9 @@
   "created": "2026-07-02T15:34:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 3715,
   "first_seen": "2026-12-09",
@@ -51515,6 +51800,9 @@
   "created": "2026-07-25T02:56:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 24,
   "first_seen": "2026-12-09",
@@ -52120,6 +52408,9 @@
   "created": "2026-08-02T17:30:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 1651,
   "first_seen": "2026-12-09",
@@ -52208,6 +52499,9 @@
   "created": "2026-08-03T21:08:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 196,
   "first_seen": "2026-12-09",
@@ -52756,6 +53050,9 @@
   "created": "2026-08-16T02:10:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 298,
   "first_seen": "2026-12-09",
@@ -52930,6 +53227,9 @@
   "created": "2026-08-22T05:38:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2330,
   "first_seen": "2026-12-09",
@@ -53081,6 +53381,9 @@
   "created": "2026-08-25T16:48:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 485,
   "first_seen": "2026-12-09",
@@ -53427,6 +53730,9 @@
   "created": "2026-08-28T19:09:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 291,
   "first_seen": "2026-12-09",
@@ -53559,6 +53865,9 @@
   "created": "2026-08-28T19:14:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 291,
   "first_seen": "2026-12-09",
@@ -53689,6 +53998,9 @@
   "created": "2026-08-28T19:21:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 291,
   "first_seen": "2026-12-09",
@@ -53818,6 +54130,9 @@
   "created": "2026-08-29T15:58:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 291,
   "first_seen": "2026-12-09",
@@ -54056,6 +54371,9 @@
   "created": "2026-08-29T16:06:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 290,
   "first_seen": "2026-12-09",
@@ -54188,6 +54506,9 @@
   "created": "2026-08-29T16:23:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 290,
   "first_seen": "2026-12-09",
@@ -54407,6 +54728,9 @@
   "created": "2026-08-29T16:27:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 290,
   "first_seen": "2026-12-09",
@@ -54803,6 +55127,9 @@
   "created": "2026-08-31T00:45:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 672,
   "first_seen": "2026-12-09",
@@ -54924,6 +55251,9 @@
   "created": "2026-08-31T18:58:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 290,
   "first_seen": "2026-12-09",
@@ -55604,6 +55934,9 @@
   "created": "2026-09-11T12:49:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.3,
   "fb_score": 472,
   "first_seen": "2026-12-09",
@@ -55733,6 +56066,9 @@
   "created": "2026-09-12T22:13:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 291,
   "first_seen": "2026-12-09",
@@ -56356,6 +56692,9 @@
   "created": "2026-09-15T03:10:48.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653387,
   "first_seen": "2026-12-09",
@@ -56434,6 +56773,9 @@
   "created": "2026-09-15T03:14:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -56516,7 +56858,7 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "duplicate (same seller has a better copy listed)"
+   "no back photo"
   ],
   "fb_pct": 99.8,
   "fb_score": 653388,
@@ -57010,6 +57352,9 @@
   "created": "2026-09-28T19:33:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 243,
   "first_seen": "2026-12-09",
@@ -57136,6 +57481,9 @@
   "created": "2026-09-28T19:36:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 243,
   "first_seen": "2026-12-09",
@@ -58400,6 +58748,9 @@
   "created": "2026-10-11T01:33:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 1703,
   "first_seen": "2026-12-09",
@@ -58667,6 +59018,9 @@
   "created": "2026-10-12T17:25:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 718,
   "first_seen": "2026-12-09",
@@ -58946,6 +59300,9 @@
   "created": "2026-10-16T02:01:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 18,
   "first_seen": "2026-12-09",
@@ -59334,6 +59691,9 @@
   "created": "2026-10-17T00:37:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 972,
   "first_seen": "2026-12-09",
@@ -59431,6 +59791,9 @@
   "created": "2026-10-17T00:38:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 972,
   "first_seen": "2026-12-09",
@@ -59625,6 +59988,9 @@
   "created": "2026-10-17T13:29:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 117,
   "first_seen": "2026-12-09",
@@ -59751,6 +60117,9 @@
   "created": "2026-10-17T19:21:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 18,
   "first_seen": "2026-12-09",
@@ -61701,6 +62070,9 @@
   "created": "2026-10-30T18:52:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.5,
   "fb_score": 708,
   "first_seen": "2026-12-09",
@@ -62632,6 +63004,9 @@
   "created": "2026-11-05T22:17:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 18,
   "first_seen": "2026-12-09",
@@ -62752,6 +63127,9 @@
   "created": "2026-11-06T17:28:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 18,
   "first_seen": "2026-12-09",
@@ -63194,6 +63572,9 @@
   "created": "2026-11-11T21:23:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 41,
   "first_seen": "2026-12-09",
@@ -63724,6 +64105,9 @@
   "created": "2026-11-18T04:33:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 851,
   "first_seen": "2026-12-09",
@@ -64402,6 +64786,9 @@
   "created": "2026-11-21T18:22:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1157,
   "first_seen": "2026-12-09",
@@ -64540,6 +64927,9 @@
   "created": "2026-11-21T18:27:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1157,
   "first_seen": "2026-12-09",
@@ -64675,6 +65065,9 @@
   "created": "2026-11-21T18:34:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1157,
   "first_seen": "2026-12-09",
@@ -65803,6 +66196,9 @@
   "created": "2026-12-01T14:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.5,
   "fb_score": 708,
   "first_seen": "2026-12-09",
@@ -65893,6 +66289,9 @@
   "created": "2026-11-25T14:54:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 423,
   "first_seen": "2026-12-09",
@@ -65982,6 +66381,9 @@
   "created": "2026-11-25T23:22:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 37,
   "first_seen": "2026-12-09",
@@ -66426,6 +66828,9 @@
   "created": "2026-11-30T01:17:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1157,
   "first_seen": "2026-12-09",
@@ -67567,6 +67972,9 @@
   "created": "2026-12-08T13:24:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3443,
   "first_seen": "2026-12-09",
@@ -69162,6 +69570,9 @@
   "created": "2026-06-18T19:23:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 292,
   "first_seen": "2026-12-09",
@@ -69872,6 +70283,9 @@
   "created": "2026-07-01T10:41:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 59,
   "first_seen": "2026-12-09",
@@ -70279,6 +70693,9 @@
   "created": "2026-07-05T21:36:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.5,
   "fb_score": 333,
   "first_seen": "2026-12-09",
@@ -73229,6 +73646,9 @@
   "created": "2026-08-17T06:21:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 111,
   "first_seen": "2026-12-09",
@@ -73504,6 +73924,9 @@
   "created": "2026-08-19T20:50:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.5,
   "fb_score": 487,
   "first_seen": "2026-12-09",
@@ -74007,6 +74430,9 @@
   "created": "2026-08-29T05:25:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2098,
   "first_seen": "2026-12-09",
@@ -74174,6 +74600,9 @@
   "created": "2026-09-02T15:28:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 947,
   "first_seen": "2026-12-09",
@@ -74825,6 +75254,9 @@
   "created": "2026-09-19T22:54:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 846,
   "first_seen": "2026-12-09",
@@ -75935,6 +76367,9 @@
   "created": "2026-06-20T05:37:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 905,
   "first_seen": "2026-12-09",
@@ -76212,6 +76647,9 @@
   "created": "2026-06-20T20:29:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2724,
   "first_seen": "2026-12-09",
@@ -76523,6 +76961,9 @@
   "created": "2026-06-29T16:47:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 196,
   "first_seen": "2026-12-09",
@@ -77052,6 +77493,9 @@
   "created": "2026-07-21T01:10:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 121,
   "first_seen": "2026-12-09",
@@ -77526,6 +77970,9 @@
   "created": "2026-08-18T15:30:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 382,
   "first_seen": "2026-12-09",
@@ -78062,6 +78509,9 @@
   "created": "2026-08-24T20:14:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 312,
   "first_seen": "2026-12-09",
@@ -78154,6 +78604,9 @@
   "created": "2026-08-25T17:48:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3921,
   "first_seen": "2026-12-09",
@@ -78280,6 +78733,9 @@
   "created": "2026-08-26T22:58:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 260,
   "first_seen": "2026-12-09",
@@ -80313,6 +80769,9 @@
   "created": "2026-09-18T01:33:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 130,
   "first_seen": "2026-12-09",
@@ -80399,6 +80858,9 @@
   "created": "2026-09-18T16:13:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 59028,
   "first_seen": "2026-12-09",
@@ -80630,6 +81092,9 @@
   "created": "2026-09-20T14:34:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.5,
   "fb_score": 1906,
   "first_seen": "2026-12-09",
@@ -81254,6 +81719,9 @@
   "created": "2026-09-30T07:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 546,
   "first_seen": "2026-12-09",
@@ -82812,6 +83280,9 @@
   "created": "2026-06-19T18:12:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 61,
   "first_seen": "2026-12-09",
@@ -83428,6 +83899,9 @@
   "created": "2026-06-25T02:10:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 21,
   "first_seen": "2026-12-09",
@@ -83984,6 +84458,9 @@
   "created": "2026-06-25T21:59:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 17292,
   "first_seen": "2026-12-09",
@@ -86171,6 +86648,9 @@
   "created": "2026-06-26T21:15:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 17292,
   "first_seen": "2026-12-09",
@@ -87493,6 +87973,9 @@
   "created": "2026-06-26T21:26:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 17292,
   "first_seen": "2026-12-09",
@@ -87848,6 +88331,9 @@
   "created": "2026-06-28T01:24:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2383,
   "first_seen": "2026-12-09",
@@ -87943,6 +88429,9 @@
   "created": "2026-06-28T18:58:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 878,
   "first_seen": "2026-12-09",
@@ -88364,6 +88853,9 @@
   "created": "2026-06-29T16:17:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 17292,
   "first_seen": "2026-12-09",
@@ -88633,6 +89125,9 @@
   "created": "2026-06-29T17:00:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 17292,
   "first_seen": "2026-12-09",
@@ -89090,6 +89585,9 @@
   "created": "2026-07-06T01:05:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2383,
   "first_seen": "2026-12-09",
@@ -89299,6 +89797,9 @@
   "created": "2026-07-10T17:36:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 16,
   "first_seen": "2026-12-09",
@@ -89545,6 +90046,9 @@
   "created": "2026-07-18T01:35:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -89763,6 +90267,9 @@
   "created": "2026-07-29T22:47:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 614,
   "first_seen": "2026-12-09",
@@ -90029,6 +90536,9 @@
   "created": "2026-08-15T19:53:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 153,
   "first_seen": "2026-12-09",
@@ -90310,6 +90820,9 @@
   "created": "2026-08-21T01:52:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 20,
   "first_seen": "2026-12-09",
@@ -90433,6 +90946,9 @@
   "created": "2026-08-21T16:52:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 20,
   "first_seen": "2026-12-09",
@@ -90848,6 +91364,9 @@
   "created": "2026-08-29T02:34:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 161,
   "first_seen": "2026-12-09",
@@ -91227,6 +91746,9 @@
   "created": "2026-09-04T17:56:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1037,
   "first_seen": "2026-12-09",
@@ -92054,6 +92576,9 @@
   "created": "2026-10-12T23:51:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1519,
   "first_seen": "2026-12-09",
@@ -92156,6 +92681,9 @@
   "created": "2026-10-15T22:43:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 12123,
   "first_seen": "2026-12-09",
@@ -92536,6 +93064,9 @@
   "created": "2026-10-17T10:50:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1029,
   "first_seen": "2026-12-09",
@@ -93690,6 +94221,9 @@
   "created": "2026-10-31T05:32:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 43,
   "first_seen": "2026-12-09",
@@ -95026,6 +95560,9 @@
   "created": "2026-11-27T21:23:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 390,
   "first_seen": "2026-12-09",
@@ -96964,6 +97501,9 @@
   "created": "2026-06-18T14:58:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 99,
   "first_seen": "2026-12-09",
@@ -97385,6 +97925,9 @@
   "created": "2026-07-05T09:23:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1559,
   "first_seen": "2026-12-09",
@@ -97797,6 +98340,9 @@
   "created": "2026-07-10T01:12:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 387,
   "first_seen": "2026-12-09",
@@ -98205,6 +98751,9 @@
   "created": "2026-07-12T15:51:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 29,
   "first_seen": "2026-12-09",
@@ -99051,6 +99600,9 @@
   "created": "2026-08-02T19:27:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 8682,
   "first_seen": "2026-12-09",
@@ -99351,6 +99903,9 @@
   "created": "2026-08-15T19:58:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 11160,
   "first_seen": "2026-12-09",
@@ -99841,6 +100396,9 @@
   "created": "2026-08-27T18:54:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -99970,6 +100528,9 @@
   "created": "2026-08-27T19:10:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -100380,6 +100941,9 @@
   "created": "2026-09-08T00:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 186,
   "first_seen": "2026-12-09",
@@ -100600,6 +101164,9 @@
   "created": "2026-09-14T03:54:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 75,
   "first_seen": "2026-12-09",
@@ -101357,6 +101924,9 @@
   "created": "2026-10-05T18:32:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6,
   "first_seen": "2026-12-09",
@@ -101441,6 +102011,9 @@
   "created": "2026-10-07T18:05:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 221,
   "first_seen": "2026-12-09",
@@ -101755,6 +102328,9 @@
   "created": "2026-10-17T00:05:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 588,
   "first_seen": "2026-12-09",
@@ -104068,6 +104644,9 @@
   "created": "2026-10-20T22:28:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 777,
   "first_seen": "2026-12-09",
@@ -104931,6 +105510,9 @@
   "created": "2026-11-01T17:47:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 267,
   "first_seen": "2026-12-09",
@@ -106021,6 +106603,9 @@
   "created": "2026-11-23T19:50:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 540,
   "first_seen": "2026-12-09",
@@ -109184,6 +109769,9 @@
   "created": "2026-07-18T20:46:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 364,
   "first_seen": "2026-12-09",
@@ -110125,6 +110713,9 @@
   "created": "2026-08-06T14:29:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 98.3,
   "fb_score": 114,
   "first_seen": "2026-12-09",
@@ -110751,6 +111342,9 @@
   "created": "2026-08-15T00:58:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 84,
   "first_seen": "2026-12-09",
@@ -111202,6 +111796,9 @@
   "created": "2026-08-25T14:47:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 151,
   "first_seen": "2026-12-09",
@@ -111402,6 +111999,9 @@
   "created": "2026-09-08T11:20:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 319,
   "first_seen": "2026-12-09",
@@ -113104,6 +113704,9 @@
   "created": "2026-09-19T09:55:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 361,
   "first_seen": "2026-12-09",
@@ -113877,6 +114480,9 @@
   "created": "2026-09-22T18:46:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 98.5,
   "fb_score": 110,
   "first_seen": "2026-12-09",
@@ -113955,6 +114561,9 @@
   "created": "2026-09-22T18:54:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 98.5,
   "fb_score": 110,
   "first_seen": "2026-12-09",
@@ -115296,6 +115905,9 @@
   "created": "2026-10-17T14:25:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 245,
   "first_seen": "2026-12-09",
@@ -115677,6 +116289,9 @@
   "created": "2026-10-19T16:32:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 245,
   "first_seen": "2026-12-09",
@@ -115816,6 +116431,9 @@
   "created": "2026-10-19T16:39:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 245,
   "first_seen": "2026-12-09",
@@ -115949,6 +116567,9 @@
   "created": "2026-10-19T16:47:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 245,
   "first_seen": "2026-12-09",
@@ -117234,6 +117855,9 @@
   "created": "2026-11-01T00:21:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 744,
   "first_seen": "2026-12-09",
@@ -117327,6 +117951,9 @@
   "created": "2026-11-01T23:19:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.4,
   "fb_score": 395,
   "first_seen": "2026-12-09",
@@ -117409,6 +118036,9 @@
   "created": "2026-11-01T23:20:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.4,
   "fb_score": 395,
   "first_seen": "2026-12-09",
@@ -117829,6 +118459,9 @@
   "created": "2026-11-03T01:29:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 246,
   "first_seen": "2026-12-09",
@@ -118139,6 +118772,9 @@
   "created": "2026-11-05T00:33:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 691,
   "first_seen": "2026-12-09",
@@ -118217,6 +118853,9 @@
   "created": "2026-11-06T04:34:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 98.5,
   "fb_score": 110,
   "first_seen": "2026-12-09",
@@ -118304,6 +118943,9 @@
   "created": "2026-11-08T01:12:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 54,
   "first_seen": "2026-12-09",
@@ -119336,6 +119978,9 @@
   "created": "2026-11-12T17:53:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 451,
   "first_seen": "2026-12-09",
@@ -119414,6 +120059,9 @@
   "created": "2026-11-12T17:53:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 451,
   "first_seen": "2026-12-09",
@@ -119495,6 +120143,9 @@
   "created": "2026-11-12T17:53:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 451,
   "first_seen": "2026-12-09",
@@ -119668,6 +120319,9 @@
   "created": "2026-11-15T15:54:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.6,
   "fb_score": 16912,
   "first_seen": "2026-12-09",
@@ -120727,6 +121381,9 @@
   "created": "2026-11-19T04:38:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 33,
   "first_seen": "2026-12-09",
@@ -120941,6 +121598,9 @@
   "created": "2026-11-26T04:49:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 391,
   "first_seen": "2026-12-09",
@@ -121465,6 +122125,9 @@
   "created": "2026-11-30T18:57:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -121773,6 +122436,9 @@
   "created": "2026-11-30T19:42:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -121867,6 +122533,9 @@
   "created": "2026-11-30T20:01:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -121962,6 +122631,9 @@
   "created": "2026-11-30T20:04:20.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -122056,6 +122728,9 @@
   "created": "2026-11-30T20:08:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -122147,6 +122822,9 @@
   "created": "2026-11-30T20:16:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -122257,6 +122935,9 @@
   "created": "2026-11-30T20:29:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -122348,6 +123029,9 @@
   "created": "2026-11-30T20:30:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -122551,6 +123235,9 @@
   "created": "2026-11-30T20:34:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -122647,6 +123334,9 @@
   "created": "2026-11-30T20:35:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -122741,6 +123431,9 @@
   "created": "2026-11-30T20:36:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 610,
   "first_seen": "2026-12-09",
@@ -125006,6 +125699,9 @@
   "created": "2026-12-10T02:20:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 887,
   "first_seen": "2026-12-10",
@@ -127534,6 +128230,9 @@
   "created": "2026-07-06T06:42:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 197,
   "first_seen": "2026-12-09",
@@ -127612,6 +128311,9 @@
   "created": "2026-07-06T06:44:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 198,
   "first_seen": "2026-12-09",
@@ -127699,6 +128401,9 @@
   "created": "2026-07-06T23:01:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 89,
   "first_seen": "2026-12-09",
@@ -128842,6 +129547,9 @@
   "created": "2026-07-21T15:25:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 89,
   "first_seen": "2026-12-09",
@@ -129174,6 +129882,9 @@
   "created": "2026-07-23T04:32:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 89,
   "first_seen": "2026-12-09",
@@ -130397,6 +131108,9 @@
   "created": "2026-08-19T20:22:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 763,
   "first_seen": "2026-12-09",
@@ -130496,6 +131210,9 @@
   "created": "2026-08-19T21:06:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 763,
   "first_seen": "2026-12-09",
@@ -131005,6 +131722,9 @@
   "created": "2026-09-15T15:50:20.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 10099,
   "first_seen": "2026-12-09",
@@ -131489,6 +132209,9 @@
   "created": "2026-09-28T15:58:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 37,
   "first_seen": "2026-12-09",
@@ -131571,6 +132294,9 @@
   "created": "2026-10-02T22:35:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 197,
   "first_seen": "2026-12-09",
@@ -131679,6 +132405,9 @@
   "created": "2026-10-08T05:00:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 34,
   "first_seen": "2026-12-09",
@@ -131915,6 +132644,9 @@
   "created": "2026-10-18T18:20:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 7,
   "first_seen": "2026-12-09",
@@ -132252,6 +132984,9 @@
   "created": "2026-10-21T19:08:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 20,
   "first_seen": "2026-12-09",
@@ -134992,6 +135727,9 @@
   "created": "2026-11-03T01:54:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 240,
   "first_seen": "2026-12-09",
@@ -135323,6 +136061,9 @@
   "created": "2026-11-05T06:27:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 215,
   "first_seen": "2026-12-09",
@@ -135744,6 +136485,9 @@
   "created": "2026-11-17T04:14:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 151,
   "first_seen": "2026-12-09",
@@ -135865,6 +136609,9 @@
   "created": "2026-11-28T17:20:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 620,
   "first_seen": "2026-12-09",
@@ -136282,6 +137029,9 @@
   "created": "2026-12-03T07:23:46.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 98.9,
   "fb_score": 134,
   "first_seen": "2026-12-09",
@@ -136373,6 +137123,9 @@
   "created": "2026-12-08T01:59:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 446,
   "first_seen": "2026-12-09",
@@ -138038,6 +138791,9 @@
   "created": "2026-06-26T21:51:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 101,
   "first_seen": "2026-12-09",
@@ -138761,6 +139517,9 @@
   "created": "2026-07-13T14:38:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6415,
   "first_seen": "2026-12-09",
@@ -139026,7 +139785,7 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "duplicate (same seller has a better copy listed)"
+   "no back photo"
   ],
   "fb_pct": 99.9,
   "fb_score": 37429,
@@ -139160,6 +139919,9 @@
   "created": "2026-07-20T18:28:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 37429,
   "first_seen": "2026-12-09",
@@ -139593,6 +140355,9 @@
   "created": "2026-08-03T06:54:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1013,
   "first_seen": "2026-12-09",
@@ -139962,6 +140727,9 @@
   "created": "2026-08-16T01:57:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1775,
   "first_seen": "2026-12-09",
@@ -140450,6 +141218,9 @@
   "created": "2026-09-01T15:47:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 86,
   "first_seen": "2026-12-09",
@@ -141234,6 +142005,9 @@
   "created": "2026-09-18T14:30:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 1242,
   "first_seen": "2026-12-09",
@@ -141417,6 +142191,9 @@
   "created": "2026-10-07T21:53:48.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 194,
   "first_seen": "2026-12-09",
@@ -141924,6 +142701,9 @@
   "created": "2026-10-14T22:37:34.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 4982,
   "first_seen": "2026-12-09",
@@ -142060,6 +142840,9 @@
   "created": "2026-10-15T09:04:46.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 4979,
   "first_seen": "2026-12-09",
@@ -142175,6 +142958,9 @@
   "created": "2026-10-16T16:24:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 15152,
   "first_seen": "2026-12-09",
@@ -142256,6 +143042,9 @@
   "created": "2026-10-17T05:14:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2810,
   "first_seen": "2026-12-09",
@@ -142476,6 +143265,9 @@
   "created": "2026-10-20T15:36:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 71,
   "first_seen": "2026-12-09",
@@ -142958,6 +143750,9 @@
   "created": "2026-10-26T14:25:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1377,
   "first_seen": "2026-12-09",
@@ -144012,6 +144807,9 @@
   "created": "2026-11-11T22:20:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 4188,
   "first_seen": "2026-12-09",
@@ -144116,6 +144914,9 @@
   "created": "2026-11-13T21:24:34.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 37429,
   "first_seen": "2026-12-09",
@@ -144242,6 +145043,9 @@
   "created": "2026-11-13T21:36:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 37429,
   "first_seen": "2026-12-09",
@@ -144368,6 +145172,9 @@
   "created": "2026-11-13T21:42:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 37429,
   "first_seen": "2026-12-09",
@@ -144501,6 +145308,9 @@
   "created": "2026-11-13T21:51:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 37429,
   "first_seen": "2026-12-09",
@@ -144633,6 +145443,9 @@
   "created": "2026-11-13T21:55:46.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 37429,
   "first_seen": "2026-12-09",
@@ -145370,6 +146183,9 @@
   "created": "2026-12-02T01:23:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 183,
   "first_seen": "2026-12-09",
@@ -145705,6 +146521,9 @@
   "created": "2026-12-09T02:56:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 405,
   "first_seen": "2026-12-09",
@@ -147218,6 +148037,9 @@
   "created": "2026-07-08T04:15:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1943,
   "first_seen": "2026-12-09",
@@ -147352,6 +148174,9 @@
   "created": "2026-07-10T03:28:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.1,
   "fb_score": 782,
   "first_seen": "2026-12-09",
@@ -147471,6 +148296,9 @@
   "created": "2026-07-12T17:22:46.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 111,
   "first_seen": "2026-12-09",
@@ -148323,6 +149151,9 @@
   "created": "2026-08-10T16:36:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 24,
   "first_seen": "2026-12-09",
@@ -148449,6 +149280,9 @@
   "created": "2026-08-10T19:18:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 24,
   "first_seen": "2026-12-09",
@@ -148568,6 +149402,9 @@
   "created": "2026-08-12T07:09:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 380,
   "first_seen": "2026-12-09",
@@ -148649,6 +149486,9 @@
   "created": "2026-08-12T07:55:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 378,
   "first_seen": "2026-12-09",
@@ -149381,6 +150221,9 @@
   "created": "2026-08-29T06:30:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 132,
   "first_seen": "2026-12-09",
@@ -149708,6 +150551,9 @@
   "created": "2026-08-30T06:10:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 417,
   "first_seen": "2026-12-09",
@@ -149846,6 +150692,9 @@
   "created": "2026-09-03T22:07:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 13990,
   "first_seen": "2026-12-09",
@@ -150570,6 +151419,9 @@
   "created": "2026-09-16T18:37:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 212,
   "first_seen": "2026-12-09",
@@ -150652,6 +151504,9 @@
   "created": "2026-09-17T00:30:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 140,
   "first_seen": "2026-12-09",
@@ -150738,6 +151593,9 @@
   "created": "2026-09-17T17:34:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 4979,
   "first_seen": "2026-12-09",
@@ -151271,6 +152129,9 @@
   "created": "2026-10-07T05:56:48.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 584,
   "first_seen": "2026-12-09",
@@ -151531,6 +152392,9 @@
   "created": "2026-10-08T16:20:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1537,
   "first_seen": "2026-12-09",
@@ -151873,6 +152737,9 @@
   "created": "2026-10-15T02:04:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 83,
   "first_seen": "2026-12-09",
@@ -152528,6 +153395,9 @@
   "created": "2026-10-17T01:26:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 4979,
   "first_seen": "2026-12-09",
@@ -153639,6 +154509,9 @@
   "created": "2026-10-30T18:53:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 227,
   "first_seen": "2026-12-09",
@@ -154415,6 +155288,9 @@
   "created": "2026-11-14T18:52:20.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 1409,
   "first_seen": "2026-12-09",
@@ -155789,6 +156665,9 @@
   "created": "2026-12-01T20:45:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 604,
   "first_seen": "2026-12-09",
@@ -158041,6 +158920,9 @@
   "created": "2026-07-20T06:21:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 312,
   "first_seen": "2026-12-09",
@@ -158561,6 +159443,9 @@
   "created": "2026-08-19T03:06:34.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 214,
   "first_seen": "2026-12-09",
@@ -159370,6 +160255,9 @@
   "created": "2026-10-07T02:54:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 4369,
   "first_seen": "2026-12-09",
@@ -161035,6 +161923,9 @@
   "created": "2026-06-24T23:00:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -161553,6 +162444,9 @@
   "created": "2026-07-14T04:10:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 52,
   "first_seen": "2026-12-09",
@@ -161816,6 +162710,9 @@
   "created": "2026-07-18T06:35:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1152,
   "first_seen": "2026-12-09",
@@ -162218,6 +163115,9 @@
   "created": "2026-08-04T22:34:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.6,
   "fb_score": 1166,
   "first_seen": "2026-12-09",
@@ -162361,6 +163261,9 @@
   "created": "2026-08-05T23:36:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 391,
   "first_seen": "2026-12-09",
@@ -162743,6 +163646,9 @@
   "created": "2026-08-15T19:31:34.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 33,
   "first_seen": "2026-12-09",
@@ -163507,6 +164413,9 @@
   "created": "2026-09-02T11:41:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -163909,6 +164818,9 @@
   "created": "2026-09-12T15:37:48.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 789,
   "first_seen": "2026-12-09",
@@ -164384,6 +165296,9 @@
   "created": "2026-09-21T19:51:20.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 180,
   "first_seen": "2026-12-09",
@@ -164474,6 +165389,9 @@
   "created": "2026-09-22T23:45:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.6,
   "fb_score": 1166,
   "first_seen": "2026-12-09",
@@ -164603,6 +165521,9 @@
   "created": "2026-09-28T16:07:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1205,
   "first_seen": "2026-12-09",
@@ -164678,6 +165599,9 @@
   "created": "2026-09-28T16:10:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1205,
   "first_seen": "2026-12-09",
@@ -164849,6 +165773,9 @@
   "created": "2026-10-01T03:13:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1299,
   "first_seen": "2026-12-09",
@@ -164932,6 +165859,9 @@
   "created": "2026-10-01T04:01:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 59,
   "first_seen": "2026-12-09",
@@ -165306,6 +166236,9 @@
   "created": "2026-10-07T01:26:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -166060,6 +166993,9 @@
   "created": "2026-10-17T19:53:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.3,
   "fb_score": 2529,
   "first_seen": "2026-12-09",
@@ -166380,6 +167316,9 @@
   "created": "2026-10-18T10:12:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 828,
   "first_seen": "2026-12-09",
@@ -166988,6 +167927,9 @@
   "created": "2026-10-24T22:31:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.3,
   "fb_score": 2529,
   "first_seen": "2026-12-09",
@@ -167114,6 +168056,9 @@
   "created": "2026-10-24T22:35:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.3,
   "fb_score": 2529,
   "first_seen": "2026-12-09",
@@ -167241,6 +168186,9 @@
   "created": "2026-10-24T23:47:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.3,
   "fb_score": 2529,
   "first_seen": "2026-12-09",
@@ -167457,6 +168405,9 @@
   "created": "2026-10-26T11:53:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 10,
   "first_seen": "2026-12-09",
@@ -167741,6 +168692,9 @@
   "created": "2026-11-02T16:29:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 34,
   "first_seen": "2026-12-09",
@@ -168419,6 +169373,9 @@
   "created": "2026-11-06T23:16:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1152,
   "first_seen": "2026-12-09",
@@ -168552,6 +169509,9 @@
   "created": "2026-11-08T16:50:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -168688,6 +169648,9 @@
   "created": "2026-11-08T19:58:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -168814,6 +169777,9 @@
   "created": "2026-11-08T20:10:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -168937,6 +169903,9 @@
   "created": "2026-11-08T20:29:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -169207,6 +170176,9 @@
   "created": "2026-11-08T21:25:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -169333,6 +170305,9 @@
   "created": "2026-11-08T21:29:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -169669,6 +170644,9 @@
   "created": "2026-11-10T11:57:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1869,
   "first_seen": "2026-12-09",
@@ -169759,6 +170737,9 @@
   "created": "2026-11-10T15:29:20.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -169889,6 +170870,9 @@
   "created": "2026-11-10T15:48:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -170016,6 +171000,9 @@
   "created": "2026-11-13T05:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 9418,
   "first_seen": "2026-12-09",
@@ -170147,6 +171134,9 @@
   "created": "2026-11-13T05:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 9418,
   "first_seen": "2026-12-09",
@@ -170273,6 +171263,9 @@
   "created": "2026-11-15T03:42:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 104,
   "first_seen": "2026-12-09",
@@ -170602,6 +171595,9 @@
   "created": "2026-11-19T16:03:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 49,
   "first_seen": "2026-12-09",
@@ -171271,6 +172267,9 @@
   "created": "2026-11-29T22:55:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 41,
   "first_seen": "2026-12-09",
@@ -171363,6 +172362,9 @@
   "created": "2026-12-03T00:45:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 85,
   "first_seen": "2026-12-09",
@@ -172231,6 +173233,9 @@
   "created": "2026-12-05T23:02:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 98.9,
   "fb_score": 1614,
   "first_seen": "2026-12-09",
@@ -173914,6 +174919,9 @@
   "created": "2026-06-17T16:38:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.6,
   "fb_score": 3434,
   "first_seen": "2026-12-09",
@@ -174032,6 +175040,9 @@
   "created": "2026-06-21T15:07:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 81,
   "first_seen": "2026-12-09",
@@ -174243,6 +175254,9 @@
   "created": "2026-06-23T06:19:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 180,
   "first_seen": "2026-12-09",
@@ -175017,6 +176031,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -175206,6 +176223,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -175302,6 +176322,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -176445,6 +177468,9 @@
   "created": "2026-08-11T22:59:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 538,
   "first_seen": "2026-12-09",
@@ -177142,6 +178168,9 @@
   "created": "2026-08-25T09:29:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 89,
   "first_seen": "2026-12-09",
@@ -177570,6 +178599,9 @@
   "created": "2026-09-09T01:59:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1535,
   "first_seen": "2026-12-09",
@@ -179582,6 +180614,9 @@
   "created": "2026-06-21T22:15:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 34,
   "first_seen": "2026-12-09",
@@ -179894,6 +180929,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -181040,6 +182078,9 @@
   "created": "2026-08-04T03:52:46.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 342,
   "first_seen": "2026-12-09",
@@ -181266,6 +182307,9 @@
   "created": "2026-08-09T04:10:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 171,
   "first_seen": "2026-12-09",
@@ -182937,6 +183981,9 @@
   "created": "2026-10-07T20:40:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 600,
   "first_seen": "2026-12-09",
@@ -184241,6 +185288,9 @@
   "created": "2026-10-27T20:26:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 369,
   "first_seen": "2026-12-09",
@@ -184423,6 +185473,9 @@
   "created": "2026-10-29T04:16:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 866,
   "first_seen": "2026-12-09",
@@ -185179,6 +186232,9 @@
   "created": "2026-10-29T16:56:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 715,
   "first_seen": "2026-12-09",
@@ -185924,6 +186980,9 @@
   "created": "2026-11-07T04:07:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 656,
   "first_seen": "2026-12-09",
@@ -186164,6 +187223,9 @@
   "created": "2026-11-08T01:03:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 27,
   "first_seen": "2026-12-09",
@@ -186782,6 +187844,9 @@
   "created": "2026-11-11T23:57:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 156,
   "first_seen": "2026-12-09",
@@ -186863,6 +187928,9 @@
   "created": "2026-11-12T00:18:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 3676,
   "first_seen": "2026-12-09",
@@ -187159,6 +188227,9 @@
   "created": "2026-11-13T02:11:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 13,
   "first_seen": "2026-12-09",
@@ -188130,6 +189201,9 @@
   "created": "2026-11-22T05:30:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 24,
   "first_seen": "2026-12-09",
@@ -188528,6 +189602,9 @@
   "created": "2026-11-30T06:15:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 192,
   "first_seen": "2026-12-09",
@@ -188643,6 +189720,9 @@
   "created": "2026-11-30T20:26:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 108,
   "first_seen": "2026-12-09",
@@ -188741,6 +189821,9 @@
   "created": "2026-12-04T01:25:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 46,
   "first_seen": "2026-12-09",
@@ -190813,6 +191896,9 @@
   "created": "2026-06-23T15:41:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 124,
   "first_seen": "2026-12-09",
@@ -191045,6 +192131,9 @@
   "created": "2026-06-26T23:05:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 25,
   "first_seen": "2026-12-09",
@@ -191161,6 +192250,9 @@
   "created": "2026-06-29T22:47:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 756,
   "first_seen": "2026-12-09",
@@ -191372,6 +192464,9 @@
   "created": "2026-07-08T14:29:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 197,
   "first_seen": "2026-12-09",
@@ -191872,6 +192967,9 @@
   "created": "2026-07-12T20:36:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 98,
   "first_seen": "2026-12-09",
@@ -191955,6 +193053,9 @@
   "created": "2026-07-16T19:13:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 183,
   "first_seen": "2026-12-09",
@@ -192073,6 +193174,9 @@
   "created": "2026-07-19T00:38:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 5,
   "first_seen": "2026-12-09",
@@ -192245,6 +193349,9 @@
   "created": "2026-07-19T00:58:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 5,
   "first_seen": "2026-12-09",
@@ -192510,6 +193617,9 @@
   "created": "2026-07-22T05:01:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -192593,6 +193703,9 @@
   "created": "2026-07-22T05:08:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -192684,6 +193797,9 @@
   "created": "2026-07-31T22:43:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 8682,
   "first_seen": "2026-12-09",
@@ -193295,6 +194411,9 @@
   "created": "2026-08-18T21:16:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 501,
   "first_seen": "2026-12-09",
@@ -193413,6 +194532,9 @@
   "created": "2026-08-26T06:41:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -193488,6 +194610,9 @@
   "created": "2026-08-26T07:05:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -193562,6 +194687,9 @@
   "created": "2026-08-26T07:12:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -193791,6 +194919,9 @@
   "created": "2026-08-28T14:20:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1253,
   "first_seen": "2026-12-09",
@@ -194023,6 +195154,9 @@
   "created": "2026-09-04T06:04:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 277,
   "first_seen": "2026-12-09",
@@ -194418,6 +195552,9 @@
   "created": "2026-09-06T00:46:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 177,
   "first_seen": "2026-12-09",
@@ -194894,6 +196031,9 @@
   "created": "2026-09-13T21:14:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 97,
   "first_seen": "2026-12-09",
@@ -194969,6 +196109,9 @@
   "created": "2026-09-13T21:31:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 97,
   "first_seen": "2026-12-09",
@@ -195141,6 +196284,9 @@
   "created": "2026-09-15T03:10:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -195223,6 +196369,9 @@
   "created": "2026-09-15T03:11:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -195301,6 +196450,9 @@
   "created": "2026-09-15T03:11:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653387,
   "first_seen": "2026-12-09",
@@ -195578,6 +196730,9 @@
   "created": "2026-09-15T18:40:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 7985,
   "first_seen": "2026-12-09",
@@ -195710,6 +196865,9 @@
   "created": "2026-09-15T18:50:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 7985,
   "first_seen": "2026-12-09",
@@ -195929,6 +197087,9 @@
   "created": "2026-09-16T07:49:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -196224,6 +197385,9 @@
   "created": "2026-09-17T18:31:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 16,
   "first_seen": "2026-12-09",
@@ -196465,6 +197629,9 @@
   "created": "2026-09-18T15:49:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 184,
   "first_seen": "2026-12-09",
@@ -196544,6 +197711,9 @@
   "created": "2026-09-18T15:57:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 184,
   "first_seen": "2026-12-09",
@@ -199059,6 +200229,9 @@
   "created": "2026-08-07T01:02:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 45,
   "first_seen": "2026-12-09",
@@ -199403,6 +200576,9 @@
   "created": "2026-08-17T04:59:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 137,
   "first_seen": "2026-12-09",
@@ -200285,6 +201461,9 @@
   "created": "2026-09-23T15:09:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 105,
   "first_seen": "2026-12-09",
@@ -200486,6 +201665,9 @@
   "created": "2026-10-07T00:55:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -200612,6 +201794,9 @@
   "created": "2026-10-07T01:00:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -200738,6 +201923,9 @@
   "created": "2026-10-07T01:33:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -201827,6 +203015,9 @@
   "created": "2026-10-18T21:36:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.0,
   "fb_score": 669,
   "first_seen": "2026-12-09",
@@ -202519,6 +203710,9 @@
   "created": "2026-10-23T22:32:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 887,
   "first_seen": "2026-12-09",
@@ -202649,6 +203843,9 @@
   "created": "2026-10-23T22:34:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 887,
   "first_seen": "2026-12-09",
@@ -202773,6 +203970,9 @@
   "created": "2026-10-24T01:01:56.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 887,
   "first_seen": "2026-12-09",
@@ -202899,6 +204099,9 @@
   "created": "2026-10-24T01:03:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 887,
   "first_seen": "2026-12-09",
@@ -203214,6 +204417,9 @@
   "description_condition": "",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 188,
   "first_seen": "2026-12-09",
@@ -203337,6 +204543,9 @@
   "created": "2026-10-27T02:51:38.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 186,
   "first_seen": "2026-12-09",
@@ -203432,6 +204641,9 @@
   "created": "2026-10-27T03:48:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 186,
   "first_seen": "2026-12-09",
@@ -204117,6 +205329,9 @@
   "created": "2026-11-03T13:37:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 1131,
   "first_seen": "2026-12-09",
@@ -204697,6 +205912,9 @@
   "created": "2026-11-10T15:42:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3024,
   "first_seen": "2026-12-09",
@@ -204813,6 +206031,9 @@
   "created": "2026-11-16T21:41:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 502,
   "first_seen": "2026-12-09",
@@ -204954,6 +206175,9 @@
   "created": "2026-11-21T19:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2075,
   "first_seen": "2026-12-09",
@@ -205085,6 +206309,9 @@
   "created": "2026-11-24T01:32:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 745,
   "first_seen": "2026-12-09",
@@ -205217,6 +206444,9 @@
   "created": "2026-11-24T01:32:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 745,
   "first_seen": "2026-12-09",
@@ -207018,6 +208248,9 @@
   "created": "2026-12-08T19:24:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1471,
   "first_seen": "2026-12-09",
@@ -208264,6 +209497,9 @@
   "created": "2026-07-17T00:26:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 69,
   "first_seen": "2026-12-09",
@@ -208465,6 +209701,9 @@
   "created": "2026-07-18T11:52:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 79,
   "first_seen": "2026-12-09",
@@ -209877,6 +211116,9 @@
   "created": "2026-07-29T18:10:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 3511,
   "first_seen": "2026-12-09",
@@ -210263,6 +211505,9 @@
   "created": "2026-08-08T12:07:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 2544,
   "first_seen": "2026-12-09",
@@ -210688,6 +211933,9 @@
   "created": "2026-08-17T15:21:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1359,
   "first_seen": "2026-12-09",
@@ -211097,6 +212345,9 @@
   "created": "2026-08-22T11:36:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 79,
   "first_seen": "2026-12-09",
@@ -211230,6 +212481,9 @@
   "created": "2026-08-22T12:23:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 2544,
   "first_seen": "2026-12-09",
@@ -211931,6 +213185,9 @@
   "created": "2026-09-18T17:03:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 2544,
   "first_seen": "2026-12-09",
@@ -212016,6 +213273,9 @@
   "created": "2026-09-18T17:10:56.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 2543,
   "first_seen": "2026-12-09",
@@ -212715,6 +213975,9 @@
   "created": "2026-10-17T03:01:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 160,
   "first_seen": "2026-12-09",
@@ -212888,6 +214151,9 @@
   "created": "2026-10-17T03:10:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 155,
   "first_seen": "2026-12-09",
@@ -212969,6 +214235,9 @@
   "created": "2026-10-20T06:20:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.4,
   "fb_score": 1691,
   "first_seen": "2026-12-09",
@@ -213254,6 +214523,9 @@
   "created": "2026-10-31T08:53:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 10,
   "first_seen": "2026-12-09",
@@ -214218,6 +215490,9 @@
   "created": "2026-11-20T16:31:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 7,
   "first_seen": "2026-12-09",
@@ -218154,6 +219429,9 @@
   "created": "2026-11-30T02:53:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 5,
   "first_seen": "2026-12-09",
@@ -218239,6 +219517,9 @@
   "created": "2026-11-30T22:33:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 4381,
   "first_seen": "2026-12-09",
@@ -218921,6 +220202,9 @@
   "created": "2026-12-01T00:44:34.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 743,
   "first_seen": "2026-12-09",
@@ -220483,6 +221767,9 @@
   "created": "2026-12-06T18:18:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 620,
   "first_seen": "2026-12-09",
@@ -220611,6 +221898,9 @@
   "created": "2026-12-06T20:24:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 620,
   "first_seen": "2026-12-09",
@@ -220739,6 +222029,9 @@
   "created": "2026-12-06T20:29:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 622,
   "first_seen": "2026-12-09",
@@ -220867,6 +222160,9 @@
   "created": "2026-12-06T20:34:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 622,
   "first_seen": "2026-12-09",
@@ -221002,6 +222298,9 @@
   "created": "2026-12-06T20:39:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 622,
   "first_seen": "2026-12-09",
@@ -221725,6 +223024,9 @@
   "created": "2026-12-08T00:14:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 425,
   "first_seen": "2026-12-09",
@@ -222775,6 +224077,9 @@
   "created": "2026-06-22T21:49:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 717,
   "first_seen": "2026-12-09",
@@ -222856,6 +224161,9 @@
   "created": "2026-06-22T21:53:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 717,
   "first_seen": "2026-12-09",
@@ -223450,6 +224758,9 @@
   "created": "2026-07-09T05:58:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 68,
   "first_seen": "2026-12-09",
@@ -223687,7 +224998,7 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "duplicate (same seller has a better copy listed)"
+   "no back photo"
   ],
   "fb_pct": 100.0,
   "fb_score": 68,
@@ -223825,6 +225136,9 @@
   "created": "2026-07-13T00:00:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 68,
   "first_seen": "2026-12-09",
@@ -223944,6 +225258,9 @@
   "created": "2026-07-15T23:53:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 24,
   "first_seen": "2026-12-09",
@@ -224912,6 +226229,9 @@
   "created": "2026-07-24T21:02:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 226,
   "first_seen": "2026-12-09",
@@ -225031,6 +226351,9 @@
   "created": "2026-07-26T03:47:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 148,
   "first_seen": "2026-12-09",
@@ -225106,6 +226429,9 @@
   "created": "2026-07-26T03:47:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 148,
   "first_seen": "2026-12-09",
@@ -225426,6 +226752,9 @@
   "created": "2026-08-02T23:24:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 451,
   "first_seen": "2026-12-09",
@@ -227068,6 +228397,9 @@
   "created": "2026-06-24T21:42:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 129,
   "first_seen": "2026-12-09",
@@ -227347,6 +228679,9 @@
   "created": "2026-07-13T23:21:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 35,
   "first_seen": "2026-12-09",
@@ -227955,6 +229290,9 @@
   "created": "2026-07-21T04:20:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -229905,6 +231243,9 @@
   "created": "2026-09-06T04:02:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 61,
   "first_seen": "2026-12-09",
@@ -230006,6 +231347,9 @@
   "created": "2026-09-08T18:08:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 37,
   "first_seen": "2026-12-09",
@@ -230128,6 +231472,9 @@
   "created": "2026-09-16T07:33:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 653388,
   "first_seen": "2026-12-09",
@@ -230270,6 +231617,9 @@
   "created": "2026-09-19T15:38:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 175,
   "first_seen": "2026-12-09",
@@ -230853,6 +232203,9 @@
   "created": "2026-09-30T19:05:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 37,
   "first_seen": "2026-12-09",
@@ -232139,6 +233492,9 @@
   "created": "2026-10-01T20:38:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 37,
   "first_seen": "2026-12-09",
@@ -232261,6 +233617,9 @@
   "created": "2026-10-07T15:28:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 24,
   "first_seen": "2026-12-09",
@@ -232809,6 +234168,9 @@
   "created": "2026-10-16T20:27:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -233208,6 +234570,9 @@
   "created": "2026-10-18T06:10:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -233406,6 +234771,9 @@
   "created": "2026-10-18T23:38:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 61,
   "first_seen": "2026-12-09",
@@ -234719,6 +236087,9 @@
   "created": "2026-10-30T20:27:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 61,
   "first_seen": "2026-12-09",
@@ -235177,6 +236548,9 @@
   "created": "2026-11-07T07:03:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 129,
   "first_seen": "2026-12-09",
@@ -235487,6 +236861,9 @@
   "created": "2026-11-11T16:51:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 2054,
   "first_seen": "2026-12-09",
@@ -235618,6 +236995,9 @@
   "created": "2026-11-13T02:48:38.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 23,
   "first_seen": "2026-12-09",
@@ -235723,6 +237103,9 @@
   "created": "2026-11-21T05:33:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 152,
   "first_seen": "2026-12-09",
@@ -236522,6 +237905,9 @@
   "created": "2026-11-29T06:59:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 11,
   "first_seen": "2026-12-09",
@@ -238764,6 +240150,9 @@
   "created": "2026-06-12T02:10:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 111,
   "first_seen": "2026-12-09",
@@ -239284,6 +240673,9 @@
   "created": "2026-07-22T15:28:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6,
   "first_seen": "2026-12-09",
@@ -239563,6 +240955,9 @@
   "created": "2026-07-23T20:16:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 273,
   "first_seen": "2026-12-09",
@@ -241213,6 +242608,9 @@
   "created": "2026-09-05T20:28:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 41,
   "first_seen": "2026-12-09",
@@ -241320,6 +242718,9 @@
   "created": "2026-09-08T12:39:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 9,
   "first_seen": "2026-12-09",
@@ -241461,6 +242862,9 @@
   "created": "2026-09-08T12:42:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 9,
   "first_seen": "2026-12-09",
@@ -242786,6 +244190,9 @@
   "created": "2026-09-27T17:42:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 833,
   "first_seen": "2026-12-09",
@@ -243361,6 +244768,9 @@
   "created": "2026-09-29T19:13:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.6,
   "fb_score": 434,
   "first_seen": "2026-12-09",
@@ -244185,6 +245595,9 @@
   "created": "2026-10-18T01:37:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 37,
   "first_seen": "2026-12-09",
@@ -244795,6 +246208,9 @@
   "created": "2026-10-20T19:18:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 147,
   "first_seen": "2026-12-09",
@@ -245122,6 +246538,9 @@
   "created": "2026-10-31T16:42:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.0,
   "fb_score": 203,
   "first_seen": "2026-12-09",
@@ -245381,6 +246800,9 @@
   "created": "2026-11-04T00:43:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 54,
   "first_seen": "2026-12-09",
@@ -246034,6 +247456,9 @@
   "created": "2026-11-13T19:49:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 48,
   "first_seen": "2026-12-09",
@@ -246497,6 +247922,9 @@
   "created": "2026-11-17T14:35:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 9,
   "first_seen": "2026-12-09",
@@ -246696,6 +248124,9 @@
   "created": "2026-11-18T23:50:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.5,
   "fb_score": 1333,
   "first_seen": "2026-12-09",
@@ -247804,6 +249235,9 @@
   "created": "2026-11-30T12:26:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 131,
   "first_seen": "2026-12-09",
@@ -248477,6 +249911,9 @@
   "created": "2026-12-10T04:43:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 39,
   "first_seen": "2026-12-10",
@@ -251167,6 +252604,9 @@
   "created": "2026-06-28T21:26:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 91,
   "first_seen": "2026-12-09",
@@ -251242,6 +252682,9 @@
   "created": "2026-06-28T21:32:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 91,
   "first_seen": "2026-12-09",
@@ -251557,6 +253000,9 @@
   "created": "2026-07-07T23:56:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 86,
   "first_seen": "2026-12-09",
@@ -251641,6 +253087,9 @@
   "created": "2026-07-11T21:12:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 86,
   "first_seen": "2026-12-09",
@@ -252086,6 +253535,9 @@
   "created": "2026-07-19T15:04:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 38,
   "first_seen": "2026-12-09",
@@ -252560,6 +254012,9 @@
   "created": "2026-08-11T14:45:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 329,
   "first_seen": "2026-12-09",
@@ -253145,6 +254600,9 @@
   "created": "2026-08-31T23:23:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 5,
   "first_seen": "2026-12-09",
@@ -253230,6 +254688,9 @@
   "created": "2026-09-02T01:14:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 98.6,
   "fb_score": 194,
   "first_seen": "2026-12-09",
@@ -253813,6 +255274,9 @@
   "created": "2026-09-22T02:11:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 30,
   "first_seen": "2026-12-09",
@@ -254356,6 +255820,9 @@
   "created": "2026-09-29T01:37:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 362,
   "first_seen": "2026-12-09",
@@ -254480,6 +255947,9 @@
   "created": "2026-09-30T06:17:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 798,
   "first_seen": "2026-12-09",
@@ -256366,6 +257836,9 @@
   "created": "2026-06-15T01:38:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6,
   "first_seen": "2026-12-09",
@@ -256825,6 +258298,9 @@
   "created": "2026-06-20T00:34:46.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 268,
   "first_seen": "2026-12-09",
@@ -257073,6 +258549,9 @@
   "created": "2026-06-20T02:32:48.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 268,
   "first_seen": "2026-12-09",
@@ -257203,6 +258682,9 @@
   "created": "2026-06-20T20:30:56.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 300,
   "first_seen": "2026-12-09",
@@ -259062,6 +260544,9 @@
   "created": "2026-07-03T22:04:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.6,
   "fb_score": 734,
   "first_seen": "2026-12-09",
@@ -261143,6 +262628,9 @@
   "created": "2026-07-29T15:23:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 743,
   "first_seen": "2026-12-09",
@@ -261336,6 +262824,9 @@
   "created": "2026-08-05T01:25:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 98.6,
   "fb_score": 177,
   "first_seen": "2026-12-09",
@@ -261430,6 +262921,9 @@
   "created": "2026-08-05T01:27:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 98.6,
   "fb_score": 177,
   "first_seen": "2026-12-09",
@@ -262925,6 +264419,9 @@
   "created": "2026-08-27T00:17:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 228,
   "first_seen": "2026-12-09",
@@ -263013,6 +264510,9 @@
   "created": "2026-08-27T00:25:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 227,
   "first_seen": "2026-12-09",
@@ -263195,6 +264695,9 @@
   "created": "2026-08-29T07:28:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 10,
   "first_seen": "2026-12-09",
@@ -263273,6 +264776,9 @@
   "created": "2026-09-01T02:01:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 51,
   "first_seen": "2026-12-09",
@@ -263586,6 +265092,9 @@
   "created": "2026-09-04T11:57:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 228,
   "first_seen": "2026-12-09",
@@ -265276,6 +266785,9 @@
   "created": "2026-10-12T16:35:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.5,
   "fb_score": 188,
   "first_seen": "2026-12-09",
@@ -268443,6 +269955,9 @@
   "created": "2026-10-24T15:20:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 283,
   "first_seen": "2026-12-09",
@@ -269252,6 +270767,9 @@
   "created": "2026-10-30T18:17:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 960,
   "first_seen": "2026-12-09",
@@ -269370,6 +270888,9 @@
   "created": "2026-10-30T20:56:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 51,
   "first_seen": "2026-12-09",
@@ -269468,6 +270989,9 @@
   "created": "2026-10-31T00:56:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 51,
   "first_seen": "2026-12-09",
@@ -269563,6 +271087,9 @@
   "created": "2026-10-31T01:00:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 51,
   "first_seen": "2026-12-09",
@@ -269750,6 +271277,9 @@
   "created": "2026-11-02T19:28:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 119,
   "first_seen": "2026-12-09",
@@ -269828,6 +271358,9 @@
   "created": "2026-11-03T01:43:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 119,
   "first_seen": "2026-12-09",
@@ -269922,6 +271455,9 @@
   "created": "2026-11-03T01:51:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 119,
   "first_seen": "2026-12-09",
@@ -269997,6 +271533,9 @@
   "created": "2026-11-06T20:42:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 11,
   "first_seen": "2026-12-09",
@@ -270725,6 +272264,9 @@
   "created": "2026-11-14T10:04:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 13,
   "first_seen": "2026-12-09",
@@ -270973,6 +272515,9 @@
   "created": "2026-11-16T02:01:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 179,
   "first_seen": "2026-12-09",
@@ -271265,6 +272810,9 @@
   "created": "2026-11-17T18:55:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 108,
   "first_seen": "2026-12-09",
@@ -272032,6 +273580,9 @@
   "created": "2026-11-22T01:21:32.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -272107,6 +273658,9 @@
   "created": "2026-11-23T06:10:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 51,
   "first_seen": "2026-12-09",
@@ -272182,6 +273736,9 @@
   "created": "2026-11-23T22:14:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6717,
   "first_seen": "2026-12-09",
@@ -272258,6 +273815,9 @@
   "created": "2026-11-23T22:14:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6717,
   "first_seen": "2026-12-09",
@@ -272336,6 +273896,9 @@
   "created": "2026-11-23T22:15:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6717,
   "first_seen": "2026-12-09",
@@ -272904,6 +274467,9 @@
   "created": "2026-11-29T15:24:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 314,
   "first_seen": "2026-12-09",
@@ -273192,6 +274758,9 @@
   "created": "2026-11-29T17:02:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 314,
   "first_seen": "2026-12-09",
@@ -273338,6 +274907,9 @@
   "created": "2026-11-29T17:06:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 314,
   "first_seen": "2026-12-09",
@@ -273491,6 +275063,9 @@
   "created": "2026-11-29T17:34:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 314,
   "first_seen": "2026-12-09",
@@ -273639,7 +275214,7 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "duplicate (same seller has a better copy listed)"
+   "no back photo"
   ],
   "fb_pct": 100.0,
   "fb_score": 314,
@@ -273796,6 +275371,9 @@
   "created": "2026-11-29T18:29:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 314,
   "first_seen": "2026-12-09",
@@ -274274,6 +275852,9 @@
   "created": "2026-11-29T19:09:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 314,
   "first_seen": "2026-12-09",
@@ -286220,6 +287801,9 @@
   "created": "2026-12-04T16:17:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 29,
   "first_seen": "2026-12-09",
@@ -287625,6 +289209,9 @@
   "created": "2026-12-05T00:23:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 4203,
   "first_seen": "2026-12-09",
@@ -288010,6 +289597,9 @@
   "created": "2026-12-07T15:30:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 29,
   "first_seen": "2026-12-09",
@@ -288152,6 +289742,9 @@
   "created": "2026-12-07T15:31:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 29,
   "first_seen": "2026-12-09",
@@ -288297,6 +289890,9 @@
   "created": "2026-12-08T13:02:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 29,
   "first_seen": "2026-12-09",
@@ -288438,6 +290034,9 @@
   "created": "2026-12-08T13:03:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 29,
   "first_seen": "2026-12-09",
@@ -288705,6 +290304,9 @@
   "created": "2026-12-08T13:04:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 29,
   "first_seen": "2026-12-09",
@@ -288982,6 +290584,9 @@
   "created": "2026-12-09T15:00:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 265,
   "first_seen": "2026-12-09",
@@ -289077,6 +290682,9 @@
   "created": "2026-12-09T15:00:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 265,
   "first_seen": "2026-12-09",
@@ -289329,6 +290937,9 @@
   "created": "2026-06-11T19:25:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 62,
   "first_seen": "2026-12-09",
@@ -289715,6 +291326,9 @@
   "created": "2026-06-19T21:55:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 80,
   "first_seen": "2026-12-09",
@@ -291389,6 +293003,9 @@
   "created": "2026-08-02T22:33:34.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 35,
   "first_seen": "2026-12-09",
@@ -291864,6 +293481,9 @@
   "created": "2026-08-15T04:13:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -292447,6 +294067,9 @@
   "created": "2026-08-31T20:29:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 24,
   "first_seen": "2026-12-09",
@@ -292725,6 +294348,9 @@
   "created": "2026-09-13T04:07:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 34,
   "first_seen": "2026-12-09",
@@ -292943,6 +294569,9 @@
   "created": "2026-09-15T20:22:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6,
   "first_seen": "2026-12-09",
@@ -293030,6 +294659,9 @@
   "created": "2026-09-18T17:53:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 8657,
   "first_seen": "2026-12-09",
@@ -293372,6 +295004,9 @@
   "created": "2026-09-23T19:41:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 284,
   "first_seen": "2026-12-09",
@@ -293983,6 +295618,9 @@
   "created": "2026-10-15T23:35:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 204,
   "first_seen": "2026-12-09",
@@ -294208,6 +295846,9 @@
   "created": "2026-10-19T01:57:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 239,
   "first_seen": "2026-12-09",
@@ -294283,6 +295924,9 @@
   "created": "2026-10-19T02:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 239,
   "first_seen": "2026-12-09",
@@ -294362,6 +296006,9 @@
   "created": "2026-10-19T19:35:56.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 33,
   "first_seen": "2026-12-09",
@@ -294788,6 +296435,9 @@
   "created": "2026-10-26T18:16:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 41,
   "first_seen": "2026-12-09",
@@ -295216,6 +296866,9 @@
   "created": "2026-11-02T20:59:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 109,
   "first_seen": "2026-12-09",
@@ -296198,6 +297851,9 @@
   "created": "2026-11-09T14:01:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 200,
   "first_seen": "2026-12-09",
@@ -296835,6 +298491,9 @@
   "created": "2026-11-19T18:43:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 284,
   "first_seen": "2026-12-09",
@@ -297087,6 +298746,9 @@
   "created": "2026-11-21T06:36:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 98.7,
   "fb_score": 78,
   "first_seen": "2026-12-09",
@@ -297213,6 +298875,9 @@
   "created": "2026-11-21T18:30:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 224,
   "first_seen": "2026-12-09",
@@ -297296,6 +298961,9 @@
   "created": "2026-11-23T16:33:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 14,
   "first_seen": "2026-12-09",
@@ -297581,6 +299249,9 @@
   "created": "2026-11-27T05:36:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 51,
   "first_seen": "2026-12-09",
@@ -299230,6 +300901,9 @@
   "created": "2026-12-05T20:40:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 99.6,
   "fb_score": 625,
   "first_seen": "2026-12-09",
@@ -299414,6 +301088,9 @@
   "created": "2026-12-05T20:56:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.6,
   "fb_score": 625,
   "first_seen": "2026-12-09",
@@ -301455,6 +303132,9 @@
   "created": "2026-12-09T23:16:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 118,
   "first_seen": "2026-12-09",
@@ -301762,6 +303442,9 @@
   "created": "2026-08-16T04:34:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6,
   "first_seen": "2026-12-09",
@@ -301847,6 +303530,9 @@
   "created": "2026-08-16T23:18:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 180,
   "first_seen": "2026-12-09",
@@ -302032,6 +303718,9 @@
   "created": "2026-08-19T20:05:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 663,
   "first_seen": "2026-12-09",
@@ -302204,6 +303893,9 @@
   "created": "2026-08-21T01:55:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 69,
   "first_seen": "2026-12-09",
@@ -302394,6 +304086,9 @@
   "created": "2026-08-21T23:11:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 17,
   "first_seen": "2026-12-09",
@@ -302472,6 +304167,9 @@
   "created": "2026-08-21T23:13:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 17,
   "first_seen": "2026-12-09",
@@ -302941,6 +304639,9 @@
   "created": "2026-08-29T20:10:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 23065,
   "first_seen": "2026-12-09",
@@ -303057,6 +304758,9 @@
   "created": "2026-08-29T22:46:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 248,
   "first_seen": "2026-12-09",
@@ -303139,6 +304843,9 @@
   "created": "2026-08-29T23:03:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -303217,6 +304924,9 @@
   "created": "2026-08-29T23:04:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -303716,6 +305426,9 @@
   "created": "2026-09-02T14:09:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 44,
   "first_seen": "2026-12-09",
@@ -303969,6 +305682,9 @@
   "created": "2026-09-02T14:14:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 44,
   "first_seen": "2026-12-09",
@@ -305349,6 +307065,9 @@
   "created": "2026-09-27T22:19:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 253,
   "first_seen": "2026-12-09",
@@ -305438,6 +307157,9 @@
   "created": "2026-09-29T20:25:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 180,
   "first_seen": "2026-12-09",
@@ -305565,6 +307287,9 @@
   "created": "2026-09-30T17:59:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6,
   "first_seen": "2026-12-09",
@@ -305755,6 +307480,9 @@
   "created": "2026-10-16T02:45:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 451,
   "first_seen": "2026-12-09",
@@ -306489,6 +308217,9 @@
   "created": "2026-11-04T16:44:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 40,
   "first_seen": "2026-12-09",
@@ -306615,6 +308346,9 @@
   "created": "2026-11-04T17:04:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 40,
   "first_seen": "2026-12-09",
@@ -306744,6 +308478,9 @@
   "created": "2026-11-04T17:14:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 40,
   "first_seen": "2026-12-09",
@@ -306870,6 +308607,9 @@
   "created": "2026-11-04T17:17:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 40,
   "first_seen": "2026-12-09",
@@ -306997,6 +308737,9 @@
   "created": "2026-11-04T17:20:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 40,
   "first_seen": "2026-12-09",
@@ -307130,6 +308873,9 @@
   "created": "2026-11-04T17:24:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 40,
   "first_seen": "2026-12-09",
@@ -307250,6 +308996,9 @@
   "created": "2026-11-04T17:38:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 40,
   "first_seen": "2026-12-09",
@@ -307351,6 +309100,9 @@
   "created": "2026-11-04T17:42:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 40,
   "first_seen": "2026-12-09",
@@ -307474,6 +309226,9 @@
   "created": "2026-11-04T17:46:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 40,
   "first_seen": "2026-12-09",
@@ -308114,6 +309869,9 @@
   "created": "2026-11-09T22:00:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1168,
   "first_seen": "2026-12-09",
@@ -309651,6 +311409,9 @@
   "created": "2026-11-19T19:29:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 9483,
   "first_seen": "2026-12-09",
@@ -309724,6 +311485,9 @@
   "created": "2026-11-19T19:31:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 9483,
   "first_seen": "2026-12-09",
@@ -310084,6 +311848,9 @@
   "created": "2026-11-21T22:42:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 26,
   "first_seen": "2026-12-09",
@@ -311237,6 +313004,9 @@
   "created": "2026-11-30T01:20:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 678,
   "first_seen": "2026-12-09",
@@ -311829,7 +313599,7 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "duplicate (same seller has a better copy listed)"
+   "no back photo"
   ],
   "fb_pct": 100.0,
   "fb_score": 68,
@@ -312107,6 +313877,9 @@
   "created": "2026-12-04T20:04:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -312186,6 +313959,9 @@
   "created": "2026-12-04T20:06:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -312261,6 +314037,9 @@
   "created": "2026-12-04T20:09:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -312908,6 +314687,9 @@
   "created": "2026-12-10T05:41:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 429,
   "first_seen": "2026-12-10",
@@ -313783,6 +315565,9 @@
   "created": "2026-10-17T02:17:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3907,
   "first_seen": "2026-12-09",
@@ -313934,6 +315719,9 @@
   "created": "2026-10-17T03:35:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.5,
   "fb_score": 1907,
   "first_seen": "2026-12-09",
@@ -314360,6 +316148,9 @@
   "created": "2026-10-21T05:14:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.5,
   "fb_score": 1907,
   "first_seen": "2026-12-09",
@@ -314497,6 +316288,9 @@
   "created": "2026-10-23T21:32:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 95,
   "first_seen": "2026-12-09",
@@ -314803,6 +316597,9 @@
   "created": "2026-11-02T01:01:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 98.0,
   "fb_score": 75,
   "first_seen": "2026-12-09",
@@ -315299,6 +317096,9 @@
   "created": "2026-11-07T19:00:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 16,
   "first_seen": "2026-12-09",
@@ -315479,6 +317279,9 @@
   "created": "2026-11-07T19:11:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 16,
   "first_seen": "2026-12-09",
@@ -315868,6 +317671,9 @@
   "created": "2026-11-10T23:37:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 7,
   "first_seen": "2026-12-09",
@@ -315952,6 +317758,9 @@
   "created": "2026-11-12T19:20:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 85,
   "first_seen": "2026-12-09",
@@ -316202,6 +318011,9 @@
   "created": "2026-11-14T08:04:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 48,
   "first_seen": "2026-12-09",
@@ -316281,6 +318093,9 @@
   "created": "2026-11-15T22:46:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 48,
   "first_seen": "2026-12-09",
@@ -316360,6 +318175,9 @@
   "created": "2026-11-16T07:05:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 48,
   "first_seen": "2026-12-09",
@@ -316547,6 +318365,9 @@
   "created": "2026-11-20T18:34:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 185,
   "first_seen": "2026-12-09",
@@ -316896,6 +318717,9 @@
   "created": "2026-11-24T04:56:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 226,
   "first_seen": "2026-12-09",
@@ -316999,6 +318823,9 @@
   "created": "2026-11-24T06:52:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3026,
   "first_seen": "2026-12-09",
@@ -318469,6 +320296,9 @@
   "created": "2026-10-13T02:44:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 235,
   "first_seen": "2026-12-09",
@@ -318866,6 +320696,9 @@
   "description_condition": "",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 275,
   "first_seen": "2026-12-09",
@@ -319184,6 +321017,9 @@
   "created": "2026-10-16T17:24:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 98.7,
   "fb_score": 78,
   "first_seen": "2026-12-09",
@@ -319364,6 +321200,9 @@
   "created": "2026-10-16T18:39:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 268,
   "first_seen": "2026-12-09",
@@ -319778,6 +321617,9 @@
   "created": "2026-10-16T19:25:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 268,
   "first_seen": "2026-12-09",
@@ -320194,6 +322036,9 @@
   "created": "2026-10-17T15:06:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 20,
   "first_seen": "2026-12-09",
@@ -321025,6 +322870,9 @@
   "created": "2026-10-26T19:08:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 11,
   "first_seen": "2026-12-09",
@@ -321668,6 +323516,9 @@
   "created": "2026-10-29T01:32:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 12,
   "first_seen": "2026-12-09",
@@ -322173,6 +324024,9 @@
   "created": "2026-11-01T13:07:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 290,
   "first_seen": "2026-12-09",
@@ -322513,6 +324367,9 @@
   "created": "2026-11-04T04:52:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 36,
   "first_seen": "2026-12-09",
@@ -322852,6 +324709,9 @@
   "created": "2026-11-04T19:51:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 140,
   "first_seen": "2026-12-09",
@@ -323168,6 +325028,9 @@
   "created": "2026-11-08T01:25:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 1231,
   "first_seen": "2026-12-09",
@@ -323799,6 +325662,9 @@
   "created": "2026-11-17T16:51:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 33,
   "first_seen": "2026-12-09",
@@ -323906,7 +325772,7 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "duplicate (same seller has a better copy listed)"
+   "no usable photo"
   ],
   "fb_pct": 98.8,
   "fb_score": 15262,
@@ -324300,6 +326166,9 @@
   "created": "2026-11-20T19:07:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 235,
   "first_seen": "2026-12-09",
@@ -324425,6 +326294,9 @@
   "created": "2026-11-20T19:17:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 235,
   "first_seen": "2026-12-09",
@@ -324553,6 +326425,9 @@
   "created": "2026-11-20T19:20:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 235,
   "first_seen": "2026-12-09",
@@ -324674,6 +326549,9 @@
   "created": "2026-11-20T19:22:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 235,
   "first_seen": "2026-12-09",
@@ -324798,6 +326676,9 @@
   "created": "2026-11-20T19:26:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 235,
   "first_seen": "2026-12-09",
@@ -325011,6 +326892,9 @@
   "created": "2026-11-21T23:29:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 478,
   "first_seen": "2026-12-09",
@@ -325589,6 +327473,9 @@
   "created": "2026-11-24T02:31:20.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 131,
   "first_seen": "2026-12-09",
@@ -325671,6 +327558,9 @@
   "created": "2026-11-24T16:21:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 98.8,
   "fb_score": 15383,
   "first_seen": "2026-12-09",
@@ -325746,6 +327636,9 @@
   "created": "2026-11-26T16:18:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 98.8,
   "fb_score": 15383,
   "first_seen": "2026-12-09",
@@ -325829,6 +327722,9 @@
   "created": "2026-11-27T20:35:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 12,
   "first_seen": "2026-12-09",
@@ -325955,6 +327851,9 @@
   "created": "2026-11-27T20:53:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 12,
   "first_seen": "2026-12-09",
@@ -326081,6 +327980,9 @@
   "created": "2026-11-27T20:55:48.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 12,
   "first_seen": "2026-12-09",
@@ -326199,6 +328101,9 @@
   "created": "2026-11-28T16:26:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 98.8,
   "fb_score": 15383,
   "first_seen": "2026-12-09",
@@ -326415,6 +328320,9 @@
   "created": "2026-12-03T17:14:35.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 98.8,
   "fb_score": 15383,
   "first_seen": "2026-12-09",
@@ -326681,6 +328589,9 @@
   "created": "2026-12-04T10:48:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 98.8,
   "fb_score": 15262,
   "first_seen": "2026-12-09",
@@ -326766,6 +328677,9 @@
   "created": "2026-12-05T03:22:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 429,
   "first_seen": "2026-12-09",
@@ -328628,6 +330542,9 @@
   "created": "2026-10-16T19:02:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 214,
   "first_seen": "2026-12-09",
@@ -328747,6 +330664,9 @@
   "created": "2026-10-17T23:45:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -328835,6 +330755,9 @@
   "created": "2026-10-17T23:48:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -330026,6 +331949,9 @@
   "created": "2026-10-31T04:55:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 2374,
   "first_seen": "2026-12-09",
@@ -330381,6 +332307,9 @@
   "created": "2026-11-12T01:25:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 2058,
   "first_seen": "2026-12-09",
@@ -330886,6 +332815,9 @@
   "created": "2026-11-13T02:11:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 6046,
   "first_seen": "2026-12-09",
@@ -331163,6 +333095,9 @@
   "created": "2026-11-15T08:40:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 6431,
   "first_seen": "2026-12-09",
@@ -331708,6 +333643,9 @@
   "created": "2026-11-24T18:00:48.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 2058,
   "first_seen": "2026-12-09",
@@ -331827,6 +333765,9 @@
   "created": "2026-11-24T22:32:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 47,
   "first_seen": "2026-12-09",
@@ -333868,6 +335809,9 @@
   "created": "2026-11-30T06:16:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 70361,
   "first_seen": "2026-12-09",
@@ -335108,6 +337052,9 @@
   "created": "2026-12-07T02:06:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 6431,
   "first_seen": "2026-12-09",
@@ -336024,6 +337971,9 @@
   "created": "2026-10-17T16:42:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 620,
   "first_seen": "2026-12-09",
@@ -336406,6 +338356,9 @@
   "created": "2026-10-29T13:30:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 252,
   "first_seen": "2026-12-09",
@@ -336503,6 +338456,9 @@
   "created": "2026-10-29T13:32:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 252,
   "first_seen": "2026-12-09",
@@ -337033,6 +338989,9 @@
   "created": "2026-11-02T18:03:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.2,
   "fb_score": 1137,
   "first_seen": "2026-12-09",
@@ -337531,6 +339490,9 @@
   "created": "2026-11-02T23:52:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 252,
   "first_seen": "2026-12-09",
@@ -337609,6 +339571,9 @@
   "created": "2026-11-03T04:51:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.8,
   "fb_score": 2715,
   "first_seen": "2026-12-09",
@@ -337688,6 +339653,9 @@
   "created": "2026-11-05T00:45:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 30,
   "first_seen": "2026-12-09",
@@ -338064,6 +340032,9 @@
   "created": "2026-11-07T19:56:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 78,
   "first_seen": "2026-12-09",
@@ -338769,6 +340740,9 @@
   "created": "2026-11-28T01:29:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 164,
   "first_seen": "2026-12-09",
@@ -340292,6 +342266,9 @@
   "created": "2026-10-20T17:18:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 77,
   "first_seen": "2026-12-09",
@@ -340431,6 +342408,9 @@
   "created": "2026-10-20T20:11:54.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 77,
   "first_seen": "2026-12-09",
@@ -340660,6 +342640,9 @@
   "created": "2026-10-22T02:25:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 14,
   "first_seen": "2026-12-09",
@@ -340787,6 +342770,9 @@
   "created": "2026-10-22T02:27:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 14,
   "first_seen": "2026-12-09",
@@ -340917,6 +342903,9 @@
   "created": "2026-10-22T17:24:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 375,
   "first_seen": "2026-12-09",
@@ -341055,6 +343044,9 @@
   "created": "2026-10-22T17:40:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 375,
   "first_seen": "2026-12-09",
@@ -341185,6 +343177,9 @@
   "created": "2026-10-22T18:13:04.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 72,
   "first_seen": "2026-12-09",
@@ -341306,6 +343301,9 @@
   "created": "2026-10-22T18:25:20.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 375,
   "first_seen": "2026-12-09",
@@ -341701,6 +343699,9 @@
   "created": "2026-10-27T20:09:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 35,
   "first_seen": "2026-12-09",
@@ -341798,6 +343799,9 @@
   "created": "2026-10-28T00:46:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 399,
   "first_seen": "2026-12-09",
@@ -342031,6 +344035,9 @@
   "created": "2026-11-03T16:30:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 24,
   "first_seen": "2026-12-09",
@@ -342226,6 +344233,9 @@
   "created": "2026-11-04T20:36:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 122,
   "first_seen": "2026-12-09",
@@ -342355,6 +344365,9 @@
   "created": "2026-11-07T19:31:34.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 10,
   "first_seen": "2026-12-09",
@@ -342596,6 +344609,9 @@
   "created": "2026-11-08T21:50:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 130,
   "first_seen": "2026-12-09",
@@ -343088,6 +345104,9 @@
   "created": "2026-11-16T05:46:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 119,
   "first_seen": "2026-12-09",
@@ -343177,6 +345196,9 @@
   "created": "2026-11-17T13:51:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 7,
   "first_seen": "2026-12-09",
@@ -343877,6 +345899,9 @@
   "created": "2026-11-28T20:39:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 7,
   "first_seen": "2026-12-09",
@@ -344100,6 +346125,9 @@
   "created": "2026-11-29T00:22:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 58,
   "first_seen": "2026-12-09",
@@ -344373,6 +346401,9 @@
   "created": "2026-11-30T20:43:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 19,
   "first_seen": "2026-12-09",
@@ -345756,6 +347787,9 @@
   "created": "2026-12-07T16:17:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 51,
   "first_seen": "2026-12-09",
@@ -345882,6 +347916,9 @@
   "created": "2026-12-09T03:38:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 131,
   "first_seen": "2026-12-09",
@@ -346159,6 +348196,9 @@
   "created": "2026-12-10T03:09:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 41,
   "first_seen": "2026-12-10",
@@ -346292,6 +348332,9 @@
   "created": "2026-12-10T03:16:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "photos blurry or glare"
+  ],
   "fb_pct": 100.0,
   "fb_score": 41,
   "first_seen": "2026-12-10",
@@ -346384,6 +348427,9 @@
   "created": "2026-12-10T03:19:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 41,
   "first_seen": "2026-12-10",
@@ -346636,6 +348682,9 @@
   "created": "2026-10-18T23:47:52.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 110,
   "first_seen": "2026-12-09",
@@ -348676,6 +350725,9 @@
   "created": "2026-11-13T05:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 9418,
   "first_seen": "2026-12-09",
@@ -348805,6 +350857,9 @@
   "created": "2026-11-13T05:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.7,
   "fb_score": 9418,
   "first_seen": "2026-12-09",
@@ -349183,6 +351238,9 @@
   "created": "2026-11-18T03:58:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 604,
   "first_seen": "2026-12-09",
@@ -349552,6 +351610,9 @@
   "created": "2026-11-21T01:11:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3547,
   "first_seen": "2026-12-09",
@@ -349687,6 +351748,9 @@
   "created": "2026-11-22T19:18:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 686,
   "first_seen": "2026-12-09",
@@ -349816,6 +351880,9 @@
   "created": "2026-11-24T05:41:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 531,
   "first_seen": "2026-12-09",
@@ -351135,6 +353202,9 @@
   "created": "2026-10-14T22:32:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 103,
   "first_seen": "2026-12-09",
@@ -351277,7 +353347,7 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "duplicate (same seller has a better copy listed)"
+   "no back photo"
   ],
   "fb_pct": 100.0,
   "fb_score": 2248,
@@ -351547,6 +353617,9 @@
   "created": "2026-10-17T23:58:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.0,
   "fb_score": 261,
   "first_seen": "2026-12-09",
@@ -351915,6 +353988,9 @@
   "created": "2026-10-23T00:07:47.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 98.6,
   "fb_score": 2582,
   "first_seen": "2026-12-09",
@@ -352108,6 +354184,9 @@
   "created": "2026-10-23T21:08:11.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.9,
   "fb_score": 5182,
   "first_seen": "2026-12-09",
@@ -352452,6 +354531,9 @@
   "created": "2026-10-24T21:14:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 30,
   "first_seen": "2026-12-09",
@@ -352581,6 +354663,9 @@
   "created": "2026-10-24T21:37:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 318,
   "first_seen": "2026-12-09",
@@ -353016,6 +355101,9 @@
   "created": "2026-11-03T14:31:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 385,
   "first_seen": "2026-12-09",
@@ -353327,6 +355415,9 @@
   "created": "2026-11-04T01:51:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 99.0,
   "fb_score": 96,
   "first_seen": "2026-12-09",
@@ -353944,6 +356035,9 @@
   "created": "2026-11-07T13:35:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 372,
   "first_seen": "2026-12-09",
@@ -354131,6 +356225,9 @@
   "created": "2026-11-08T00:27:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1311,
   "first_seen": "2026-12-09",
@@ -354521,6 +356618,9 @@
   "created": "2026-11-10T16:04:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 308,
   "first_seen": "2026-12-09",
@@ -355566,6 +357666,9 @@
   "created": "2026-11-23T20:48:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 204,
   "first_seen": "2026-12-09",
@@ -356599,6 +358702,9 @@
   "created": "2026-11-30T17:52:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 334,
   "first_seen": "2026-12-09",
@@ -357645,6 +359751,9 @@
   "created": "2026-12-04T05:09:56.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1212,
   "first_seen": "2026-12-09",
@@ -357968,6 +360077,9 @@
   "created": "2026-12-06T03:05:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no usable photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 308,
   "first_seen": "2026-12-09",
@@ -358319,6 +360431,9 @@
   "created": "2026-12-08T14:01:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1365,
   "first_seen": "2026-12-09",
@@ -358445,6 +360560,9 @@
   "created": "2026-12-08T21:18:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 707,
   "first_seen": "2026-12-09",
@@ -358677,6 +360795,9 @@
   "created": "2026-12-09T19:54:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "no back photo"
+  ],
   "fb_pct": 100.0,
   "fb_score": 103,
   "first_seen": "2026-12-09",

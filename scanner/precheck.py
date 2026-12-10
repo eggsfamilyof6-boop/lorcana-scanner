@@ -491,6 +491,27 @@ def run(listings, max_n=None, workers=4, eb=None):
     return done
 
 
+PHOTO_CUTS = {"no clear back photo": "no back photo",
+              "no usable photo": "no usable photo",
+              "photos blurry or glare": "photos blurry or glare"}
+
+
+def photo_cuts(listings):
+    """Steven (Dec 10): listings with no back photo, or no usable photo at all, are cut, not kept as 'ask for photos'.
+    A back shown only in a toploader/sleeve stays (ask for one out-of-sleeve photo)."""
+    cut = 0
+    for r in listings.values():
+        if r.get("status") != "live" or r.get("excluded"):
+            continue
+        for reason in (r.get("precheck") or {}).get("reasons", []):
+            label = next((v for k, v in PHOTO_CUTS.items() if reason.startswith(k)), None)
+            if label:
+                r.setdefault("excluded", []).append(label)
+                cut += 1
+                break
+    return cut
+
+
 def dedupe(listings):
     """Same seller, same card, several copies: keep their best one (passed the photo check first, then the
     cheapest, then the newest) and cut the rest."""
@@ -585,6 +606,7 @@ def main(argv=None):
     except Exception:
         eb = None
     n = run(listings, a.max, a.workers, eb)
+    print(f"photo cuts: {photo_cuts(listings)}")
     print(f"duplicates cut: {dedupe(listings)}")
     live = [r for r in listings.values() if r.get("status") == "live"]
     counts = collections.Counter("excluded" if r.get("excluded") else (r.get("precheck") or {}).get("status", "not checked")
