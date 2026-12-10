@@ -33,6 +33,11 @@ TILT = "One photo tilted under a light so the foil shows (print lines)"
 CORNER_WORDS = {"TL": "top-left", "TR": "top-right", "BL": "bottom-left", "BR": "bottom-right"}
 SIDE_WORDS = {"T": "top", "B": "bottom", "L": "left", "R": "right"}
 # group -> (chance of 9 or 10, chance of 10) used for ranking and the dashboard
+# tuning (checked against Claude's zoom grades; see scanner/spotcheck.py)
+FIT_MIN = 0.6         # share of edge points on the fitted line for a side to count as traced
+N_MIN = 15            # edge points needed on a side
+SIDES_MIN = 3         # traced sides needed to judge the back
+GLARE_MAX = 1         # sides with glare allowed before "need photos"
 NUMBERS = {"good": (0.65, 0.28), "good_partial": (0.60, 0.24), "maybe": (0.50, 0.15),
            "unlikely": (0.30, 0.05), "need_photos": (0.45, 0.12)}
 
@@ -305,9 +310,9 @@ def judge(img):
     if q is None:
         return dict(group="need_photos", why="couldn't find the whole card in the back photo", asks=["A straight-on back photo showing the whole card"])
     sides, big, (w, h, m) = measure_back(img, q)
-    good_sides = [k for k, s in sides.items() if s["edge"] and s["edge"][2] >= 0.6 and s["n"] >= 15]
+    good_sides = [k for k, s in sides.items() if s["edge"] and s["edge"][2] >= FIT_MIN and s["n"] >= N_MIN]
     lr, tb = centering(sides)
-    wv = whitening(big, sides, w) if len(good_sides) >= 3 and all(sides[k]["edge"] for k in "LRTB") else None
+    wv = whitening(big, sides, w) if len(good_sides) >= SIDES_MIN and all(sides[k]["edge"] for k in "LRTB") else None
     out = dict(lr=lr, tb=tb, edges_found=len(good_sides))
     if wv is None:
         out.update(group="need_photos", why="the card's edges can't be traced (sleeve, holder, glare or blur)",
@@ -321,7 +326,7 @@ def judge(img):
         return out
     glare_sides = [k for k in "TBLR" if wv["glare"].get(k)]
     out.update(corners=wv["corner"], sides=wv["side"], kind=wv["kind"], glare=glare_sides)
-    if len(glare_sides) >= 2:
+    if len(glare_sides) > GLARE_MAX:
         out.update(group="need_photos", why="glare on the back hides the edges",
                    asks=["A back photo without glare (no direct light)", "Close-ups of all 4 back corners"])
         return out
