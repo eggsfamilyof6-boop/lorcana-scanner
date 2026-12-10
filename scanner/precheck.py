@@ -419,7 +419,7 @@ def exclusions(r):
         out.append(f"seller feedback under 98% ({r['fb_pct']}%)")
     if r.get("ship_from") and r["ship_from"] != "US":
         out.append(f"ships from outside the US ({r['ship_from']})")
-    listed = r.get("listed")
+    listed = r.get("created") or r.get("listed")   # current listing date: a relist counts as new (seller is active)
     if listed:
         try:
             age = (datetime.now(timezone.utc) - datetime.fromisoformat(listed.replace("Z", "+00:00"))).days
