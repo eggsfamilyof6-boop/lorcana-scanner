@@ -6,6 +6,8 @@ jobs:
   refs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,9 +25,16 @@ jobs:
         run: |
           mkdir -p sample
           cp data/refs/index.json sample/
-          ls data/refs/*.png | head -12 | xargs -I{} cp {} sample/
+          python -c "import json,shutil;i=json.load(open('data/refs/index.json'));ks=['1|207|Elsa - Spirit of Winter','12|241|Buzz Lightyear - Jungle Ranger']+sorted(i)[::25];[shutil.copy('data/refs/'+i[k]['target']+'.png','sample/') for k in ks if k in i]"
           ls data/refs/*.png | wc -l
-      - uses: actions/upload-artifact@v4
-        with:
-          name: refs-sample
-          path: sample
+      - name: Post the sample to the refs-sample branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd sample
+          git init -q -b refs-sample
+          git config user.name "lorcana-scanner"
+          git config user.email "actions@users.noreply.github.com"
+          git add .
+          git commit -qm "refs sample"
+          git push -fq "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" refs-sample
