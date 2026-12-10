@@ -1,0 +1,31 @@
+name: official images
+# Downloads the official card images from Lorcast (no eBay calls). The nightly scan restores the same cache.
+on:
+  workflow_dispatch:
+jobs:
+  refs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl opencv-python-headless numpy pillow pillow-avif-plugin
+      - name: Official card images (cached between runs)
+        uses: actions/cache@v4
+        with:
+          path: data/refs
+          key: refs-${{ hashFiles('data/Lorcana_Master_Cards.xlsx') }}-${{ github.run_id }}
+          restore-keys: refs-
+      - run: python -m scanner.refs
+      - name: Sample for checking
+        run: |
+          mkdir -p sample
+          cp data/refs/index.json sample/
+          ls data/refs/*.png | head -12 | xargs -I{} cp {} sample/
+          ls data/refs/*.png | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: refs-sample
+          path: sample
