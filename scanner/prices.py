@@ -135,8 +135,12 @@ def main():
             time.sleep(1.2)
         elif k in old:
             e.update({x: old[k][x] for x in old[k] if x not in e})
+        name, _, ver = c["card"].lower().partition(" - ")
         t = [x for x in tcg.get((set_name(c["set"]), str(c["number"] or "").lstrip("0")), [])
-             if c["card"].split(" - ")[0].lower()[:6] in x["name"].lower()]
+             if name[:6] in x["name"].lower() and (not ver or ver.split()[0] in x["name"].lower())]
+        ref = e.get("raw_recent") or e.get("pc_raw") or e["excel_raw"]
+        if t and ref and not (0.33 <= t[0]["market"] / ref <= 3):
+            t = []          # TCGplayer matched a different printing
         if t:
             e["tcg_market"], e["tcg_low"] = t[0]["market"], t[0]["low"]
         # the prices the scanner will use
