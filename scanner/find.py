@@ -50,6 +50,8 @@ def summarize(item):
         format="Auction" if "AUCTION" in opts else ("Buy It Now + Best Offer" if "BEST_OFFER" in opts else "Buy It Now"),
         price=price, ship=ship, total=round((price or 0) + (ship or 0), 2) if price is not None else None,
         bids=item.get("bidCount", 0) or 0, ends=item.get("itemEndDate"),
+        listed=item.get("itemOriginDate") or item.get("itemCreationDate"),   # first listed (survives relists)
+        created=item.get("itemCreationDate"),
         seller=seller.get("username"), fb_pct=float(seller.get("feedbackPercentage") or 0),
         fb_score=int(seller.get("feedbackScore") or 0),
         condition=item.get("condition", "") or "", images=images,
