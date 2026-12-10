@@ -40,7 +40,7 @@ LISTINGS = ROOT / "data" / "listings.json"
 TO_GRADE = ROOT / "reports" / "to_grade.json"
 SUMMARY = ROOT / "reports" / "precheck_summary.json"
 
-VERSION = 5                 # bump to re-check everything after changing the rules
+VERSION = 6                 # bump to re-check everything after changing the rules
 MAX_GRADE_PER_DAY = 30      # Claude photo grades per morning (pass only)
 PHOTOS_PER_LISTING = 6      # photos checked per listing (from its full photo set)
 MAX_ITEM_CALLS = 3500       # eBay item lookups per run to get full photo sets (eBay allows 5,000 calls a day)
@@ -297,13 +297,11 @@ def judge(row, photos, stock):
     f_lr = min((p["lr"] for p in fronts if "lr" in p), default=None)
     b_lr = min((p["lr"] for p in backs if "lr" in p), default=None)
     b_tb = min((p["tb"] for p in backs if "tb" in p), default=None)
-    if f_lr is not None and f_lr > FRONT_FAIL:
-        fail = True
-        reasons.append(f"front off-center {f_lr}/{100 - f_lr}")
+    # centering from eBay photos proved unreliable (off by up to ~20 points against a check by eye), and
+    # full-art fronts can't be measured at all: centering is a note for Claude's grade, never a cut
     for name, v in (("back left/right", b_lr), ("back top/bottom", b_tb)):
         if v is not None and v > BACK_FAIL:
-            fail = True
-            reasons.append(f"{name} off-center {v}/{100 - v}")
+            notes.append(f"{name} may be off-center (measured {v}/{100 - v})")
     edge_backs = [p for p in backs if p.get("edges_ok")]
     if backs and not edge_backs:
         need = True
@@ -328,10 +326,20 @@ def judge(row, photos, stock):
 
 
 def _check_listing(args):
-    iid, urls = args
+    iid, urls, ref = args
     with ThreadPoolExecutor(4) as ex:
         datas = list(ex.map(download, urls))
-    return iid, [check_photo(d) for d in datas]
+    photos = [check_photo(d) for d in datas]
+    ident = None
+    if ref:
+        from . import refmatch
+        imgs = [cv2.imdecode(np.frombuffer(d, np.uint8), cv2.IMREAD_COLOR) for d in datas if d]
+        imgs = [i for i in imgs if i is not None]
+        try:
+            ident = refmatch.check_fronts(imgs, ref["target"], ref.get("siblings", {}))
+        except Exception as e:
+            ident = dict(identity="error", error=str(e)[:200])
+    return iid, photos, ident
 
 
 def needs_check(r):
@@ -424,6 +432,11 @@ def run(listings, max_n=None, workers=4, eb=None):
         fetch_details(eb, live)
     for r in listings.values():
         ex = exclusions(r) if r.get("status") == "live" else []
+        ident = ((r.get("precheck") or {}).get("identity") or {}) if (r.get("precheck") or {}).get("v") == VERSION else {}
+        if ident.get("identity") == "wrong_card":
+            ex.append(f"wrong card (photos show {ident.get('other')})")
+        elif ident.get("english") is False:
+            ex.append("card text isn't English")
         if ex:
             r["excluded"] = ex
         else:
@@ -437,14 +450,28 @@ def run(listings, max_n=None, workers=4, eb=None):
         if r.get("status") == "live" and r.get("images"):
             main_photos[re.sub(r"s-l\d+", "", r["images"][0])] += 1
     now = datetime.now(timezone.utc).isoformat(timespec="minutes")
-    jobs = [(r["id"], photos_for(r)) for r in todo]
+    refs_index = {}
+    idx_path = ROOT / "data" / "refs" / "index.json"
+    if idx_path.exists():
+        refs_index = json.loads(idx_path.read_text())
+    print(f"  official images available for {len(refs_index)} cards", flush=True)
+    jobs = [(r["id"], photos_for(r), refs_index.get(r.get("card_key"))) for r in todo]
     done = 0
     with ProcessPoolExecutor(workers) as ex:
-        for iid, photos in ex.map(_check_listing, jobs, chunksize=4):
+        for iid, photos, ident in ex.map(_check_listing, jobs, chunksize=4):
             r = listings[iid]
             stock = bool(r.get("images")) and main_photos[re.sub(r"s-l\d+", "", r["images"][0])] > 1
             res = judge(r, photos, stock)
             res.update(v=VERSION, photo_hash=r.get("photo_hash"), checked=now, photos=photos)
+            if ident:
+                res["identity"] = ident
+                # not his card, or not an English card: cut, like the other hard rules
+                if ident.get("identity") == "wrong_card":
+                    r.setdefault("excluded", []).append(f"wrong card (photos show {ident.get('other')})")
+                elif ident.get("english") is False:
+                    r.setdefault("excluded", []).append("card text isn't English")
+                elif ident.get("identity") == "unconfirmed":
+                    res.setdefault("notes", []).append("couldn't confirm the card from the photos")
             r["precheck"] = res
             done += 1
             if done % 250 == 0:

@@ -21,12 +21,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install openpyxl opencv-python-headless numpy "rembg[cpu]"
+      - run: pip install openpyxl opencv-python-headless numpy "rembg[cpu]" pillow pillow-avif-plugin
       - name: Step 2 - find every eBay listing for every card
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
         run: python -m scanner.find
+      - name: Official card images (cached between runs)
+        uses: actions/cache@v4
+        with:
+          path: data/refs
+          key: refs-${{ hashFiles('data/Lorcana_Master_Cards.xlsx') }}-${{ github.run_id }}
+          restore-keys: refs-
+      - name: Download any missing official card images (Lorcast)
+        run: python -m scanner.refs
+        continue-on-error: true
       - name: Step 2b - free photo pre-check, then pick today's grading queue
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
