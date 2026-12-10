@@ -19719,6 +19719,9 @@
    "needs_photos": false,
    "notes": "Raw on felt with close-ups; back left/right a little uneven",
    "photo_hash": "27024cb2cf7c",
+   "photos_needed": [
+    "A straight-on back photo to check left/right centering"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -96963,6 +96966,10 @@
    "needs_photos": true,
    "notes": "Toploader, blurry with glare; can't judge edges or surface",
    "photo_hash": "b42231c3f85f",
+   "photos_needed": [
+    "Sharp front and back out of the toploader, no glare",
+    "Close-ups of all 4 back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -239162,6 +239169,10 @@
    "needs_photos": true,
    "notes": "Photos soft/blurry; can't judge corners or surface, ask for sharper photos",
    "photo_hash": "77caf3bcdc53",
+   "photos_needed": [
+    "Sharp, in-focus front and back",
+    "Close-ups of all 4 front and back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -290837,6 +290848,10 @@
    "needs_photos": true,
    "notes": "Toploader with close-ups; front slightly off left/right, surface looks clean",
    "photo_hash": "5981c508e434",
+   "photos_needed": [
+    "Back out of the toploader",
+    "Close-ups of all 4 back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -303370,6 +303385,10 @@
    "needs_photos": true,
    "notes": "Toploader, many close-ups; front looks clean, back photo only through holder",
    "photo_hash": "8e6f2d54f1fc",
+   "photos_needed": [
+    "Back out of the toploader",
+    "Close-ups of all 4 back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -314854,6 +314873,9 @@
    "needs_photos": false,
    "notes": "Raw on black, 2 photos; front and back look clean, no close-ups of corners",
    "photo_hash": "80f510cf0cb0",
+   "photos_needed": [
+    "Close-ups of all 4 front and back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -314961,6 +314983,9 @@
    "needs_photos": false,
    "notes": "Raw, back looks centered; clean surface, no close-ups",
    "photo_hash": "552a8fcb9fac",
+   "photos_needed": [
+    "Close-ups of all 4 front and back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -315072,6 +315097,9 @@
    "needs_photos": false,
    "notes": "Raw, 2 photos; looks clean, no close-ups",
    "photo_hash": "7f729b5e78b4",
+   "photos_needed": [
+    "Close-ups of all 4 front and back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -315180,6 +315208,9 @@
    "needs_photos": false,
    "notes": "Raw, 2 photos; looks clean, no close-ups",
    "photo_hash": "dd1aacc88c7e",
+   "photos_needed": [
+    "Close-ups of all 4 front and back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -315289,6 +315320,9 @@
    "needs_photos": false,
    "notes": "Raw, 2 photos; looks clean, no close-ups",
    "photo_hash": "8a22f9b1dfa4",
+   "photos_needed": [
+    "Close-ups of all 4 front and back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -329191,6 +329225,10 @@
    "needs_photos": false,
    "notes": "Front raw, back sleeved; corners look sharp, centering roughly even",
    "photo_hash": "91ce041082e4",
+   "photos_needed": [
+    "Back out of the sleeve",
+    "Close-ups of all 4 front and back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "No",
@@ -329300,6 +329338,10 @@
    "needs_photos": false,
    "notes": "Front raw, back sleeved; looks clean, centering roughly even",
    "photo_hash": "7d1b8a44fb7e",
+   "photos_needed": [
+    "Back out of the sleeve",
+    "Close-ups of all 4 front and back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -329407,6 +329449,9 @@
    "needs_photos": false,
    "notes": "Front in toploader, back raw; back looks fairly centered, corners look clean",
    "photo_hash": "00e1a7340562",
+   "photos_needed": [
+    "Front out of the toploader"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -329513,6 +329558,10 @@
    "needs_photos": true,
    "notes": "In sleeve; back looks centered, edges hard to see through sleeve",
    "photo_hash": "0ae9a113340f",
+   "photos_needed": [
+    "Front and back out of the sleeve",
+    "Close-ups of all 4 back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -329622,6 +329671,10 @@
    "needs_photos": true,
    "notes": "Front sleeved, back sleeved on stand; centering looks even, ask for out-of-sleeve photos",
    "photo_hash": "53c360bf5915",
+   "photos_needed": [
+    "Front and back out of the sleeve",
+    "Close-ups of all 4 back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -329761,6 +329814,10 @@
    "needs_photos": true,
    "notes": "Card saver, loose fit; front centering ok, back bottom border looks a bit thin",
    "photo_hash": "d344e6b5a13b",
+   "photos_needed": [
+    "Front and back out of the card saver",
+    "A straight-on back photo"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -329916,6 +329973,9 @@
    "needs_photos": true,
    "notes": "Penny sleeve; front a bit heavy on the left border",
    "photo_hash": "e95ca0abb4b1",
+   "photos_needed": [
+    "Front and back out of the sleeve"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -337876,6 +337936,10 @@
    "needs_photos": false,
    "notes": "Raw in hand, angled shots; back corners look sharp, centering hard to judge",
    "photo_hash": "9c3c65f88dc4",
+   "photos_needed": [
+    "Straight-on front and back photos (not angled)",
+    "Close-ups of all 4 back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -348736,6 +348800,9 @@
    "needs_photos": false,
    "notes": "Raw on stand, sharp photos; corners and edges look clean, back close to even",
    "photo_hash": "ce2f2760c4d2",
+   "photos_needed": [
+    "Close-ups of all 4 front and back corners"
+   ],
    "possible_fake": false
   },
   "graded_field": "",
@@ -355533,6 +355600,10 @@
    "needs_photos": true,
    "notes": "Magnetic one-touch, sharp photos; centering looks good front and back, edges hidden by holder",
    "photo_hash": "8a3dc9cd2b6c",
+   "photos_needed": [
+    "Front and back out of the magnetic holder",
+    "Close-ups of the edges"
+   ],
    "possible_fake": false
   },
   "graded_field": "",

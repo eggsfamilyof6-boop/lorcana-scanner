@@ -12,6 +12,7 @@ data/grades.json format (one entry per graded listing):
         "centering": "front ~55/45, back ~60/40",
         "flaws": "light whitening back top-left corner",
         "notes": "one short line a person can read",
+        "photos_needed": ["Back out of the sleeve", "Close-ups of all 4 back corners"],  # specific photos to ask for ([] if none)
         "photo_hash": "<copied from to_grade.json>"}}
 """
 import json
@@ -37,6 +38,7 @@ def apply(grades, listings, today=None):
         row["grade"] = dict(chance_9_plus=c9, chance_10=c10, needs_photos=bool(g.get("needs_photos")),
                             possible_fake=bool(g.get("possible_fake")), centering=g.get("centering", ""),
                             flaws=g.get("flaws", ""), notes=g.get("notes", ""),
+                            photos_needed=list(g.get("photos_needed") or []),
                             photo_hash=g.get("photo_hash") or row.get("photo_hash"), graded_on=today)
         done += 1
     return done, unknown

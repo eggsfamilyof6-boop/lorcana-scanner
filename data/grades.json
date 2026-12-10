@@ -7,7 +7,10 @@
   "centering": "",
   "flaws": "",
   "notes": "Raw on black, 2 photos; front and back look clean, no close-ups of corners",
-  "photo_hash": "80f510cf0cb0"
+  "photo_hash": "80f510cf0cb0",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ]
  },
  "v1|860220065639|0": {
   "chance_9_plus": 0.55,
@@ -17,7 +20,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Front sleeved, back sleeved on stand; centering looks even, ask for out-of-sleeve photos",
-  "photo_hash": "53c360bf5915"
+  "photo_hash": "53c360bf5915",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Close-ups of all 4 back corners"
+  ]
  },
  "v1|820460626031|0": {
   "chance_9_plus": 0.6,
@@ -27,7 +34,10 @@
   "centering": "",
   "flaws": "",
   "notes": "Raw, back looks centered; clean surface, no close-ups",
-  "photo_hash": "552a8fcb9fac"
+  "photo_hash": "552a8fcb9fac",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ]
  },
  "v1|820460683460|0": {
   "chance_9_plus": 0.6,
@@ -37,7 +47,10 @@
   "centering": "",
   "flaws": "",
   "notes": "Raw, 2 photos; looks clean, no close-ups",
-  "photo_hash": "dd1aacc88c7e"
+  "photo_hash": "dd1aacc88c7e",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ]
  },
  "v1|820460652076|0": {
   "chance_9_plus": 0.6,
@@ -47,7 +60,10 @@
   "centering": "",
   "flaws": "",
   "notes": "Raw, 2 photos; looks clean, no close-ups",
-  "photo_hash": "7f729b5e78b4"
+  "photo_hash": "7f729b5e78b4",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ]
  },
  "v1|860219861219|0": {
   "chance_9_plus": 0.55,
@@ -57,7 +73,11 @@
   "centering": "",
   "flaws": "",
   "notes": "In sleeve; back looks centered, edges hard to see through sleeve",
-  "photo_hash": "0ae9a113340f"
+  "photo_hash": "0ae9a113340f",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Close-ups of all 4 back corners"
+  ]
  },
  "v1|880195124290|0": {
   "chance_9_plus": 0.5,
@@ -67,7 +87,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Raw in hand, angled shots; back corners look sharp, centering hard to judge",
-  "photo_hash": "9c3c65f88dc4"
+  "photo_hash": "9c3c65f88dc4",
+  "photos_needed": [
+   "Straight-on front and back photos (not angled)",
+   "Close-ups of all 4 back corners"
+  ]
  },
  "v1|198858430647|0": {
   "chance_9_plus": 0.4,
@@ -77,7 +101,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Toploader, blurry with glare; can't judge edges or surface",
-  "photo_hash": "b42231c3f85f"
+  "photo_hash": "b42231c3f85f",
+  "photos_needed": [
+   "Sharp front and back out of the toploader, no glare",
+   "Close-ups of all 4 back corners"
+  ]
  },
  "v1|820460696647|0": {
   "chance_9_plus": 0.6,
@@ -87,7 +115,10 @@
   "centering": "",
   "flaws": "",
   "notes": "Raw, 2 photos; looks clean, no close-ups",
-  "photo_hash": "8a22f9b1dfa4"
+  "photo_hash": "8a22f9b1dfa4",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ]
  },
  "v1|128224047600|0": {
   "chance_9_plus": 0.5,
@@ -97,7 +128,10 @@
   "centering": "",
   "flaws": "",
   "notes": "Raw on felt with close-ups; back left/right a little uneven",
-  "photo_hash": "27024cb2cf7c"
+  "photo_hash": "27024cb2cf7c",
+  "photos_needed": [
+   "A straight-on back photo to check left/right centering"
+  ]
  },
  "v1|960150552367|0": {
   "chance_9_plus": 0.55,
@@ -107,7 +141,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Magnetic one-touch, sharp photos; centering looks good front and back, edges hidden by holder",
-  "photo_hash": "8a3dc9cd2b6c"
+  "photo_hash": "8a3dc9cd2b6c",
+  "photos_needed": [
+   "Front and back out of the magnetic holder",
+   "Close-ups of the edges"
+  ]
  },
  "v1|860219857673|0": {
   "chance_9_plus": 0.55,
@@ -117,7 +155,10 @@
   "centering": "",
   "flaws": "",
   "notes": "Front in toploader, back raw; back looks fairly centered, corners look clean",
-  "photo_hash": "00e1a7340562"
+  "photo_hash": "00e1a7340562",
+  "photos_needed": [
+   "Front out of the toploader"
+  ]
  },
  "v1|801025255999|0": {
   "chance_9_plus": 0.55,
@@ -127,7 +168,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Toploader, many close-ups; front looks clean, back photo only through holder",
-  "photo_hash": "8e6f2d54f1fc"
+  "photo_hash": "8e6f2d54f1fc",
+  "photos_needed": [
+   "Back out of the toploader",
+   "Close-ups of all 4 back corners"
+  ]
  },
  "v1|860220291972|0": {
   "chance_9_plus": 0.5,
@@ -137,7 +182,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Card saver, loose fit; front centering ok, back bottom border looks a bit thin",
-  "photo_hash": "d344e6b5a13b"
+  "photo_hash": "d344e6b5a13b",
+  "photos_needed": [
+   "Front and back out of the card saver",
+   "A straight-on back photo"
+  ]
  },
  "v1|407423148612|0": {
   "chance_9_plus": 0.5,
@@ -147,7 +196,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Toploader with close-ups; front slightly off left/right, surface looks clean",
-  "photo_hash": "5981c508e434"
+  "photo_hash": "5981c508e434",
+  "photos_needed": [
+   "Back out of the toploader",
+   "Close-ups of all 4 back corners"
+  ]
  },
  "v1|860220352245|0": {
   "chance_9_plus": 0.5,
@@ -157,7 +210,10 @@
   "centering": "",
   "flaws": "",
   "notes": "Penny sleeve; front a bit heavy on the left border",
-  "photo_hash": "e95ca0abb4b1"
+  "photo_hash": "e95ca0abb4b1",
+  "photos_needed": [
+   "Front and back out of the sleeve"
+  ]
  },
  "v1|860219853397|0": {
   "chance_9_plus": 0.55,
@@ -167,7 +223,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Front raw, back sleeved; corners look sharp, centering roughly even",
-  "photo_hash": "91ce041082e4"
+  "photo_hash": "91ce041082e4",
+  "photos_needed": [
+   "Back out of the sleeve",
+   "Close-ups of all 4 front and back corners"
+  ]
  },
  "v1|860219855882|0": {
   "chance_9_plus": 0.55,
@@ -177,7 +237,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Front raw, back sleeved; looks clean, centering roughly even",
-  "photo_hash": "7d1b8a44fb7e"
+  "photo_hash": "7d1b8a44fb7e",
+  "photos_needed": [
+   "Back out of the sleeve",
+   "Close-ups of all 4 front and back corners"
+  ]
  },
  "v1|366871605629|0": {
   "chance_9_plus": 0.4,
@@ -187,7 +251,11 @@
   "centering": "",
   "flaws": "",
   "notes": "Photos soft/blurry; can't judge corners or surface, ask for sharper photos",
-  "photo_hash": "77caf3bcdc53"
+  "photo_hash": "77caf3bcdc53",
+  "photos_needed": [
+   "Sharp, in-focus front and back",
+   "Close-ups of all 4 front and back corners"
+  ]
  },
  "v1|920238336805|0": {
   "chance_9_plus": 0.6,
@@ -197,6 +265,9 @@
   "centering": "",
   "flaws": "",
   "notes": "Raw on stand, sharp photos; corners and edges look clean, back close to even",
-  "photo_hash": "ce2f2760c4d2"
+  "photo_hash": "ce2f2760c4d2",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ]
  }
 }

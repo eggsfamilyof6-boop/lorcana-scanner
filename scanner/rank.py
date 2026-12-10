@@ -78,6 +78,55 @@ def _days(iso):
         return None
 
 
+def _usd(v):
+    return f"${v:,.2f}"
+
+
+def photos_needed(r, g):
+    """Specific photos to ask the seller for."""
+    if g.get("photos_needed"):
+        return list(g["photos_needed"])
+    st = (r.get("precheck") or {}).get("status")
+    if g.get("needs_photos"):
+        return ["Sharp front and back out of the sleeve", "Close-ups of all 4 back corners"]
+    if st == "needs_photos":
+        return ["Back photo out of the sleeve", "Close-ups of all 4 back corners"]
+    return []
+
+
+def seller_asks(x, r, g):
+    """Checklist of what to ask this seller for, and a ready-to-send offer message."""
+    items, photos = [], photos_needed(r, g)
+    for ph in photos:
+        items.append("Photo: " + ph)
+    total, o90, ship = x.get("total"), x.get("offer_90"), r.get("ship") or 0
+    over = bool(o90 and total and total > o90 + 0.5)
+    ask = f"${int(o90):,}" if o90 else ""
+    if over:
+        items.append(f"Price: ask {ask} shipped (now {_usd(total)}, {_usd(total - o90)} over 90%)")
+    elif o90 and total:
+        items.append("Price: already at or under 90% all-in")
+    else:
+        items.append("Price: no market price on file, check sold listings")
+    if ship > 0:
+        items.append(f"Shipping {_usd(ship)}: ask for free shipping or count it in your offer")
+    if not x.get("best_offer"):
+        items.append("No Best Offer button: send the offer as a message")
+    name = x["card"].split(" - ")[0] if x.get("card") else "card"
+    ph_txt = ""
+    if photos:
+        ph_txt = " ".join(p[0].lower() + p[1:] for p in photos[:1]) if len(photos) == 1 else ", ".join(p[0].lower() + p[1:] for p in photos[:-1]) + " and " + photos[-1][0].lower() + photos[-1][1:]
+    if over and photos:
+        msg = f"Hi! I'm interested in your {x['card']}. Would you take {ask} shipped? If you can also send these photos: {ph_txt}, I'm ready to buy right away. Thanks!"
+    elif over:
+        msg = f"Hi! I'm interested in your {x['card']}. Would you take {ask} shipped? If so I'm ready to buy right away. Thanks!"
+    elif photos:
+        msg = f"Hi! I'm interested in your {x['card']}. Could you send these photos: {ph_txt}? If it looks good I'll buy it right away. Thanks!"
+    else:
+        msg = ""
+    return " | ".join(items), msg
+
+
 def ranked(listings, cards, pts):
     by_key = {c["key"]: c for c in cards}
     out = []
@@ -104,6 +153,8 @@ def ranked(listings, cards, pts):
             offer_90=round(0.9 * card["raw"], 2) if card.get("raw") else None,
             photo=PHOTO_WORDS.get((r.get("precheck") or {}).get("status"), ""),
         ))
+        x = out[-1]
+        x["ask"], x["msg"] = seller_asks(x, r, g)
     out.sort(key=lambda x: (-x["score"], x["total"] or 0))
     for i, x in enumerate(out, 1):
         x["rank"] = i
@@ -209,7 +260,7 @@ def write_md(rows, now):
 
 
 LISTING_COLS = ["rank", "score", "card", "set", "rarity", "total", "pct_market", "offer_90", "best_offer", "listed",
-                "days", "photo", "psa10", "psa10_x", "c9", "c10", "flag", "notes", "seller", "fb", "first_seen", "url"]
+                "days", "photo", "psa10", "psa10_x", "c9", "c10", "flag", "notes", "ask", "msg", "seller", "fb", "first_seen", "url"]
 CARD_COLS = ["card", "set", "rarity", "number", "classic", "movie", "raw", "psa9", "psa10", "listings"]
 PARTS = 5          # the dashboard reads small files (one page each)
 PER_PART = 360    # 5 x 360 = every listing that passes the rules (the Excel file has all of them too)
