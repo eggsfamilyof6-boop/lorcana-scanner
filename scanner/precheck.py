@@ -43,6 +43,7 @@ SUMMARY = ROOT / "reports" / "precheck_summary.json"
 VERSION = 6                 # bump to re-check everything after changing the rules
 MAX_GRADE_PER_DAY = 30      # Claude photo grades per morning (pass only)
 PHOTOS_PER_LISTING = 6      # photos checked per listing (from its full photo set)
+MAX_AGE_DAYS = 182          # listings older than ~6 months are treated as dead (Steven, Dec 10)
 MAX_ITEM_CALLS = 3500       # eBay item lookups per run to get full photo sets (eBay allows 5,000 calls a day)
 MIN_SIDE = 600              # px: smaller photos can't show wear
 BLUR_MIN = 40.0             # variance of the Laplacian on the straightened card; lower = blurry
@@ -393,7 +394,7 @@ NON_ENGLISH = re.compile(r"\b(german|deutsch|french|fran[cç]ais|japanese|japan|
 
 def exclusions(r):
     """Steven's hard rules: English, Near Mint, ungraded, at least 2 photos, not an auction, seller feedback 98%+,
-    ships from the US. No price limit (his choice). Excluded listings are kept in the
+    ships from the US, listed within the last 6 months. No price limit (his choice). Excluded listings are kept in the
     data with the reasons, never deleted, but don't get photo-checked, graded or ranked."""
     out = []
     if (r.get("condition") or "") != "Ungraded" or (r.get("graded_field") or "").lower() == "yes":
@@ -418,6 +419,14 @@ def exclusions(r):
         out.append(f"seller feedback under 98% ({r['fb_pct']}%)")
     if r.get("ship_from") and r["ship_from"] != "US":
         out.append(f"ships from outside the US ({r['ship_from']})")
+    listed = r.get("listed")
+    if listed:
+        try:
+            age = (datetime.now(timezone.utc) - datetime.fromisoformat(listed.replace("Z", "+00:00"))).days
+            if age > MAX_AGE_DAYS:
+                out.append(f"listed over 6 months ago ({listed[:10]})")
+        except ValueError:
+            pass
     return out
 
 

@@ -11,6 +11,9 @@
   "created": "2023-09-28T20:08:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2023-09-28)"
+  ],
   "fb_pct": 99.6,
   "fb_score": 1369,
   "first_seen": "2026-12-09",
@@ -106,7 +109,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-01-22)"
   ],
   "fb_pct": 100.0,
   "fb_score": 606,
@@ -167,6 +171,9 @@
   "created": "2024-08-10T03:29:46.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-08-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 795,
   "first_seen": "2026-12-09",
@@ -266,7 +273,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-01-10)"
   ],
   "fb_pct": 100.0,
   "fb_score": 926,
@@ -329,7 +337,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-01-10)"
   ],
   "fb_pct": 100.0,
   "fb_score": 926,
@@ -398,6 +407,9 @@
   "created": "2026-04-22T13:55:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-04-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1138,
   "first_seen": "2026-12-09",
@@ -9215,7 +9227,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2023-11-19)"
   ],
   "fb_pct": 100.0,
   "fb_score": 145,
@@ -9279,7 +9292,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2023-11-22)"
   ],
   "fb_pct": 100.0,
   "fb_score": 14954,
@@ -9383,7 +9397,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2023-11-22)"
   ],
   "fb_pct": 100.0,
   "fb_score": 14954,
@@ -9488,7 +9503,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2023-12-31)"
   ],
   "fb_pct": 100.0,
   "fb_score": 8117,
@@ -9581,6 +9597,9 @@
   "created": "2024-03-13T03:13:44.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-03-13)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 24037,
   "first_seen": "2026-12-09",
@@ -9673,7 +9692,8 @@
   "ends": null,
   "excluded": [
    "only 1 photo",
-   "seller feedback under 98% (95.5%)"
+   "seller feedback under 98% (95.5%)",
+   "listed over 6 months ago (2024-08-09)"
   ],
   "fb_pct": 95.5,
   "fb_score": 398,
@@ -9735,7 +9755,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-08-13)"
   ],
   "fb_pct": 99.5,
   "fb_score": 589,
@@ -9798,7 +9819,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-04-08)"
   ],
   "fb_pct": 100.0,
   "fb_score": 1430,
@@ -9864,7 +9886,8 @@
   "excluded": [
    "not ungraded (New)",
    "card condition not stated",
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-05-14)"
   ],
   "fb_pct": 100.0,
   "fb_score": 193,
@@ -9929,7 +9952,8 @@
   "excluded": [
    "not ungraded (Unspecified)",
    "card condition not stated",
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-07-22)"
   ],
   "fb_pct": 100.0,
   "fb_score": 512,
@@ -9992,7 +10016,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-11-01)"
   ],
   "fb_pct": 100.0,
   "fb_score": 833,
@@ -10062,7 +10087,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "not Near Mint (Lightly played (Excellent))"
+   "not Near Mint (Lightly played (Excellent))",
+   "listed over 6 months ago (2026-02-20)"
   ],
   "fb_pct": 100.0,
   "fb_score": 426,
@@ -10191,7 +10217,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "seller feedback under 98% (97.0%)"
+   "seller feedback under 98% (97.0%)",
+   "listed over 6 months ago (2026-04-20)"
   ],
   "fb_pct": 97.0,
   "fb_score": 110,
@@ -10280,7 +10307,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "not Near Mint (Lightly played (Excellent))"
+   "not Near Mint (Lightly played (Excellent))",
+   "listed over 6 months ago (2026-05-24)"
   ],
   "fb_pct": 100.0,
   "fb_score": 3229,
@@ -22593,7 +22621,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2023-12-19)"
   ],
   "fb_pct": 100.0,
   "fb_score": 5646,
@@ -22663,6 +22692,9 @@
   "created": "2024-05-19T21:41:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-05-19)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 240,
   "first_seen": "2026-12-09",
@@ -22781,7 +22813,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-09-16)"
   ],
   "fb_pct": 99.7,
   "fb_score": 113508,
@@ -22840,6 +22873,9 @@
   "created": "2024-10-08T14:21:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-10-08)"
+  ],
   "fb_pct": 99.9,
   "fb_score": 5580,
   "first_seen": "2026-12-09",
@@ -22932,7 +22968,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-02-16)"
   ],
   "fb_pct": 100.0,
   "fb_score": 1722,
@@ -23025,6 +23062,9 @@
   "created": "2026-05-09T00:49:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-09)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 63,
   "first_seen": "2026-12-09",
@@ -32215,7 +32255,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-03-02)"
   ],
   "fb_pct": 100.0,
   "fb_score": 70,
@@ -32277,6 +32318,9 @@
   "created": "2024-03-02T18:21:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-03-02)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 70,
   "first_seen": "2026-12-09",
@@ -32368,6 +32412,9 @@
   "created": "2024-03-30T00:00:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-02-05)"
+  ],
   "fb_pct": 98.8,
   "fb_score": 818,
   "first_seen": "2026-12-09",
@@ -32463,6 +32510,9 @@
   "created": "2024-04-21T01:50:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-04-21)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 70,
   "first_seen": "2026-12-09",
@@ -32560,6 +32610,9 @@
   "created": "2024-04-21T16:36:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-04-21)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 70,
   "first_seen": "2026-12-09",
@@ -32679,7 +32732,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-02-20)"
   ],
   "fb_pct": 99.7,
   "fb_score": 113508,
@@ -32740,6 +32794,9 @@
   "created": "2025-12-27T05:39:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-12-27)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 84,
   "first_seen": "2026-12-09",
@@ -32860,7 +32917,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-04-23)"
   ],
   "fb_pct": 99.7,
   "fb_score": 95804,
@@ -40387,7 +40445,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "seller feedback under 98% (97.9%)"
+   "seller feedback under 98% (97.9%)",
+   "listed over 6 months ago (2024-02-28)"
   ],
   "fb_pct": 97.9,
   "fb_score": 276,
@@ -40477,6 +40536,9 @@
   "created": "2024-03-17T02:51:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-03-17)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 5428,
   "first_seen": "2026-12-09",
@@ -40577,7 +40639,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "seller feedback under 98% (97.9%)"
+   "seller feedback under 98% (97.9%)",
+   "listed over 6 months ago (2024-05-23)"
   ],
   "fb_pct": 97.9,
   "fb_score": 276,
@@ -40679,6 +40742,9 @@
   "created": "2024-06-10T22:04:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-06-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 229,
   "first_seen": "2026-12-09",
@@ -40812,7 +40878,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-09-05)"
   ],
   "fb_pct": 99.4,
   "fb_score": 7249,
@@ -40906,6 +40973,9 @@
   "created": "2024-12-17T03:24:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-12-17)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 78,
   "first_seen": "2026-12-09",
@@ -41003,7 +41073,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2025-04-22)"
   ],
   "fb_pct": 100.0,
   "fb_score": 113,
@@ -47364,7 +47435,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2023-12-21)"
   ],
   "fb_pct": 100.0,
   "fb_score": 96,
@@ -47444,7 +47516,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-04-21)"
   ],
   "fb_pct": 100.0,
   "fb_score": 227,
@@ -47508,7 +47581,8 @@
   "ends": null,
   "excluded": [
    "not ungraded (Used)",
-   "card condition not stated"
+   "card condition not stated",
+   "listed over 6 months ago (2024-06-18)"
   ],
   "fb_pct": 99.8,
   "fb_score": 7803,
@@ -47579,6 +47653,9 @@
   "created": "2024-08-09T01:16:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-08-09)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 49,
   "first_seen": "2026-12-09",
@@ -47687,6 +47764,9 @@
   "created": "2024-08-10T17:41:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-08-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 488,
   "first_seen": "2026-12-09",
@@ -47790,6 +47870,9 @@
   "created": "2025-04-24T02:29:22.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-04-24)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 672,
   "first_seen": "2026-12-09",
@@ -47886,6 +47969,9 @@
   "created": "2025-05-13T17:34:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-05-13)"
+  ],
   "fb_pct": 99.6,
   "fb_score": 760,
   "first_seen": "2026-12-09",
@@ -47988,6 +48074,9 @@
   "created": "2025-06-27T12:24:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-06-27)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 243,
   "first_seen": "2026-12-09",
@@ -48093,7 +48182,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-05-21)"
   ],
   "fb_pct": 99.4,
   "fb_score": 135924,
@@ -48153,7 +48243,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "seller feedback under 98% (96.7%)"
+   "seller feedback under 98% (96.7%)",
+   "listed over 6 months ago (2025-11-28)"
   ],
   "fb_pct": 96.7,
   "fb_score": 378,
@@ -48221,6 +48312,9 @@
   "created": "2026-04-28T22:29:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-04-28)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 243,
   "first_seen": "2026-12-09",
@@ -48318,6 +48412,9 @@
   "created": "2026-05-25T13:39:46.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-25)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 290,
   "first_seen": "2026-12-09",
@@ -49539,6 +49636,9 @@
   "created": "2026-06-26T13:49:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-01-17)"
+  ],
   "fb_pct": 99.3,
   "fb_score": 243,
   "first_seen": "2026-12-09",
@@ -49857,7 +49957,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Tinker Bell - Giant Fairy #188 (9))"
+   "wrong card (photos show Tinker Bell - Giant Fairy #188 (9))",
+   "listed over 6 months ago (2026-06-07)"
   ],
   "fb_pct": 99.3,
   "fb_score": 472,
@@ -68181,6 +68282,9 @@
   "created": "2023-11-23T15:58:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2023-11-18)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 159,
   "first_seen": "2026-12-09",
@@ -68276,7 +68380,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-01-20)"
   ],
   "fb_pct": 100.0,
   "fb_score": 862,
@@ -68371,6 +68476,9 @@
   "created": "2024-04-30T22:20:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-04-30)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 813,
   "first_seen": "2026-12-09",
@@ -68490,6 +68598,9 @@
   "created": "2024-07-20T19:10:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-07-20)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1129,
   "first_seen": "2026-12-09",
@@ -68610,7 +68721,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "not Near Mint (Lightly played (Excellent))"
+   "not Near Mint (Lightly played (Excellent))",
+   "listed over 6 months ago (2025-03-04)"
   ],
   "fb_pct": 100.0,
   "fb_score": 872,
@@ -68683,7 +68795,8 @@
   "ends": null,
   "excluded": [
    "not ungraded (New)",
-   "card condition not stated"
+   "card condition not stated",
+   "listed over 6 months ago (2025-04-01)"
   ],
   "fb_pct": 98.9,
   "fb_score": 3009,
@@ -68760,6 +68873,9 @@
   "created": "2025-08-04T20:57:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-08-04)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 272,
   "first_seen": "2026-12-09",
@@ -68843,6 +68959,9 @@
   "created": "2025-08-30T01:13:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-08-30)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 70361,
   "first_seen": "2026-12-09",
@@ -68940,7 +69059,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-03-26)"
   ],
   "fb_pct": 100.0,
   "fb_score": 267,
@@ -75144,7 +75264,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2023-12-31)"
   ],
   "fb_pct": 100.0,
   "fb_score": 58,
@@ -75237,7 +75358,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-06-11)"
   ],
   "fb_pct": 100.0,
   "fb_score": 970,
@@ -75302,7 +75424,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-09-27)"
   ],
   "fb_pct": 100.0,
   "fb_score": 1859,
@@ -75422,6 +75545,9 @@
   "created": "2026-06-05T18:42:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-06-05)"
+  ],
   "fb_pct": 99.9,
   "fb_score": 485496,
   "first_seen": "2026-12-09",
@@ -75516,6 +75642,9 @@
   "created": "2026-06-05T20:20:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-06-05)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 766,
   "first_seen": "2026-12-09",
@@ -81563,6 +81692,9 @@
   "created": "2024-06-19T17:29:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-06-19)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 5731,
   "first_seen": "2026-12-09",
@@ -81660,6 +81792,9 @@
   "created": "2024-07-07T16:15:25.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-07-07)"
+  ],
   "fb_pct": 99.2,
   "fb_score": 17292,
   "first_seen": "2026-12-09",
@@ -81787,7 +81922,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "not Near Mint (Lightly played (Excellent))"
+   "not Near Mint (Lightly played (Excellent))",
+   "listed over 6 months ago (2024-07-07)"
   ],
   "fb_pct": 99.2,
   "fb_score": 17292,
@@ -81909,7 +82045,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-11-18)"
   ],
   "fb_pct": 100.0,
   "fb_score": 104,
@@ -81970,6 +82107,9 @@
   "created": "2024-12-12T18:55:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-12-12)"
+  ],
   "fb_pct": 99.2,
   "fb_score": 17292,
   "first_seen": "2026-12-09",
@@ -82063,6 +82203,9 @@
   "created": "2025-05-05T21:05:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-05-05)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 143,
   "first_seen": "2026-12-09",
@@ -82141,6 +82284,9 @@
   "created": "2025-05-13T16:21:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-05-13)"
+  ],
   "fb_pct": 99.9,
   "fb_score": 47406,
   "first_seen": "2026-12-09",
@@ -82236,7 +82382,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2025-07-30)"
   ],
   "fb_pct": 100.0,
   "fb_score": 19,
@@ -82328,6 +82475,9 @@
   "created": "2026-04-18T10:52:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-04-18)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 9,
   "first_seen": "2026-12-09",
@@ -82424,6 +82574,9 @@
   "created": "2026-05-09T02:45:30.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-09)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 536,
   "first_seen": "2026-12-09",
@@ -96349,6 +96502,9 @@
   "created": "2023-10-31T01:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2023-10-31)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 245,
   "first_seen": "2026-12-09",
@@ -96457,7 +96613,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-01-27)"
   ],
   "fb_pct": 100.0,
   "fb_score": 539,
@@ -96554,6 +96711,9 @@
   "created": "2025-05-25T19:30:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-04-30)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1688,
   "first_seen": "2026-12-09",
@@ -96662,7 +96822,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "not English (Japanese)"
+   "not English (Japanese)",
+   "listed over 6 months ago (2025-08-20)"
   ],
   "fb_pct": 100.0,
   "fb_score": 1592,
@@ -97113,7 +97274,8 @@
   "ends": null,
   "excluded": [
    "not Near Mint (Lightly played (Excellent))",
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-03-20)"
   ],
   "fb_pct": 99.4,
   "fb_score": 135883,
@@ -106494,7 +106656,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2023-08-04)"
   ],
   "fb_pct": 100.0,
   "fb_score": 77,
@@ -106565,6 +106728,9 @@
   "created": "2024-05-20T22:05:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-05-20)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 227,
   "first_seen": "2026-12-09",
@@ -106699,6 +106865,9 @@
   "created": "2025-06-03T01:57:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-06-03)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 36,
   "first_seen": "2026-12-09",
@@ -106802,6 +106971,9 @@
   "created": "2026-05-17T03:15:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-17)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 989,
   "first_seen": "2026-12-09",
@@ -124959,6 +125131,9 @@
   "created": "2024-03-04T22:11:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-03-04)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 742,
   "first_seen": "2026-12-09",
@@ -125035,6 +125210,9 @@
   "created": "2024-06-04T19:22:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-06-04)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 74,
   "first_seen": "2026-12-09",
@@ -125143,6 +125321,9 @@
   "created": "2024-06-16T05:16:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-06-16)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 867,
   "first_seen": "2026-12-09",
@@ -125221,6 +125402,9 @@
   "created": "2024-11-10T13:20:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-11-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 12,
   "first_seen": "2026-12-09",
@@ -125321,7 +125505,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-08-19)"
   ],
   "fb_pct": 99.9,
   "fb_score": 4288,
@@ -125455,7 +125640,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "seller feedback under 98% (96.4%)"
+   "seller feedback under 98% (96.4%)",
+   "listed over 6 months ago (2025-07-26)"
   ],
   "fb_pct": 96.4,
   "fb_score": 101,
@@ -125544,7 +125730,8 @@
   "ends": null,
   "excluded": [
    "not ungraded (New)",
-   "card condition not stated"
+   "card condition not stated",
+   "listed over 6 months ago (2025-08-23)"
   ],
   "fb_pct": 100.0,
   "fb_score": 363,
@@ -125616,7 +125803,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "seller feedback under 98% (96.4%)"
+   "seller feedback under 98% (96.4%)",
+   "listed over 6 months ago (2025-08-28)"
   ],
   "fb_pct": 96.4,
   "fb_score": 101,
@@ -125706,7 +125894,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "seller feedback under 98% (97.9%)"
+   "seller feedback under 98% (97.9%)",
+   "listed over 6 months ago (2026-01-25)"
   ],
   "fb_pct": 97.9,
   "fb_score": 182,
@@ -125799,7 +125988,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "seller feedback under 98% (97.9%)"
+   "seller feedback under 98% (97.9%)",
+   "listed over 6 months ago (2026-04-16)"
   ],
   "fb_pct": 97.9,
   "fb_score": 182,
@@ -125888,6 +126078,9 @@
   "created": "2026-05-09T00:46:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-09)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -125970,6 +126163,9 @@
   "created": "2026-05-09T22:39:50.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-09)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 7,
   "first_seen": "2026-12-09",
@@ -126065,6 +126261,9 @@
   "created": "2026-05-27T05:45:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-27)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 97,
   "first_seen": "2026-12-09",
@@ -136408,6 +136607,9 @@
   "created": "2024-02-23T05:02:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-02-23)"
+  ],
   "fb_pct": 98.0,
   "fb_score": 1597,
   "first_seen": "2026-12-09",
@@ -136483,6 +136685,9 @@
   "created": "2024-02-23T07:30:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-02-23)"
+  ],
   "fb_pct": 98.0,
   "fb_score": 1597,
   "first_seen": "2026-12-09",
@@ -136579,7 +136784,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-07-09)"
   ],
   "fb_pct": 100.0,
   "fb_score": 54,
@@ -136641,6 +136847,9 @@
   "created": "2025-11-09T14:06:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-11-09)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 4982,
   "first_seen": "2026-12-09",
@@ -136737,6 +136946,9 @@
   "created": "2026-01-23T17:06:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-01-23)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 26,
   "first_seen": "2026-12-09",
@@ -136834,6 +137046,9 @@
   "created": "2026-05-08T08:26:05.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-08)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1332,
   "first_seen": "2026-12-09",
@@ -136930,7 +137145,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-05-24)"
   ],
   "fb_pct": 100.0,
   "fb_score": 386,
@@ -145708,6 +145924,9 @@
   "created": "2023-12-04T20:07:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2023-12-04)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 5387,
   "first_seen": "2026-12-09",
@@ -145782,6 +146001,9 @@
   "created": "2023-12-04T20:15:58.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2023-12-04)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 5387,
   "first_seen": "2026-12-09",
@@ -145856,7 +146078,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-08-07)"
   ],
   "fb_pct": 100.0,
   "fb_score": 1067,
@@ -145918,6 +146141,9 @@
   "created": "2024-09-22T17:57:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-09-22)"
+  ],
   "fb_pct": 99.9,
   "fb_score": 11091,
   "first_seen": "2026-12-09",
@@ -146001,7 +146227,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2026-03-10)"
   ],
   "fb_pct": 100.0,
   "fb_score": 132,
@@ -146101,6 +146328,9 @@
   "created": "2026-05-07T12:11:56.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-07)"
+  ],
   "fb_pct": 99.8,
   "fb_score": 4982,
   "first_seen": "2026-12-09",
@@ -146193,6 +146423,9 @@
   "created": "2026-05-10T01:26:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 602,
   "first_seen": "2026-12-09",
@@ -156725,6 +156958,9 @@
   "created": "2023-11-19T23:25:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2023-11-19)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 177,
   "first_seen": "2026-12-09",
@@ -156815,6 +157051,9 @@
   "created": "2023-11-22T04:05:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2023-11-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 8932,
   "first_seen": "2026-12-09",
@@ -156931,7 +157170,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2023-12-15)"
   ],
   "fb_pct": 100.0,
   "fb_score": 111,
@@ -156997,6 +157237,9 @@
   "created": "2024-03-12T00:33:24.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-03-12)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3529,
   "first_seen": "2026-12-09",
@@ -159151,7 +159394,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-01-12)"
   ],
   "fb_pct": 100.0,
   "fb_score": 504,
@@ -159247,7 +159491,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-02-06)"
   ],
   "fb_pct": 100.0,
   "fb_score": 6778,
@@ -159309,7 +159554,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-03-02)"
   ],
   "fb_pct": 100.0,
   "fb_score": 614,
@@ -159374,6 +159620,9 @@
   "created": "2024-05-18T19:54:10.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-05-18)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 286,
   "first_seen": "2026-12-09",
@@ -159495,6 +159744,9 @@
   "created": "2024-07-09T23:15:07.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-07-09)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1515,
   "first_seen": "2026-12-09",
@@ -159600,6 +159852,9 @@
   "created": "2024-11-15T02:15:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-11-15)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1049,
   "first_seen": "2026-12-09",
@@ -159740,6 +159995,9 @@
   "created": "2025-11-11T05:29:40.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-11-11)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1049,
   "first_seen": "2026-12-09",
@@ -159892,6 +160150,9 @@
   "created": "2025-11-15T17:03:13.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-11-15)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1049,
   "first_seen": "2026-12-09",
@@ -160013,6 +160274,9 @@
   "created": "2026-02-11T03:33:49.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-02-11)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 7369,
   "first_seen": "2026-12-09",
@@ -160104,6 +160368,9 @@
   "created": "2026-05-24T17:30:45.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-24)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 25,
   "first_seen": "2026-12-09",
@@ -172990,6 +173257,9 @@
   "created": "2024-05-26T16:47:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-05-25)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 507,
   "first_seen": "2026-12-09",
@@ -173086,7 +173356,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "not Near Mint (Moderately played (Very good))"
+   "not Near Mint (Moderately played (Very good))",
+   "listed over 6 months ago (2025-04-22)"
   ],
   "fb_pct": 100.0,
   "fb_score": 2611,
@@ -173189,7 +173460,8 @@
   "ends": null,
   "excluded": [
    "not ungraded (New)",
-   "card condition not stated"
+   "card condition not stated",
+   "listed over 6 months ago (2026-01-14)"
   ],
   "fb_pct": 100.0,
   "fb_score": 13,
@@ -173303,6 +173575,9 @@
   "created": "2026-05-12T23:33:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-12)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 153,
   "first_seen": "2026-12-09",
@@ -173385,7 +173660,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-05-18)"
   ],
   "fb_pct": 99.9,
   "fb_score": 28719,
@@ -174301,7 +174577,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "not Near Mint (Excellent)"
+   "not Near Mint (Excellent)",
+   "listed over 6 months ago (2026-06-09)"
   ],
   "fb_pct": 100.0,
   "fb_score": 180,
@@ -174650,6 +174927,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -174745,6 +175025,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -174839,6 +175122,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -174935,6 +175221,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -178016,6 +178305,9 @@
   "created": "2023-12-02T11:03:15.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2023-12-02)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 286,
   "first_seen": "2026-12-09",
@@ -178093,6 +178385,9 @@
   "created": "2024-05-17T20:45:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-05-17)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 286,
   "first_seen": "2026-12-09",
@@ -178227,6 +178522,9 @@
   "created": "2024-06-04T18:43:59.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-06-04)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 457,
   "first_seen": "2026-12-09",
@@ -178336,6 +178634,9 @@
   "created": "2024-06-08T18:02:02.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-06-08)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 3493,
   "first_seen": "2026-12-09",
@@ -178510,6 +178811,9 @@
   "created": "2024-08-06T02:47:29.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-08-06)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1127,
   "first_seen": "2026-12-09",
@@ -178609,7 +178913,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Mickey Mouse - Playful Sorcerer #225 (4))"
+   "wrong card (photos show Mickey Mouse - Playful Sorcerer #225 (4))",
+   "listed over 6 months ago (2024-08-11)"
   ],
   "fb_pct": 100.0,
   "fb_score": 23,
@@ -178727,6 +179032,9 @@
   "created": "2024-08-11T20:07:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-08-11)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 23,
   "first_seen": "2026-12-09",
@@ -178818,6 +179126,9 @@
   "created": "2025-12-09T04:31:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-12-09)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15776,
   "first_seen": "2026-12-09",
@@ -178918,6 +179229,9 @@
   "created": "2026-01-28T18:50:17.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-01-28)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 492,
   "first_seen": "2026-12-09",
@@ -179087,6 +179401,9 @@
   "created": "2026-06-08T13:15:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-06-08)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 612,
   "first_seen": "2026-12-09",
@@ -179496,6 +179813,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -179591,6 +179911,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -179685,6 +180008,9 @@
   "created": "2026-06-29T03:56:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1104,
   "first_seen": "2026-12-09",
@@ -185311,7 +185637,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-04-27)"
   ],
   "fb_pct": 99.9,
   "fb_score": 66821,
@@ -188952,6 +189279,9 @@
   "created": "2024-07-10T22:06:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-07-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 13,
   "first_seen": "2026-12-09",
@@ -189051,7 +189381,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-09-24)"
   ],
   "fb_pct": 100.0,
   "fb_score": 147,
@@ -189156,6 +189487,9 @@
   "created": "2025-02-07T02:06:41.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-02-07)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 15,
   "first_seen": "2026-12-09",
@@ -189240,6 +189574,9 @@
   "created": "2025-05-11T06:34:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-03-21)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 81,
   "first_seen": "2026-12-09",
@@ -189336,7 +189673,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-12-02)"
   ],
   "fb_pct": 99.6,
   "fb_score": 76499,
@@ -189395,7 +189733,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-01-18)"
   ],
   "fb_pct": 99.8,
   "fb_score": 4596,
@@ -189454,7 +189793,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-01-18)"
   ],
   "fb_pct": 99.8,
   "fb_score": 4596,
@@ -189513,7 +189853,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-01-18)"
   ],
   "fb_pct": 99.8,
   "fb_score": 4596,
@@ -189575,7 +189916,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-01-18)"
   ],
   "fb_pct": 99.8,
   "fb_score": 4596,
@@ -189635,7 +189977,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2026-03-04)"
   ],
   "fb_pct": 99.8,
   "fb_score": 18484,
@@ -189734,6 +190077,9 @@
   "created": "2026-04-26T23:59:43.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-04-26)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 41,
   "first_seen": "2026-12-09",
@@ -189892,6 +190238,9 @@
   "created": "2026-06-03T22:03:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-06-03)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 36,
   "first_seen": "2026-12-09",
@@ -197548,6 +197897,9 @@
   "created": "2024-06-15T13:41:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-06-15)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 415,
   "first_seen": "2026-12-09",
@@ -197672,6 +198024,9 @@
   "created": "2024-08-04T15:08:19.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-08-04)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1962,
   "first_seen": "2026-12-09",
@@ -197767,6 +198122,9 @@
   "created": "2024-08-04T16:31:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-08-04)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1962,
   "first_seen": "2026-12-09",
@@ -197869,6 +198227,9 @@
   "created": "2024-12-14T00:09:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-12-14)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1962,
   "first_seen": "2026-12-09",
@@ -197995,6 +198356,9 @@
   "created": "2024-12-14T00:18:23.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-12-14)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 1962,
   "first_seen": "2026-12-09",
@@ -206738,7 +207102,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2023-12-02)"
   ],
   "fb_pct": 100.0,
   "fb_score": 134,
@@ -206855,6 +207220,9 @@
   "created": "2024-11-04T18:16:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-11-04)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 61,
   "first_seen": "2026-12-09",
@@ -206965,6 +207333,9 @@
   "created": "2025-06-02T06:52:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-06-02)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 35,
   "first_seen": "2026-12-09",
@@ -207071,7 +207442,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2025-10-28)"
   ],
   "fb_pct": 99.8,
   "fb_score": 634,
@@ -207168,7 +207540,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-05-07)"
   ],
   "fb_pct": 99.8,
   "fb_score": 289997,
@@ -207235,6 +207608,9 @@
   "created": "2026-06-06T15:04:57.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-06-06)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 11,
   "first_seen": "2026-12-09",
@@ -221446,7 +221822,8 @@
   "ends": null,
   "excluded": [
    "not Near Mint (Excellent)",
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2023-11-21)"
   ],
   "fb_pct": 99.9,
   "fb_score": 9483,
@@ -221506,7 +221883,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "seller feedback under 98% (97.7%)"
+   "seller feedback under 98% (97.7%)",
+   "listed over 6 months ago (2025-08-07)"
   ],
   "fb_pct": 97.7,
   "fb_score": 95,
@@ -221595,6 +221973,9 @@
   "created": "2026-05-10T17:26:26.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 91,
   "first_seen": "2026-12-09",
@@ -225574,7 +225955,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2023-12-25)"
   ],
   "fb_pct": 99.8,
   "fb_score": 6692,
@@ -225691,7 +226073,8 @@
   "ends": null,
   "excluded": [
    "not ungraded (New)",
-   "card condition not stated"
+   "card condition not stated",
+   "listed over 6 months ago (2025-12-08)"
   ],
   "fb_pct": 100.0,
   "fb_score": 71,
@@ -225761,7 +226144,8 @@
   "ends": null,
   "excluded": [
    "not ungraded (New)",
-   "card condition not stated"
+   "card condition not stated",
+   "listed over 6 months ago (2025-12-08)"
   ],
   "fb_pct": 100.0,
   "fb_score": 71,
@@ -225832,6 +226216,9 @@
   "created": "2025-12-23T15:04:16.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-12-23)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 622,
   "first_seen": "2026-12-09",
@@ -237318,7 +237705,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2023-12-01)"
   ],
   "fb_pct": 99.9,
   "fb_score": 2188,
@@ -237399,7 +237787,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-02-12)"
   ],
   "fb_pct": 100.0,
   "fb_score": 223,
@@ -237495,6 +237884,9 @@
   "created": "2024-08-13T02:18:09.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-08-13)"
+  ],
   "fb_pct": 99.5,
   "fb_score": 57940,
   "first_seen": "2026-12-09",
@@ -237573,7 +237965,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-08-28)"
   ],
   "fb_pct": 100.0,
   "fb_score": 217,
@@ -237644,6 +238037,9 @@
   "created": "2025-08-06T01:44:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-08-06)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 108,
   "first_seen": "2026-12-09",
@@ -237768,7 +238164,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-12-12)"
   ],
   "fb_pct": 99.6,
   "fb_score": 76499,
@@ -237827,7 +238224,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-12-12)"
   ],
   "fb_pct": 99.6,
   "fb_score": 76499,
@@ -237886,7 +238284,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-12-12)"
   ],
   "fb_pct": 99.6,
   "fb_score": 76499,
@@ -237945,7 +238344,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-01-13)"
   ],
   "fb_pct": 99.6,
   "fb_score": 76499,
@@ -238004,6 +238404,9 @@
   "created": "2026-02-15T21:22:42.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-02-15)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 102,
   "first_seen": "2026-12-09",
@@ -238096,7 +238499,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-02-24)"
   ],
   "fb_pct": 100.0,
   "fb_score": 211,
@@ -238158,7 +238562,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-05-07)"
   ],
   "fb_pct": 99.8,
   "fb_score": 289997,
@@ -238549,7 +238954,8 @@
   "ends": null,
   "excluded": [
    "not Near Mint (Excellent)",
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-01-08)"
   ],
   "fb_pct": 99.7,
   "fb_score": 26988,
@@ -238609,7 +239015,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "not Near Mint (Excellent)"
+   "not Near Mint (Excellent)",
+   "listed over 6 months ago (2025-12-05)"
   ],
   "fb_pct": 99.7,
   "fb_score": 26988,
@@ -248022,7 +248429,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-01-08)"
   ],
   "fb_pct": 99.7,
   "fb_score": 1748,
@@ -248118,7 +248526,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2024-02-10)"
   ],
   "fb_pct": 100.0,
   "fb_score": 70,
@@ -248212,7 +248621,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))"
+   "wrong card (photos show Cinderella - Ballroom Sensation #3 (2))",
+   "listed over 6 months ago (2025-03-09)"
   ],
   "fb_pct": 100.0,
   "fb_score": 2693,
@@ -248310,7 +248720,8 @@
   "excluded": [
    "not ungraded (New)",
    "card condition not stated",
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2025-05-31)"
   ],
   "fb_pct": 100.0,
   "fb_score": 57,
@@ -248373,7 +248784,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2024-08-08)"
   ],
   "fb_pct": 100.0,
   "fb_score": 213,
@@ -248441,6 +248853,9 @@
   "created": "2024-11-28T04:41:31.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-11-28)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 116,
   "first_seen": "2026-12-09",
@@ -248575,6 +248990,9 @@
   "created": "2025-01-02T13:47:03.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-01-02)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 32,
   "first_seen": "2026-12-09",
@@ -248681,6 +249099,9 @@
   "created": "2025-01-10T22:20:33.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-01-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 275,
   "first_seen": "2026-12-09",
@@ -248775,7 +249196,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "not Near Mint (Lightly played (Excellent))"
+   "not Near Mint (Lightly played (Excellent))",
+   "listed over 6 months ago (2025-07-02)"
   ],
   "fb_pct": 99.9,
   "fb_score": 18905,
@@ -248898,6 +249320,9 @@
   "created": "2025-08-22T02:31:39.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-08-22)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 153,
   "first_seen": "2026-12-09",
@@ -249009,6 +249434,9 @@
   "created": "2025-08-30T09:25:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-08-30)"
+  ],
   "fb_pct": 99.6,
   "fb_score": 3604,
   "first_seen": "2026-12-09",
@@ -249103,7 +249531,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-02-24)"
   ],
   "fb_pct": 100.0,
   "fb_score": 65,
@@ -249167,6 +249596,9 @@
   "created": "2026-03-17T11:49:28.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-03-17)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 97,
   "first_seen": "2026-12-09",
@@ -249940,6 +250372,9 @@
   "created": "2026-06-23T13:18:06.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-01-12)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 26,
   "first_seen": "2026-12-09",
@@ -250074,6 +250509,9 @@
   "created": "2026-06-23T13:24:37.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-01-12)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 26,
   "first_seen": "2026-12-09",
@@ -250208,6 +250646,9 @@
   "created": "2026-06-23T13:33:53.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-01-12)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 26,
   "first_seen": "2026-12-09",
@@ -254038,6 +254479,9 @@
   "created": "2024-08-20T01:39:08.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-08-20)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 25,
   "first_seen": "2026-12-09",
@@ -254135,6 +254579,9 @@
   "created": "2024-12-27T02:25:14.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2024-12-27)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 12,
   "first_seen": "2026-12-09",
@@ -254232,6 +254679,9 @@
   "created": "2025-03-07T22:59:12.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-03-07)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 22,
   "first_seen": "2026-12-09",
@@ -254326,6 +254776,9 @@
   "created": "2025-05-13T16:21:21.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-05-13)"
+  ],
   "fb_pct": 99.9,
   "fb_score": 47406,
   "first_seen": "2026-12-09",
@@ -254420,6 +254873,9 @@
   "created": "2025-05-13T16:22:18.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-05-13)"
+  ],
   "fb_pct": 99.9,
   "fb_score": 47406,
   "first_seen": "2026-12-09",
@@ -254497,6 +254953,9 @@
   "created": "2025-05-26T16:35:55.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-05-26)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 299,
   "first_seen": "2026-12-09",
@@ -254612,6 +255071,9 @@
   "created": "2025-05-26T16:50:34.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-05-26)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 299,
   "first_seen": "2026-12-09",
@@ -254734,6 +255196,9 @@
   "created": "2025-06-18T16:00:01.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-06-18)"
+  ],
   "fb_pct": 99.4,
   "fb_score": 1220,
   "first_seen": "2026-12-09",
@@ -254868,6 +255333,9 @@
   "created": "2025-11-18T23:49:00.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2025-11-18)"
+  ],
   "fb_pct": 99.4,
   "fb_score": 175,
   "first_seen": "2026-12-09",
@@ -254968,6 +255436,9 @@
   "created": "2026-02-04T22:42:36.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-02-04)"
+  ],
   "fb_pct": 99.7,
   "fb_score": 921,
   "first_seen": "2026-12-09",
@@ -255104,6 +255575,9 @@
   "created": "2026-05-13T03:06:51.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-05-13)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 299,
   "first_seen": "2026-12-09",
@@ -255257,7 +255731,8 @@
   "details_v": 1,
   "ends": null,
   "excluded": [
-   "only 1 photo"
+   "only 1 photo",
+   "listed over 6 months ago (2026-06-05)"
   ],
   "fb_pct": 99.7,
   "fb_score": 96049,
@@ -255316,6 +255791,9 @@
   "created": "2026-06-10T02:45:38.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-06-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 476,
   "first_seen": "2026-12-09",
@@ -255417,6 +255895,9 @@
   "created": "2026-06-10T07:27:27.000Z",
   "details_v": 1,
   "ends": null,
+  "excluded": [
+   "listed over 6 months ago (2026-06-10)"
+  ],
   "fb_pct": 100.0,
   "fb_score": 228,
   "first_seen": "2026-12-09",
