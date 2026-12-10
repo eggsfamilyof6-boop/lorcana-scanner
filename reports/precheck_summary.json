@@ -1,27 +1,27 @@
 {
- "time": "2026-12-10T14:28+00:00",
- "checked_this_run": 2680,
- "live": 3417,
+ "time": "2026-12-10T14:48+00:00",
+ "checked_this_run": 6,
+ "live": 3415,
  "status": {
-  "needs_photos": 1287,
-  "excluded": 819,
-  "pass": 1306,
+  "needs_photos": 1284,
+  "excluded": 818,
+  "pass": 1308,
   "fail": 5
  },
  "excluded_reasons": {
-  "only 1 photo": 403,
-  "not Near Mint": 241,
+  "only 1 photo": 402,
+  "not Near Mint": 242,
   "wrong card": 82,
-  "seller feedback under 98%": 72,
-  "not ungraded": 61,
-  "card condition not stated": 61,
+  "seller feedback under 98%": 71,
+  "not ungraded": 62,
+  "card condition not stated": 62,
   "auction": 11,
-  "not English": 10
+  "not English": 6
  },
  "reasons": {
-  "no clear back photo": 1023,
-  "back edges not visible": 596,
-  "no usable photo": 356,
+  "no clear back photo": 1018,
+  "back edges not visible": 599,
+  "no usable photo": 354,
   "photos blurry or glare": 32,
   "title says lp": 23,
   "front off-center 60/40": 7,
