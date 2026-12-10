@@ -176,6 +176,10 @@ def main(argv=None):
     cards = load_cards()
     eb = Ebay()
     found, searched, failed = search_all(eb, cards, a.per_query)
+    if failed > 0.2 * len(cards):
+        # usually eBay's daily call limit: saving now would mark every unsearched listing as gone
+        raise SystemExit(f"{failed} of {len(cards)} searches failed (eBay limit or outage?); "
+                         f"listings left unchanged, try again later")
     old = json.loads(LISTINGS.read_text()) if LISTINGS.exists() else {}
     listings = merge(old, found, now)
     for r in listings.values():
