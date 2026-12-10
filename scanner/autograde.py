@@ -27,7 +27,7 @@ from datetime import datetime, timezone
 import cv2
 import numpy as np
 
-VERSION = 1
+VERSION = 2   # 2: learned plastic/visible-corner model (scanner/learn.py) decides; rule whitening only a note
 LISTINGS = "data/listings.json"
 TILT = "One photo tilted under a light so the foil shows (print lines)"
 CORNER_WORDS = {"TL": "top-left", "TR": "top-right", "BL": "bottom-left", "BR": "bottom-right"}
@@ -371,18 +371,62 @@ def describe(res):
         parts.append(f"back centering {res['lr']:.0f}/{100-res['lr']:.0f} and {res['tb']:.0f}/{100-res['tb']:.0f}")
     parts = [p for p in parts if p] + res.get("flags", [])
     if res.get("glare"): parts.append("glare on the " + "/".join(SIDE_WORDS[k] for k in res["glare"]))
+    m = res.get("model")
+    if m:
+        parts = [p for p in parts if p not in ("back corners clean", "back edges clean")]
+        parts.insert(0, f"{m['back_visible']}/4 back corners and " + (f"{m['front_visible']}/4 front corners clearly visible" if m["front_visible"] is not None else "no front photo") + ", raw (not in plastic)")
+        return "GitHub: " + "; ".join(parts) + "."
     return "GitHub: " + "; ".join(parts) + ". Front not checked."
+
+
+CORNER_WORDS4 = {"TL": "top-left", "TR": "top-right", "BR": "bottom-right", "BL": "bottom-left"}
+
+
+def grade_v2(bimg, fimg):
+    """Learned model + measured centering. Tested against Claude's labels on 308 cards: same group 73% of the time,
+    "Good chance" vs not 80%. Rule whitening (judge) is kept only as a note: it flagged too many clean cards."""
+    from .learn import judge_corners, PLASTIC_T, BACK_VISIBLE_MIN, FRONT_VISIBLE_MIN
+    from .crops import corner_crops
+    res = judge(bimg) if bimg is not None else dict(group="need_photos", why="couldn't download the back photo")
+    bt, _ = corner_crops(bimg, "back") if bimg is not None else (None, None)
+    ft, _ = corner_crops(fimg, "front") if fimg is not None else (None, None)
+    m = judge_corners(bt, ft) if bt else None
+    if m is None:
+        return res                      # no model or no card found: rules only
+    res["model"] = m
+    lr, tb = res.get("lr"), res.get("tb")
+    asks, flags = [], [f for f in res.get("flags", []) if "centering" in f]
+    if m["plastic"] > PLASTIC_T:
+        res.update(group="need_photos", why="the card looks like it's in a sleeve or holder",
+                   asks=["Front and back out of the sleeve/holder", "Close-ups of all 4 front and back corners"])
+        return res
+    if m["back_visible"] < 2:
+        res.update(group="need_photos", why="the back corners can't be seen (glare, blur, cropped or covered)",
+                   asks=["Sharp back photo, straight on, no glare", "Close-ups of all 4 back corners"])
+        return res
+    group = "good"
+    if m["back_visible"] < BACK_VISIBLE_MIN or (m["front_visible"] is not None and m["front_visible"] < FRONT_VISIBLE_MIN):
+        group = "maybe"
+        for n in m["back_hidden"]: asks.append(f"Close-up of the back {CORNER_WORDS4[n]} corner")
+        if m["front_visible"] is not None:
+            for n in m["front_hidden"]: asks.append(f"Close-up of the front {CORNER_WORDS4[n]} corner")
+    if m["front_visible"] is None:
+        asks.append("A sharp front photo")
+    for v in (lr, tb):
+        if v and v > 90: group = "unlikely"
+        elif v and v > 75 and group == "good": group = "maybe"
+    if any("white" in f for f in res.get("flags", [])):
+        flags.append("possible white on a back corner/edge (check)")
+    if group == "good": asks.append(TILT)
+    res.update(group=group, flags=flags, asks=asks[:4])
+    return res
 
 
 def work(item):
     iid, url, furl = item
     try:
-        res = judge(fetch(url))
-        if furl and res["group"] in ("good", "good_partial", "maybe"):
-            if front_holder(fetch(furl)):
-                res.update(group="need_photos", why="the front is shown in a sleeve or holder",
-                           asks=["Front out of the sleeve/toploader", "Close-ups of all 4 front corners"])
-        return iid, res
+        bimg = fetch(url); fimg = fetch(furl) if furl else None
+        return iid, grade_v2(bimg, fimg)
     except Exception as e:
         return iid, dict(group="need_photos", why=f"check failed ({type(e).__name__})", asks=["Sharp front and back photos"])
 

@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install openpyxl opencv-python-headless numpy "rembg[cpu]" pillow pillow-avif-plugin
+      - run: pip install openpyxl opencv-python-headless numpy "rembg[cpu]" pillow pillow-avif-plugin onnxruntime
       - name: Grade
         run: python -m scanner.autograde --workers 4 --max-minutes ${{ github.event.inputs.minutes || 160 }} ${{ github.event.inputs.force == 'yes' && '--force' || '' }}
       - name: Rank

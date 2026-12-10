@@ -41,7 +41,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install openpyxl opencv-python-headless numpy "rembg[cpu]" pillow pillow-avif-plugin
+      - run: pip install openpyxl opencv-python-headless numpy "rembg[cpu]" pillow pillow-avif-plugin onnxruntime
       - name: Step 2 - find every eBay listing for every card
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
