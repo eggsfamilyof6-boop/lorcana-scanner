@@ -344,23 +344,62 @@ def card_value(r, by_key):
     return (c.get("psa10") or 0) + (150 if c.get("classic") else 0) + (100 if c.get("movie") else 0)
 
 
-def fetch_full_photos(eb, rows):
-    """Search results carry 1-2 photos; the listing has them all (the back is often last). Once per listing."""
-    need = [r for r in rows if "all_images" not in r][:MAX_ITEM_CALLS]
+DETAILS_V = 1
+
+
+def fetch_details(eb, rows):
+    """Once per listing: the full photo set (search results carry 1-2 photos; the back is often last)
+    plus the seller's Language and Card Condition fields, which search results don't include."""
+    need = [r for r in rows if r.get("details_v") != DETAILS_V][:MAX_ITEM_CALLS]
 
     def one(r):
         try:
-            it = eb.item(r["id"])
-            return r, [i.get("imageUrl") for i in ([it.get("image")] + (it.get("additionalImages") or [])) if i]
+            return r, eb.item(r["id"])
         except Exception:
             return r, None
     got = 0
     with ThreadPoolExecutor(6) as ex:
-        for r, imgs in ex.map(one, need):
+        for r, it in ex.map(one, need):
+            if not it:
+                continue
+            imgs = [i.get("imageUrl") for i in ([it.get("image")] + (it.get("additionalImages") or [])) if i]
             if imgs:
                 r["all_images"] = imgs
-                got += 1
-    print(f"  full photo sets fetched: {got}/{len(need)}", flush=True)
+            asp = {a.get("name", "").lower(): a.get("value", "") for a in (it.get("localizedAspects") or [])}
+            r["language"] = asp.get("language", "")
+            cd = ""
+            for d in it.get("conditionDescriptors") or []:
+                if "condition" in (d.get("name") or "").lower():
+                    cd = ", ".join(v.get("content", "") for v in d.get("values") or [])
+            r["card_condition"] = cd
+            r["graded_field"] = asp.get("graded", "")
+            r["details_v"] = DETAILS_V
+            got += 1
+    print(f"  listing details fetched: {got}/{len(need)}", flush=True)
+
+
+NON_ENGLISH = re.compile(r"\b(german|deutsch|french|fran[cç]ais|japanese|japan|jpn|chinese|italian|italiano|"
+                         r"spanish|espa[nñ]ol|korean|portuguese)\b")
+
+
+def exclusions(r):
+    """Steven's hard rules: English, Near Mint, ungraded, at least 2 photos. Excluded listings are kept in the
+    data with the reasons, never deleted, but don't get photo-checked, graded or ranked."""
+    out = []
+    if (r.get("condition") or "") != "Ungraded" or (r.get("graded_field") or "").lower() == "yes":
+        out.append("not ungraded (" + (r.get("condition") or "?") + ")")
+    lang = (r.get("language") or "").lower()
+    if (lang and "english" not in lang) or (not lang and NON_ENGLISH.search(r.get("title", "").lower())):
+        out.append("not English (" + (r.get("language") or "title") + ")")
+    cc = (r.get("card_condition") or "").lower()
+    if cc and "near mint" not in cc:
+        out.append("not Near Mint (" + r["card_condition"] + ")")
+    if r.get("details_v") == DETAILS_V and not cc:
+        out.append("card condition not stated")
+    n = len(r.get("all_images") or r.get("images") or [])
+    if n < 2:
+        out.append(f"only {n} photo")
+    return out
 
 
 def photos_for(r):
@@ -372,11 +411,19 @@ def photos_for(r):
 
 
 def run(listings, max_n=None, workers=4, eb=None):
-    todo = [r for r in listings.values() if needs_check(r)]
+    live = [r for r in listings.values() if r.get("status") == "live"]
+    if eb is not None:
+        fetch_details(eb, live)
+    for r in listings.values():
+        ex = exclusions(r) if r.get("status") == "live" else []
+        if ex:
+            r["excluded"] = ex
+        else:
+            r.pop("excluded", None)
+    todo = [r for r in listings.values() if needs_check(r) and not r.get("excluded")]
     if max_n:
         todo = todo[:max_n]
-    if eb is not None:
-        fetch_full_photos(eb, todo)
+
     main_photos = collections.Counter()
     for r in listings.values():
         if r.get("status") == "live" and r.get("images"):
@@ -401,7 +448,7 @@ def pick_to_grade(listings, cards, eb=None):
     """Today's Claude grading queue: pre-check passes not graded yet, most valuable cards first."""
     from .find import needs_grade
     by_key = {c["key"]: c for c in cards}
-    todo = [r for r in listings.values() if needs_grade(r) and (r.get("precheck") or {}).get("status") == "pass"]
+    todo = [r for r in listings.values() if needs_grade(r) and not r.get("excluded") and (r.get("precheck") or {}).get("status") == "pass"]
     todo.sort(key=lambda r: -card_value(r, by_key))
     out = todo[:MAX_GRADE_PER_DAY]
     if eb:
@@ -472,7 +519,9 @@ def main(argv=None):
         eb = None
     n = run(listings, a.max, a.workers, eb)
     live = [r for r in listings.values() if r.get("status") == "live"]
-    counts = collections.Counter((r.get("precheck") or {}).get("status", "not checked") for r in live)
+    counts = collections.Counter("excluded" if r.get("excluded") else (r.get("precheck") or {}).get("status", "not checked")
+                                 for r in live)
+    excl = collections.Counter(re.sub(r" \(.*", "", x) for r in live for x in r.get("excluded", []))
     reasons = collections.Counter()
     for r in live:
         for x in (r.get("precheck") or {}).get("reasons", []):
@@ -501,8 +550,10 @@ def main(argv=None):
     LISTINGS.write_text(json.dumps(listings, indent=1, sort_keys=True))
     SUMMARY.write_text(json.dumps(dict(time=datetime.now(timezone.utc).isoformat(timespec="minutes"),
                                        checked_this_run=n, live=len(live), status=dict(counts),
+                                       excluded_reasons=dict(excl.most_common()),
                                        reasons=dict(reasons.most_common())), indent=1))
     print(f"pre-checked {n} listings this run; live {len(live)}: {dict(counts)}")
+    print("excluded:", dict(excl.most_common()))
     print("top reasons:", dict(reasons.most_common(10)))
     if a.samples:
         save_samples(listings, a.samples)

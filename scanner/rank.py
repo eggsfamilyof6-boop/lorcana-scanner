@@ -72,7 +72,7 @@ def ranked(listings, cards, pts):
     out = []
     for r in listings.values():
         card = by_key.get(r.get("card_key"))
-        if r.get("status") != "live" or not card:
+        if r.get("status") != "live" or not card or r.get("excluded"):
             continue
         s, parts = score(r, card, pts)
         g = r.get("grade") or {}
