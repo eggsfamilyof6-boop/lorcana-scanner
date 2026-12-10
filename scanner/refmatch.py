@@ -30,6 +30,7 @@ BACK_REF = ROOT / "data" / "back_ref.png"
 W, H = 630, 880
 
 CONFIRM = 25          # matching points that confirm the card
+SURE = 60             # this many: no need to compare other prints
 WRONG = 40            # another print with at least this many points ...
 WRONG_RATIO = 2.0     # ... and this many times the watchlist card's points
 TEXT_Y = 0.62         # the text box starts about here on the official image
@@ -110,19 +111,26 @@ def check_fronts(photos, target, siblings):
     if tref is None:
         return dict(identity="no_reference")
     best_t, best_t_info, best_other, best_other_name = 0, None, 0, None
+    feats = []
     for img in photos:
         g = photo_gray(img)
         pf = features(g)
         n, Hm, pts = match(tref, pf)
+        feats.append((n, pf))
         if n > best_t:
             best_t, best_t_info = n, (Hm, pts, g)
-        for name, label in siblings.items():
-            sref = ref_features(name)
-            if sref is None:
-                continue
-            m, _, _ = match(sref, pf)
-            if m > best_other:
-                best_other, best_other_name = m, label
+    # other prints only when the watchlist card didn't clearly match (saves hours on a full run);
+    # compare them on the 2 photos with the most features (usually the fronts)
+    if best_t < SURE:
+        feats.sort(key=lambda x: -(len(x[1][0]) if x[1][0] is not None else 0))
+        for _, pf in feats[:2]:
+            for name, label in siblings.items():
+                sref = ref_features(name)
+                if sref is None:
+                    continue
+                m, _, _ = match(sref, pf)
+                if m > best_other:
+                    best_other, best_other_name = m, label
     out = dict(points=best_t, other_points=best_other, other=best_other_name)
     if best_other >= WRONG and best_other >= WRONG_RATIO * max(best_t, 1):
         out["identity"] = "wrong_card"

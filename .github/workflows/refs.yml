@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install openpyxl opencv-python-headless numpy pillow pillow-avif-plugin
+      - run: pip install openpyxl opencv-python-headless numpy "rembg[cpu]" pillow pillow-avif-plugin
       - name: Official card images (cached between runs)
         uses: actions/cache@v4
         with:
@@ -38,3 +38,17 @@ jobs:
           git add .
           git commit -qm "refs sample"
           git push -fq "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" refs-sample
+      - name: Test the photo check with the official images on 60 listings (no eBay calls, nothing saved)
+        run: |
+          python -m scanner.precheck --max 60 --no-queue --workers 4
+          python - <<'PY'
+          import json, collections
+          L = json.load(open("data/listings.json"))
+          rows = [r for r in L.values() if (r.get("precheck") or {}).get("v") == 6]
+          ids = collections.Counter((r["precheck"].get("identity") or {}).get("identity", "none") for r in rows)
+          print("checked", len(rows), "identity", dict(ids))
+          for r in rows:
+              i = r["precheck"].get("identity") or {}
+              if i.get("identity") in ("wrong_card", "unconfirmed") or i.get("english") is False:
+                  print(i.get("identity"), i.get("points"), i.get("other_points"), i.get("other"), i.get("english"), "|", r["title"][:70], r["url"])
+          PY
