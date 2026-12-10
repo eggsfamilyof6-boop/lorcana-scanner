@@ -41,7 +41,7 @@ TO_GRADE = ROOT / "reports" / "to_grade.json"
 SUMMARY = ROOT / "reports" / "precheck_summary.json"
 
 VERSION = 6                 # bump to re-check everything after changing the rules
-MAX_GRADE_PER_DAY = 30      # Claude photo grades per morning (pass only)
+MAX_GRADE_PER_DAY = 40      # Claude photo grades per morning: the newest listings that pass the rules
 PHOTOS_PER_LISTING = 6      # photos checked per listing (from its full photo set)
 MAX_AGE_DAYS = 182          # listings older than ~6 months are treated as dead (Steven, Dec 10)
 MAX_ITEM_CALLS = 3500       # eBay item lookups per run to get full photo sets (eBay allows 5,000 calls a day)
@@ -536,10 +536,15 @@ def pick_to_grade(listings, cards, eb=None):
     """Today's Claude grading queue: pre-check passes not graded yet, most valuable cards first."""
     from .find import needs_grade
     by_key = {c["key"]: c for c in cards}
-    todo = [r for r in listings.values() if needs_grade(r) and not r.get("excluded") and (r.get("precheck") or {}).get("status") == "pass"]
-    todo.sort(key=lambda r: -card_value(r, by_key))
+    # new incoming listings (first seen in the last 3 scans) that pass every rule, clear photos or back in a sleeve;
+    # newest first, then most valuable. Older listings are graded only if Steven asks.
+    live = [r for r in listings.values() if r.get("status") == "live" and not r.get("excluded")]
+    seen = sorted({r.get("first_seen") or "" for r in live}, reverse=True)[:3]
+    todo = [r for r in live if needs_grade(r) and (r.get("first_seen") or "") in seen
+            and (r.get("precheck") or {}).get("status") in ("pass", "needs_photos")]
+    todo.sort(key=lambda r: (r.get("first_seen") or "", card_value(r, by_key)), reverse=True)
     out = todo[:MAX_GRADE_PER_DAY]
-    if eb:
+    if True:
         for r in out:
             if r.get("all_images"):   # pre-checked photos first, so photo n in to_grade = pre-check photo n
                 first = photos_for(r)
@@ -597,6 +602,7 @@ def main(argv=None):
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--samples", default=None, help="also save example straightened cards here")
     ap.add_argument("--no-queue", action="store_true", help="don't pick today's grading queue")
+    ap.add_argument("--queue-only", action="store_true", help="only pick the grading queue and download its photos")
     a = ap.parse_args(argv)
     listings = json.loads(LISTINGS.read_text())
     cards = load_cards()
@@ -605,9 +611,12 @@ def main(argv=None):
         eb = Ebay()
     except Exception:
         eb = None
-    n = run(listings, a.max, a.workers, eb)
-    print(f"photo cuts: {photo_cuts(listings)}")
-    print(f"duplicates cut: {dedupe(listings)}")
+    if a.queue_only:
+        n = 0
+    else:
+        n = run(listings, a.max, a.workers, eb)
+        print(f"photo cuts: {photo_cuts(listings)}")
+        print(f"duplicates cut: {dedupe(listings)}")
     live = [r for r in listings.values() if r.get("status") == "live"]
     counts = collections.Counter("excluded" if r.get("excluded") else (r.get("precheck") or {}).get("status", "not checked")
                                  for r in live)
