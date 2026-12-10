@@ -32,6 +32,8 @@ changed the main photo) that passed the free photo pre-check (`scanner/precheck.
    Also list `photos_needed`: the specific photos that would settle it, short and plain, e.g.
    "Back out of the sleeve", "Close-ups of all 4 back corners", "Sharp front and back, no glare",
    "A straight-on back photo to check centering", "Front out of the toploader". Use [] if nothing is missing.
+   If the photos break one of Steven's rules (not English, signed/altered, graded slab, damaged), set
+   `exclude` to a short reason; that listing is then dropped from his list for good.
    These go into Steven's "Ask the seller" checklist and the offer message, so write them as things a seller can do.
 4. Write `data/grades.json` (format at the top of `scanner/grade.py`; copy each listing's `photo_hash`),
    then run `python -m scanner.grade && python -m scanner.rank` (`pip install openpyxl` first).

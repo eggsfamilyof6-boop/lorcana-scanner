@@ -269,5 +269,955 @@
   "photos_needed": [
    "Close-ups of all 4 front and back corners"
   ]
+ },
+ "v1|206641532341|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Magnetic one-touch; centering looks close, edges hidden",
+  "photos_needed": [
+   "Front and back out of the magnetic holder",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "c0819972a1e4"
+ },
+ "v1|377525291440|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw, sharp photos; front and back look clean and centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "6fde049c68ef"
+ },
+ "v1|117254876657|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on mat; looks clean, back photo slightly tilted",
+  "photos_needed": [
+   "A straight-on back photo to check centering",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "9bdae350ac6d"
+ },
+ "v1|307213984523|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Held in hand; back looks a little off left/right",
+  "photos_needed": [
+   "A straight-on back photo to check centering",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "0ff94c1496e0"
+ },
+ "v1|327305242358|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; clean, back slightly angled",
+  "photos_needed": [
+   "A straight-on back photo to check centering",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "0953e9be3fae"
+ },
+ "v1|336706213943|0": {
+  "chance_9_plus": 0.4,
+  "chance_10": 0.1,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Photos look like stock/edited images, not this exact card",
+  "photos_needed": [
+   "Real photos of this exact card, front and back",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "d0c90dee97aa"
+ },
+ "v1|940140459240|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; looks clean, centering roughly even",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "6f8bff7330dc"
+ },
+ "v1|800998583465|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Sleeve and toploader with glare",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "92b4f313b3c1"
+ },
+ "v1|820446009919|0": {
+  "chance_9_plus": 0.45,
+  "chance_10": 0.1,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader, blurry; possible mark near the back emblem, can't tell",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Close-up of the back center (mark near the emblem?)",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "3fa3996c94ba"
+ },
+ "v1|860096089910|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; front and back look clean",
+  "photos_needed": [
+   "A straight-on back photo to check centering",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "dbe4efc4f1df"
+ },
+ "v1|128185850733|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on stand with close-ups; looks clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "ae9a799096a7"
+ },
+ "v1|227651417232|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Scans through a sleeve; look clean",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "bc8554eb217d"
+ },
+ "v1|287756297711|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; clean, back left border a bit wider",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "22ffbe570f5d"
+ },
+ "v1|307270268955|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader; back looks centered",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "828c6ba0e2ab"
+ },
+ "v1|407093859835|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Magnetic one-touch; centering looks fine",
+  "photos_needed": [
+   "Front and back out of the magnetic holder",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "fc7aa288ab81"
+ },
+ "v1|307300299521|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "In sleeve, small front photo",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "0675aa5ee3d0"
+ },
+ "v1|336907936561|0": {
+  "chance_9_plus": 0.45,
+  "chance_10": 0.1,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader, low-quality photos",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Sharp, in-focus front and back",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "799cab8bd69d"
+ },
+ "v1|366861979103|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw, sharp; back centered, corners look sharp",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "dcb5fe0b4df5"
+ },
+ "v1|377604307855|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw close-ups; looks clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "dfc5e77abd63"
+ },
+ "v1|377687277174|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on playmat, small photos; back looks centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "8078f56e8da0"
+ },
+ "v1|840172310186|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on stand, sharp; back centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "11b267f9acc8"
+ },
+ "v1|860063666235|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "In sleeve, angled photos",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "A straight-on back photo to check centering"
+  ],
+  "photo_hash": "1fffab1aa581"
+ },
+ "v1|940100370423|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw but small photos",
+  "photos_needed": [
+   "Sharp, in-focus front and back",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "e0152f73a10f"
+ },
+ "v1|117389454732|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Held in hand; looks clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "ff0e0b776f42"
+ },
+ "v1|127966217196|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "In sleeve; back looks centered",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "336442dd7052"
+ },
+ "v1|168814277589|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; dim back photo",
+  "photos_needed": [
+   "A brighter back photo",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "37d8eac55152"
+ },
+ "v1|188586265832|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on stand, sharp; corners look sharp",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "27c38405ab2c"
+ },
+ "v1|206665828035|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw, sharp; back centered, clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "f3b4ca3389f6"
+ },
+ "v1|227431116796|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Scans; look clean, centering close",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "07197c6da747"
+ },
+ "v1|287523984080|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; back a bit uneven left/right",
+  "photos_needed": [
+   "A straight-on back photo to check centering",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "37b125253f59"
+ },
+ "v1|820413903536|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Scans; clean, centering close",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "edc7795b771f"
+ },
+ "v1|920056144623|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on stand, sharp; back centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "94aadb51437e"
+ },
+ "v1|168465278027|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; looks clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "83d9462c5768"
+ },
+ "v1|366486368344|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader; back may lean left",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "b41cbf31f6d3"
+ },
+ "v1|840010944810|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Scans; back centered, clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "3bf2093e1862"
+ },
+ "v1|287788273809|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Sleeve; back left border looks a bit wider",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "A straight-on back photo to check centering"
+  ],
+  "photo_hash": "90a95d21a84e"
+ },
+ "v1|801024643833|0": {
+  "chance_9_plus": 0.45,
+  "chance_10": 0.1,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader, blurry",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Sharp, in-focus front and back",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "f57c7d27c8b3"
+ },
+ "v1|128101687050|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; front and back look clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "ac86717ec1b0"
+ },
+ "v1|147629627825|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Held in hand, angled with glare",
+  "photos_needed": [
+   "A straight-on back photo to check centering",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "418e21cfe417"
+ },
+ "v1|801000034109|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Sleeve; back looks fine",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "cb4769a66e4f"
+ },
+ "v1|880156033837|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Sleeve, glare on front",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "bcaaa6a7e2b7"
+ },
+ "v1|880181598115|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader; looks centered",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "b08f49e1e14b"
+ },
+ "v1|840104805517|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Card saver; back may lean left",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "A straight-on back photo to check centering"
+  ],
+  "photo_hash": "6f1a376ae4e4"
+ },
+ "v1|960278875396|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Front looks like a stock image",
+  "photos_needed": [
+   "Real photo of the front of this exact card",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "a5250a5ba448"
+ },
+ "v1|257838694680|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; looks clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "74292ab2c699"
+ },
+ "v1|257732123005|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader; back looks fine",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "18dad0854c08"
+ },
+ "v1|158362908827|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; front and back look clean, centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "241c4cd17359"
+ },
+ "v1|840104831672|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader; back close to even",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "36e8c50a5b10"
+ },
+ "v1|358711023422|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Sleeve on stand, sharp",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "f6e1490db5d1"
+ },
+ "v1|128229515037|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; back looks centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "08dc5d1ece77"
+ },
+ "v1|336750881668|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader; back may lean left",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "A straight-on back photo to check centering"
+  ],
+  "photo_hash": "516e68fba9db"
+ },
+ "v1|237130819829|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on stand, sharp; back centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "34fdc026c7ee"
+ },
+ "v1|336694911516|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Front in toploader, back raw and centered",
+  "photos_needed": [
+   "Front out of the toploader",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "11ba3b6cd45c"
+ },
+ "v1|237215541617|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Scans; clean, back centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "da76e5c0e472"
+ },
+ "v1|158362893527|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; looks clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "9c843f65f3cc"
+ },
+ "v1|267864752251|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Toploader, small photos",
+  "photos_needed": [
+   "Front and back out of the toploader",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "ea067c60a6f4"
+ },
+ "v1|800999232386|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw, small photos; looks clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "9cbb47973ee1"
+ },
+ "v1|377689758076|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on stand, sharp; looks clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "286730088146"
+ },
+ "v1|407411216161|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw but small, angled photos",
+  "photos_needed": [
+   "Sharp, in-focus front and back",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "dbee1498097f"
+ },
+ "v1|307284022220|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw close-ups; back centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "248d08a71203"
+ },
+ "v1|198444556249|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; back centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "e483be37bf99"
+ },
+ "v1|407263918440|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; front and back look clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "4e4c44244532"
+ },
+ "v1|128029591193|0": {
+  "chance_9_plus": 0.0,
+  "chance_10": 0.0,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Photos show a JAPANESE card with a signature on it: not English, skip",
+  "photos_needed": [],
+  "photo_hash": "264e9a861aeb",
+  "exclude": "card text isn't English (photos show a Japanese, signed card)"
+ },
+ "v1|227611423015|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw on stand, sharp; back centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "a3eb3e44f40a"
+ },
+ "v1|287788253587|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Sleeve; back centered",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "ea98282079f8"
+ },
+ "v1|206650713912|0": {
+  "chance_9_plus": 0.6,
+  "chance_10": 0.25,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; looks clean, back centered",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "307b1918f502"
+ },
+ "v1|880155941724|0": {
+  "chance_9_plus": 0.45,
+  "chance_10": 0.1,
+  "needs_photos": true,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Sleeve, small low-res photos",
+  "photos_needed": [
+   "Front and back out of the sleeve",
+   "Sharp, in-focus front and back",
+   "Close-ups of all 4 back corners"
+  ],
+  "photo_hash": "1e324d408c03"
+ },
+ "v1|960254892785|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Scans; back left border a bit narrow",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "553ad3f4ade8"
+ },
+ "v1|960183923111|0": {
+  "chance_9_plus": 0.5,
+  "chance_10": 0.15,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Front scan is cropped, corners not visible",
+  "photos_needed": [
+   "Full front photo showing all 4 corners",
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "47a310dcbfbd"
+ },
+ "v1|257882633676|0": {
+  "chance_9_plus": 0.55,
+  "chance_10": 0.2,
+  "needs_photos": false,
+  "possible_fake": false,
+  "centering": "",
+  "flaws": "",
+  "notes": "Raw; looks clean",
+  "photos_needed": [
+   "Close-ups of all 4 front and back corners"
+  ],
+  "photo_hash": "14a9b04d2340"
  }
 }

@@ -13,6 +13,7 @@ data/grades.json format (one entry per graded listing):
         "flaws": "light whitening back top-left corner",
         "notes": "one short line a person can read",
         "photos_needed": ["Back out of the sleeve", "Close-ups of all 4 back corners"],  # specific photos to ask for ([] if none)
+        "exclude": "",              # optional: a reason that breaks Steven's rules (e.g. "photos show a Japanese card")
         "photo_hash": "<copied from to_grade.json>"}}
 """
 import json
@@ -39,6 +40,7 @@ def apply(grades, listings, today=None):
                             possible_fake=bool(g.get("possible_fake")), centering=g.get("centering", ""),
                             flaws=g.get("flaws", ""), notes=g.get("notes", ""),
                             photos_needed=list(g.get("photos_needed") or []),
+                            exclude=g.get("exclude", ""),
                             photo_hash=g.get("photo_hash") or row.get("photo_hash"), graded_on=today)
         done += 1
     return done, unknown

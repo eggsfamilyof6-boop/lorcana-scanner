@@ -398,6 +398,8 @@ def exclusions(r):
     ships from the US, listed within the last 6 months. No price limit (his choice). Excluded listings are kept in the
     data with the reasons, never deleted, but don't get photo-checked, graded or ranked."""
     out = []
+    if (r.get("grade") or {}).get("exclude"):   # set by Claude's photo grade, e.g. photos show a non-English card
+        out.append(r["grade"]["exclude"])
     if (r.get("condition") or "") != "Ungraded" or (r.get("graded_field") or "").lower() == "yes":
         out.append("not ungraded (" + (r.get("condition") or "?") + ")")
     lang = (r.get("language") or "").strip().lower()
