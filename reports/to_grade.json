@@ -1,245 +1,591 @@
 {
- "time": "2026-12-10T03:38+00:00",
+ "time": "2026-12-10T00:29+00:00",
  "listings": [
   {
-   "id": "v1|198456323502|0",
-   "card": "Mickey Mouse - Artful Rogue",
-   "card_key": "1|210|Mickey Mouse - Artful Rogue",
-   "title": "Mickey Mouse - Artful Rogue 210/204\tEnchanted Disney Lorcana English Card",
-   "url": "https://www.ebay.com/itm/198456323502?_skw=lorcana+Mickey+Mouse+Artful+Rogue&hash=item2e34eb2dae:g:~5IAAeSwSHJqPuyl",
-   "total": 359.98,
+   "id": "v1|206641532341|0",
+   "card": "Mickey Mouse - Brave Little Prince",
+   "card_key": "9|242|Mickey Mouse - Brave Little Prince",
+   "title": "2025 Disney Lorcana Fabled Iconic #242/204 Mickey Mouse - Brave Little Prince",
+   "url": "https://www.ebay.com/itm/206641532341?_skw=lorcana+Mickey+Mouse+Brave+Little+Prince&hash=item301ccb8db5:g:5BUAAeSwuihq1701",
+   "total": 8999.0,
    "condition": "Ungraded",
    "seller_notes": "",
    "title_flags": [],
-   "precheck": "back 66/34, 67/33",
-   "precheck_notes": [
-    "possible back edge whitening: top"
-   ],
-   "precheck_photos": [
-    {
-     "n": 1,
-     "side": "front"
-    },
-    {
-     "n": 2,
-     "side": "back"
-    }
-   ],
-   "photo_hash": "d01d84a9901d",
+   "precheck": "back 54/46, 65/35",
+   "photo_hash": "c0819972a1e4",
    "photos": [
-    "photos/v1_198456323502_0/1.jpg",
-    "photos/v1_198456323502_0/2.jpg"
+    "photos/v1_206641532341_0/1.jpg",
+    "photos/v1_206641532341_0/2.jpg",
+    "photos/v1_206641532341_0/3.jpg",
+    "photos/v1_206641532341_0/4.jpg",
+    "photos/v1_206641532341_0/5.jpg",
+    "photos/v1_206641532341_0/6.jpg",
+    "photos/v1_206641532341_0/7.jpg",
+    "photos/v1_206641532341_0/8.jpg"
    ]
   },
   {
-   "id": "v1|900073022957|0",
-   "card": "Mickey Mouse & Minnie Mouse - Adventuring Duo",
-   "card_key": "13|238|Mickey Mouse & Minnie Mouse - Adventuring Duo",
-   "title": "Disney Lorcana *Enchanted* Mickey Mouse & Minnie Mouse AOTVm 238/207  ENG",
-   "url": "https://www.ebay.com/itm/900073022957?_skw=lorcana+Mickey+Mouse+Artful+Rogue&hash=itemd1908865ed:g:1WIAAeSw9uxq7y-V&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lZZ5Vo2P8X3ympwC2G52iTgxKWHx5e5lEt4oUlN9isQD6h82YujUOqZj8TeYUdtyco%2FpKZxXI11hhhVHbIEKEPDg0Zt1Lf8McI17DH%2BTU7T9QbhaAxElfBPJoHq3Ot8SeewFTS5JCBMC7Sw7QGAzsxdRq5PYS2QdsGi7dfmlFPfXyz1sJROrXGLeaYgKz7TP0XbuopeqxtsTBbdtxcvltee8MgGkPo3i0KlYsBn20mKOo7Zd5dJbTlK8PTTXawgIjWLlqcTBMKNcvogLdyO82HFhKePARXIprKvP0C8pTgS9fcBdrjijpe3NXCeLJTgcQ%3D",
-   "total": 309.99,
+   "id": "v1|377525291440|0",
+   "card": "Mickey Mouse - Brave Little Prince",
+   "card_key": "9|242|Mickey Mouse - Brave Little Prince",
+   "title": "Mickey Mouse Brave Little Prince 242/204 Fabled ICONIC Disney Lorcana",
+   "url": "https://www.ebay.com/itm/377525291440?_skw=lorcana+Mickey+Mouse+Brave+Little+Prince&hash=item57e642c9b0:g:zyIAAeSwHgdquEmU",
+   "total": 9000.0,
    "condition": "Ungraded",
    "seller_notes": "",
    "title_flags": [],
-   "precheck": "front 54/46; back 55/45, 54/46",
-   "precheck_notes": [],
-   "precheck_photos": [
-    {
-     "n": 1,
-     "side": "front"
-    },
-    {
-     "n": 3,
-     "side": "front"
-    },
-    {
-     "n": 6,
-     "side": "back"
-    }
-   ],
-   "photo_hash": "67436c08d8d4",
+   "precheck": "back 67/33, 74/26",
+   "photo_hash": "6fde049c68ef",
    "photos": [
-    "photos/v1_900073022957_0/1.jpg",
-    "photos/v1_900073022957_0/2.jpg",
-    "photos/v1_900073022957_0/3.jpg",
-    "photos/v1_900073022957_0/4.jpg",
-    "photos/v1_900073022957_0/5.jpg",
-    "photos/v1_900073022957_0/6.jpg"
+    "photos/v1_377525291440_0/1.jpg",
+    "photos/v1_377525291440_0/2.jpg",
+    "photos/v1_377525291440_0/3.jpg",
+    "photos/v1_377525291440_0/4.jpg",
+    "photos/v1_377525291440_0/5.jpg",
+    "photos/v1_377525291440_0/6.jpg",
+    "photos/v1_377525291440_0/7.jpg"
    ]
   },
   {
-   "id": "v1|117359623403|0",
-   "card": "Maleficent & Diablo - Evil Incarnate",
-   "card_key": "13|235|Maleficent & Diablo - Evil Incarnate",
-   "title": "Attack of the Vine! #235/207 Maleficent & Diablo",
-   "url": "https://www.ebay.com/itm/117359623403?_skw=lorcana+Maleficent+%26+Diablo+Evil+Incarnate&hash=item1b532dbceb:g:98oAAeSwEx9qf3Fj",
-   "total": 220.0,
+   "id": "v1|327305242358|0",
+   "card": "Baymax - Armored Companion",
+   "card_key": "6|9|Baymax - Armored Companion",
+   "title": "Baymax - Armored Companion\tDisney Lorcana Promo Card (DLPC) 9/C1",
+   "url": "https://www.ebay.com/itm/327305242358?_skw=lorcana+Baymax+Armored+Companion&hash=item4c34e9a6f6:g:3PYAAeSw4PZqeyWR",
+   "total": 84.95,
    "condition": "Ungraded",
    "seller_notes": "",
    "title_flags": [],
-   "precheck": "back 53/47, 51/49",
-   "precheck_notes": [],
-   "precheck_photos": [
-    {
-     "n": 2,
-     "side": "back"
-    }
-   ],
-   "photo_hash": "4337051d8bfa",
+   "precheck": "back 50/50, 58/42",
+   "photo_hash": "0953e9be3fae",
    "photos": [
-    "photos/v1_117359623403_0/1.jpg",
-    "photos/v1_117359623403_0/2.jpg"
+    "photos/v1_327305242358_0/1.jpg",
+    "photos/v1_327305242358_0/2.jpg",
+    "photos/v1_327305242358_0/3.jpg",
+    "photos/v1_327305242358_0/4.jpg",
+    "photos/v1_327305242358_0/5.jpg",
+    "photos/v1_327305242358_0/6.jpg",
+    "photos/v1_327305242358_0/7.jpg",
+    "photos/v1_327305242358_0/8.jpg"
    ]
   },
   {
-   "id": "v1|398290201079|0",
-   "card": "Maleficent & Diablo - Evil Incarnate",
-   "card_key": "13|235|Maleficent & Diablo - Evil Incarnate",
-   "title": "Maleficent Diablo Evil Incarnate Enchanted Disney Lorcana Attack of the Vine 235",
-   "url": "https://www.ebay.com/itm/398290201079?_skw=lorcana+Maleficent+%26+Diablo+Evil+Incarnate&hash=item5cbbf229f7:g:lpAAAeSwU21qgO7S",
-   "total": 159.99,
+   "id": "v1|336706213943|0",
+   "card": "Baymax - Armored Companion",
+   "card_key": "6|9|Baymax - Armored Companion",
+   "title": "Disney Lorcana Baymax Armored Companion Promo Card DLPC 9/C1 NM",
+   "url": "https://www.ebay.com/itm/336706213943?_skw=lorcana+Baymax+Armored+Companion&hash=item4e65411837:g:FdIAAeSw46tqY4Av&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lVvtl2WbHn%2Bd90%2BHFnUrexBMzqtlLXHirmEGRIY0ESuKOGsf0OlcGNMGH009mEchdPIv6zppbT%2B61OrWIlwr7AXB2dpbqfXisDCREDonJwqxwQzXSTjbPauI6vF9aL69atZo4G4AJuh9K8zio3VklgyR3TCSsfT1ZUSjzEfZ09eWgX7vo8UtaJOR7jrVuiob8kHgx506e5oUmv4OQak%2F%2B9Vo45AggznFWN4AlvIhTEiZevTuo9WfRUfSOMZouyr%2FJ5qiFN2CZt3oNzNqMqh7BMd4twjAFi6woD0oj24b3W%2FKx7SO0mF9Snm8ZZHyHZmq4%3D",
+   "total": 390.75,
    "condition": "Ungraded",
    "seller_notes": "",
    "title_flags": [],
-   "precheck": "back 59/41, 57/43",
-   "precheck_notes": [],
-   "precheck_photos": [
-    {
-     "n": 1,
-     "side": "front"
-    },
-    {
-     "n": 2,
-     "side": "back"
-    },
-    {
-     "n": 3,
-     "side": "front"
-    },
-    {
-     "n": 4,
-     "side": "front"
-    },
-    {
-     "n": 5,
-     "side": "front"
-    },
-    {
-     "n": 6,
-     "side": "front"
-    }
-   ],
-   "photo_hash": "73367e3e559c",
+   "precheck": "back 78/22, 50/50",
+   "photo_hash": "d0c90dee97aa",
    "photos": [
-    "photos/v1_398290201079_0/1.jpg",
-    "photos/v1_398290201079_0/2.jpg",
-    "photos/v1_398290201079_0/3.jpg",
-    "photos/v1_398290201079_0/4.jpg",
-    "photos/v1_398290201079_0/5.jpg",
-    "photos/v1_398290201079_0/6.jpg"
+    "photos/v1_336706213943_0/1.jpg",
+    "photos/v1_336706213943_0/2.jpg"
    ]
   },
   {
-   "id": "v1|800999469286|0",
-   "card": "Maleficent & Diablo - Evil Incarnate",
-   "card_key": "13|235|Maleficent & Diablo - Evil Incarnate",
-   "title": "Maleficent Diablo Evil Incarnate Enchanted Disney Lorcana Attack of the Vine 235",
-   "url": "https://www.ebay.com/itm/800999469286?_skw=lorcana+Maleficent+%26+Diablo+Evil+Incarnate&hash=itemba7f49f0e6:g:YCkAAeSwJTxrEKl-",
-   "total": 86.0,
+   "id": "v1|940140459240|0",
+   "card": "Baymax - Armored Companion",
+   "card_key": "6|9|Baymax - Armored Companion",
+   "title": "Baymax - Armored Companion 9 Disney Lorcana Promo Cards Holo NM Free Ship",
+   "url": "https://www.ebay.com/itm/940140459240?_skw=lorcana+Baymax+Armored+Companion&hash=itemdae4bcf4e8:g:pT0AAeSwSaprEJME",
+   "total": 68.0,
    "condition": "Ungraded",
    "seller_notes": "",
    "title_flags": [],
-   "precheck": "back 71/29, 69/31",
-   "precheck_notes": [
-    "possible back edge whitening: right"
-   ],
-   "precheck_photos": [
-    {
-     "n": 1,
-     "side": "front"
-    },
-    {
-     "n": 2,
-     "side": "front"
-    },
-    {
-     "n": 6,
-     "side": "back"
-    }
-   ],
-   "photo_hash": "296669dcb094",
+   "precheck": "back 58/42, 52/48",
+   "photo_hash": "6f8bff7330dc",
    "photos": [
-    "photos/v1_800999469286_0/1.jpg",
-    "photos/v1_800999469286_0/2.jpg",
-    "photos/v1_800999469286_0/3.jpg",
-    "photos/v1_800999469286_0/4.jpg",
-    "photos/v1_800999469286_0/5.jpg",
-    "photos/v1_800999469286_0/6.jpg",
-    "photos/v1_800999469286_0/7.jpg",
-    "photos/v1_800999469286_0/8.jpg"
+    "photos/v1_940140459240_0/1.jpg",
+    "photos/v1_940140459240_0/2.jpg",
+    "photos/v1_940140459240_0/3.jpg",
+    "photos/v1_940140459240_0/4.jpg",
+    "photos/v1_940140459240_0/5.jpg",
+    "photos/v1_940140459240_0/6.jpg"
    ]
   },
   {
-   "id": "v1|820191873917|0",
-   "card": "Maleficent & Diablo - Evil Incarnate",
-   "card_key": "13|235|Maleficent & Diablo - Evil Incarnate",
-   "title": "Maleficent Diablo Evil Incarnate Enchanted Disney Lorcana Attack of the Vine 235",
-   "url": "https://www.ebay.com/itm/820191873917?_skw=lorcana+Maleficent+%26+Diablo+Evil+Incarnate&hash=itembef73ecb7d:g:TgQAAeSwK7lqvd3l",
-   "total": 200.0,
+   "id": "v1|800998583465|0",
+   "card": "Mickey Mouse - Inspirational Warrior",
+   "card_key": "7|221|Mickey Mouse - Inspirational Warrior",
+   "title": "Ravensburger Lorcana Mickey Mouse Inspirational Warrior 221/204 ENF",
+   "url": "https://www.ebay.com/itm/800998583465?_skw=lorcana+Mickey+Mouse+Trumpeter&hash=itemba7f3c6ca9:g:X7QAAeSwSndrEbrA&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mlx5A909B%2Bx9mT3gx456SrlXxv9pZ38nyEgCwRHQdEAsnlext6RjlH3ikBJAYldQ24QDwST%2FuIUxM5N7lySc0VKNvTGMy%2Ba99x3CKeh9N5qAam4MDl7PGBK%2FKia7izjub5fyTQMY2Ib5azkOxyxi2X3HzkRWDvqv0fbYkYeu2tZBLLBtKA5kTHNIduJjnnK9XzrrZLxB45u%2FvCkTZUntI%2Bim9pFtOE5Wj3cEwkGbsjK8JKk8LIl7hodLaWuT1Jyr4gIbmeIk5Zw2%2Bt3hvGmoC1Lx0Yx%2FY6eRZDS6I0hS%2BqVcHw9kSsdFJ4zR2yI5XSdlA%3D",
+   "total": 550.0,
    "condition": "Ungraded",
    "seller_notes": "",
    "title_flags": [],
-   "precheck": "back 56/44, 71/29",
-   "precheck_notes": [
-    "possible back edge whitening: top",
-    "possible back corner whitening: top-right"
-   ],
-   "precheck_photos": [
-    {
-     "n": 1,
-     "side": "front"
-    },
-    {
-     "n": 3,
-     "side": "back"
-    }
-   ],
-   "photo_hash": "d5a56dff9926",
+   "precheck": "back 62/38, 55/45",
+   "photo_hash": "92b4f313b3c1",
    "photos": [
-    "photos/v1_820191873917_0/1.jpg",
-    "photos/v1_820191873917_0/2.jpg",
-    "photos/v1_820191873917_0/3.jpg"
+    "photos/v1_800998583465_0/1.jpg",
+    "photos/v1_800998583465_0/2.jpg",
+    "photos/v1_800998583465_0/3.jpg",
+    "photos/v1_800998583465_0/4.jpg",
+    "photos/v1_800998583465_0/5.jpg"
    ]
   },
   {
-   "id": "v1|860219853397|0",
-   "card": "Basil - Disguised Detective",
-   "card_key": "6|212|Basil - Disguised Detective",
-   "title": "Basil - Disguised Detective (Enchanted) 212/204 Azurite Sea Holo Disney Lorcana",
-   "url": "https://www.ebay.com/itm/860219853397?_skw=lorcana+Basil+Disguised+Detective&hash=itemc849194a55:g:NBsAAeSwu9drGfIb",
-   "total": 35.0,
+   "id": "v1|397007991615|0",
+   "card": "Minnie Mouse - Sweetheart Princess",
+   "card_key": "9|241|Minnie Mouse - Sweetheart Princess",
+   "title": "Disney Lorcana \ud83d\udcab Minnie Mouse Sweetheart Princess Iconic Fabled 241/204",
+   "url": "https://www.ebay.com/itm/397007991615?_skw=lorcana+Minnie+Mouse+Sweetheart+Princess&hash=item5c6f85333f:g:NFQAAeSw7U5ossNS",
+   "total": 14489.99,
    "condition": "Ungraded",
    "seller_notes": "",
    "title_flags": [],
-   "precheck": "back 58/42, 68/32",
-   "precheck_notes": [
-    "possible back edge whitening: right, top",
-    "possible back corner whitening: bottom-right, top-left"
-   ],
-   "precheck_photos": [
-    {
-     "n": 1,
-     "side": "front"
-    },
-    {
-     "n": 2,
-     "side": "back"
-    }
-   ],
-   "photo_hash": "91ce041082e4",
+   "precheck": "back 50/50, 58/42",
+   "photo_hash": "3cbd1216182e",
    "photos": [
-    "photos/v1_860219853397_0/1.jpg",
-    "photos/v1_860219853397_0/2.jpg"
+    "photos/v1_397007991615_0/1.jpg",
+    "photos/v1_397007991615_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|227651417232|0",
+   "card": "Elsa - Spirit of Winter",
+   "card_key": "1|207|Elsa - Spirit of Winter",
+   "title": "Elsa - Spirit of Winter (Enchanted) 207/204 - The First Chapter - NM -Holofoil",
+   "url": "https://www.ebay.com/itm/227651417232?_skw=lorcana+Elsa+Spirit+of+Winter&hash=item350114f490:g:wdYAAeSw~9lrFwmi&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mn7Sev5wWmtzdpBZSyC7DBLJFxVEIJC7QlS0tgEHFVvqUdcr5VlIFrc5nXsC8Toda3KrC7SWonheJsTFL61Sfj3c4z4bt9OJi9Mu1n3Npwp6FmBJStXt72Yt9%2FcEfGAfpIRfW%2FWvsmwjxnqYyz%2FOJoy%2FsUZ5NqgcdtNkn7zdPMYT4G45Pk3dOvzyKQ4C2dj8pSnBzZ%2Bx7YVkjsxFMxnmnK5lL72bdeZ1UoOka1j88fhFkNzZ8y0v8S7swWSjZXUKN2%2FW3Ugi8RN1DgScvVaIYWZsRtjHev%2Bu2g4Oy7ZBTZqJCUgRTuqcEur5GNW69qseE%3D",
+   "total": 921.39,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "",
+   "photo_hash": "bc8554eb217d",
+   "photos": [
+    "photos/v1_227651417232_0/1.jpg",
+    "photos/v1_227651417232_0/2.jpg",
+    "photos/v1_227651417232_0/3.jpg"
+   ]
+  },
+  {
+   "id": "v1|307270268955|0",
+   "card": "Elsa - Spirit of Winter",
+   "card_key": "1|207|Elsa - Spirit of Winter",
+   "title": "Elsa - Spirit of Winter (Enchanted) 207/204 The First Chapter Holo",
+   "url": "https://www.ebay.com/itm/307270268955?_skw=lorcana+Elsa+Spirit+of+Winter&hash=item478abc381b:g:cQEAAeSw~Bxq7jW2",
+   "total": 805.63,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 74/26, 54/46",
+   "photo_hash": "828c6ba0e2ab",
+   "photos": [
+    "photos/v1_307270268955_0/1.jpg",
+    "photos/v1_307270268955_0/2.jpg",
+    "photos/v1_307270268955_0/3.jpg",
+    "photos/v1_307270268955_0/4.jpg",
+    "photos/v1_307270268955_0/5.jpg",
+    "photos/v1_307270268955_0/6.jpg"
+   ]
+  },
+  {
+   "id": "v1|307300299521|0",
+   "card": "Mickey Mouse - Best in Town",
+   "card_key": "14|241|Mickey Mouse - Best in Town",
+   "title": "Disney Lorcana Mickey Mouse Best in Town Enchanted Foil 241/204",
+   "url": "https://www.ebay.com/itm/307300299521?_skw=lorcana+Mickey+Mouse+Best+in+Town&hash=item478c867301:g:TbUAAeSw995rBk-7",
+   "total": 2000.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 57/43, 54/46",
+   "photo_hash": "0675aa5ee3d0",
+   "photos": [
+    "photos/v1_307300299521_0/1.jpg",
+    "photos/v1_307300299521_0/2.jpg",
+    "photos/v1_307300299521_0/3.jpg",
+    "photos/v1_307300299521_0/4.jpg"
+   ]
+  },
+  {
+   "id": "v1|336907936561|0",
+   "card": "Mickey Mouse - Best in Town",
+   "card_key": "14|241|Mickey Mouse - Best in Town",
+   "title": "Disney Lorcana TCG Mickey Mouse Best in Town Iconic GRADEABLE!!!",
+   "url": "https://www.ebay.com/itm/336907936561?_skw=lorcana+Mickey+Mouse+%26+Minnie+Mouse+Adventuring+Duo&hash=item4e71472331:g:ZZQAAeSwEmJrAMOt&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7kekP2SZ%2B43OxF5V5fv%2FSHzBvz98l0QUKJHxyPJc1e6ArDHEeKcr1kIvTDYNmFXu0KxKTZXlmtzBNkxxmaK4Zdl%2F5gcR7XtYy0gF5g6zO6mjFgFppMYY%2BadAfNACityd1q9wUF1PEq9LWSmYGJU7pw8GXVCh6HzTtPi0HsyPARGAwgaCwi5aTTqzSfEuwEZiHG5O1kdPEyMmjjZqEXk5YWUjgqeJI0lR4YbQMWUYdeOb9vvbmXpRzxfW4BsXS9MPLEEFiRhK9WSn%2BAlniiNh50qnDI0kM17INmtRZPXNQMtUqyuz67cgiIG%2B6fGQsPeSXuglGJ0Gg3VpWiYS0qZ35lM",
+   "total": 2500.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 53/47, 56/44",
+   "photo_hash": "799cab8bd69d",
+   "photos": [
+    "photos/v1_336907936561_0/1.jpg",
+    "photos/v1_336907936561_0/2.jpg",
+    "photos/v1_336907936561_0/3.jpg",
+    "photos/v1_336907936561_0/4.jpg",
+    "photos/v1_336907936561_0/5.jpg",
+    "photos/v1_336907936561_0/6.jpg"
+   ]
+  },
+  {
+   "id": "v1|366861979103|0",
+   "card": "Mickey Mouse - Best in Town",
+   "card_key": "14|241|Mickey Mouse - Best in Town",
+   "title": "Mickey Mouse - Best in Town Iconic #241/204 2026 Disney Lorcana Hyperia City",
+   "url": "https://www.ebay.com/itm/366861979103?_skw=lorcana+Mickey+Mouse+Best+in+Town&hash=item556aad8ddf:g:OxYAAeSwdHFrFGQp",
+   "total": 1849.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 58/42, 66/34",
+   "photo_hash": "dcb5fe0b4df5",
+   "photos": [
+    "photos/v1_366861979103_0/1.jpg",
+    "photos/v1_366861979103_0/2.jpg",
+    "photos/v1_366861979103_0/3.jpg",
+    "photos/v1_366861979103_0/4.jpg",
+    "photos/v1_366861979103_0/5.jpg",
+    "photos/v1_366861979103_0/6.jpg",
+    "photos/v1_366861979103_0/7.jpg",
+    "photos/v1_366861979103_0/8.jpg"
+   ]
+  },
+  {
+   "id": "v1|377604307855|0",
+   "card": "Mickey Mouse - Best in Town",
+   "card_key": "14|241|Mickey Mouse - Best in Town",
+   "title": "Disney Lorcana Mickey Mouse Best in Town Iconic Foil 241/204 EN (Hyperia City)",
+   "url": "https://www.ebay.com/itm/377604307855?_skw=lorcana+Mickey+Mouse+Best+in+Town&hash=item57eaf87b8f:g:1SYAAeSw8wpq4mbf",
+   "total": 1699.99,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 52/48, 62/38",
+   "photo_hash": "dfc5e77abd63",
+   "photos": [
+    "photos/v1_377604307855_0/1.jpg",
+    "photos/v1_377604307855_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|377687277174|0",
+   "card": "Mickey Mouse - Best in Town",
+   "card_key": "14|241|Mickey Mouse - Best in Town",
+   "title": "Disney Lorcana Mickey Mouse - Best in Town 241/204 Amber Cold Foil",
+   "url": "https://www.ebay.com/itm/377687277174?_skw=lorcana+Mickey+Mouse+Best+in+Town&hash=item57efea7e76:g:fOIAAeSw9uxrDIkk",
+   "total": 3000.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "front 52/48; back 64/36, 56/44",
+   "photo_hash": "8078f56e8da0",
+   "photos": [
+    "photos/v1_377687277174_0/1.jpg",
+    "photos/v1_377687277174_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|840172310186|0",
+   "card": "Mickey Mouse - Best in Town",
+   "card_key": "14|241|Mickey Mouse - Best in Town",
+   "title": "Mickey Mouse - Best in Town (Iconic) 241/204 Hyperia City Holo Lorcana",
+   "url": "https://www.ebay.com/itm/840172310186?_skw=lorcana+Mickey+Mouse+Best+in+Town&hash=itemc39e2c0eaa:g:SdoAAeSwm7trCoB~",
+   "total": 1799.99,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "",
+   "photo_hash": "11b267f9acc8",
+   "photos": [
+    "photos/v1_840172310186_0/1.jpg",
+    "photos/v1_840172310186_0/2.jpg",
+    "photos/v1_840172310186_0/3.jpg",
+    "photos/v1_840172310186_0/4.jpg",
+    "photos/v1_840172310186_0/5.jpg",
+    "photos/v1_840172310186_0/6.jpg",
+    "photos/v1_840172310186_0/7.jpg",
+    "photos/v1_840172310186_0/8.jpg"
+   ]
+  },
+  {
+   "id": "v1|127966217196|0",
+   "card": "Buzz Lightyear - Jungle Ranger",
+   "card_key": "12|241|Buzz Lightyear - Jungle Ranger",
+   "title": "Disney Lorcana Buzz Lightyear - Jungle Ranger Foil 241/204 English Iconic",
+   "url": "https://www.ebay.com/itm/127966217196?_skw=lorcana+Buzz+Lightyear+Jungle+Ranger&hash=item1dcb6183ec:g:iwkAAeSwUr5qT8Q2&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lTYilYcI5yVSplYlTCE740VVUs6d0%2FsV6F5SZLovqGf7WOVsWYGgMbPeNQA04XTMCgeszeiSibodoLeTS257DE%2BPxW%2B1bcq7t4%2BTFse%2FGmDqFLGhgDqEKMqJwCDkqRsOwMxm2i7yTHkKk6e5OhX%2BYF8FU2W0C34XezzeGyZG%2BGns%2BAYlBWiozk8cFUhBMJQRpnRZ1nQhuu081HescOPXdzy3PhTVPMZZBPn041GPDLGN9%2B2pgJyiIUdGHec48nfYZ2l1iC%2BYKrcuqXbzySgrceco4ip%2BZN%2B6LTPZADfmU9b2SVoYJIstmvpzwr3Usn0AnTXCi%2FXhNglwLakP0OVTZk",
+   "total": 3500.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 67/33, 50/50",
+   "photo_hash": "336442dd7052",
+   "photos": [
+    "photos/v1_127966217196_0/1.jpg",
+    "photos/v1_127966217196_0/2.jpg",
+    "photos/v1_127966217196_0/3.jpg",
+    "photos/v1_127966217196_0/4.jpg",
+    "photos/v1_127966217196_0/5.jpg",
+    "photos/v1_127966217196_0/6.jpg"
+   ]
+  },
+  {
+   "id": "v1|287523984080|0",
+   "card": "Buzz Lightyear - Jungle Ranger",
+   "card_key": "12|241|Buzz Lightyear - Jungle Ranger",
+   "title": "Buzz Lightyear - Jungle Ranger (Iconic) 241/204 Wilds Unknown Holo",
+   "url": "https://www.ebay.com/itm/287523984080?_skw=lorcana+Buzz+Lightyear+Jungle+Ranger&hash=item42f1c3d2d0:g:JEUAAeSwoUJqfplX",
+   "total": 2015.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "front 51/49; back 59/41, 51/49",
+   "photo_hash": "37b125253f59",
+   "photos": [
+    "photos/v1_287523984080_0/1.jpg",
+    "photos/v1_287523984080_0/2.jpg",
+    "photos/v1_287523984080_0/3.jpg",
+    "photos/v1_287523984080_0/4.jpg",
+    "photos/v1_287523984080_0/5.jpg",
+    "photos/v1_287523984080_0/6.jpg",
+    "photos/v1_287523984080_0/7.jpg",
+    "photos/v1_287523984080_0/8.jpg"
+   ]
+  },
+  {
+   "id": "v1|298458598493|0",
+   "card": "Buzz Lightyear - Jungle Ranger",
+   "card_key": "12|241|Buzz Lightyear - Jungle Ranger",
+   "title": "Buzz Lightyear - Jungle Ranger (Iconic) - Disney Lorcana: Wilds Unknown - Story5",
+   "url": "https://www.ebay.com/itm/298458598493?_skw=lorcana+Buzz+Lightyear+Jungle+Ranger&hash=item457d84cc5d:g:z2MAAeSw7N9qJ32y",
+   "total": 5000.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 74/26, 50/50",
+   "photo_hash": "49b9bdc5d777",
+   "photos": [
+    "photos/v1_298458598493_0/1.jpg",
+    "photos/v1_298458598493_0/2.jpg",
+    "photos/v1_298458598493_0/3.jpg",
+    "photos/v1_298458598493_0/4.jpg",
+    "photos/v1_298458598493_0/5.jpg",
+    "photos/v1_298458598493_0/6.jpg",
+    "photos/v1_298458598493_0/7.jpg",
+    "photos/v1_298458598493_0/8.jpg"
+   ]
+  },
+  {
+   "id": "v1|820413903536|0",
+   "card": "Buzz Lightyear - Jungle Ranger",
+   "card_key": "12|241|Buzz Lightyear - Jungle Ranger",
+   "title": "Disney Lorcana: Wilds Unknown *ICONIC* Buzz Lightyear - Jungle Ranger (241/204)",
+   "url": "https://www.ebay.com/itm/820413903536?_skw=lorcana+Buzz+Lightyear+Jungle+Ranger&hash=itembf047ab2b0:g:OnMAAeSw0ttqYRo8",
+   "total": 1506.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 55/45, 57/43",
+   "photo_hash": "edc7795b771f",
+   "photos": [
+    "photos/v1_820413903536_0/1.jpg",
+    "photos/v1_820413903536_0/2.jpg",
+    "photos/v1_820413903536_0/3.jpg",
+    "photos/v1_820413903536_0/4.jpg"
+   ]
+  },
+  {
+   "id": "v1|366486368344|0",
+   "card": "Ariel - Ethereal Voice",
+   "card_key": "10|241|Ariel - Ethereal Voice",
+   "title": "Ariel Ethereal Voice (Iconic) 241/204 Whispers in the Well",
+   "url": "https://www.ebay.com/itm/366486368344?_skw=lorcana+Ariel+Ethereal+Voice&hash=item55544a3058:g:JqgAAeSwf-hqMx86",
+   "total": 1300.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 76/24, 61/39",
+   "photo_hash": "b41cbf31f6d3",
+   "photos": [
+    "photos/v1_366486368344_0/1.jpg",
+    "photos/v1_366486368344_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|840010944810|0",
+   "card": "Ariel - Ethereal Voice",
+   "card_key": "10|241|Ariel - Ethereal Voice",
+   "title": "Ariel - Ethereal Voice (Iconic) Holo Iconic Whispers in the Well 241/204 NM",
+   "url": "https://www.ebay.com/itm/840010944810?_skw=lorcana+Ariel+Ethereal+Voice&hash=itemc3948dd12a:g:DrUAAeSw2sRqy8jt",
+   "total": 1700.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 69/31, 69/31",
+   "photo_hash": "3bf2093e1862",
+   "photos": [
+    "photos/v1_840010944810_0/1.jpg",
+    "photos/v1_840010944810_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|287788273809|0",
+   "card": "Rapunzel - High Climber",
+   "card_key": "8|214|Rapunzel - High Climber",
+   "title": "Disney Lorcana Rapunzel High Climber Enchanted Foil 214/204 Reign Of Jafar",
+   "url": "https://www.ebay.com/itm/287788273809?_skw=lorcana+Rapunzel+High+Climber&hash=item4301849091:g:N2wAAeSwj7prGLrR",
+   "total": 400.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 52/48, 69/31",
+   "photo_hash": "90a95d21a84e",
+   "photos": [
+    "photos/v1_287788273809_0/1.jpg",
+    "photos/v1_287788273809_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|920208048465|0",
+   "card": "Rapunzel - High Climber",
+   "card_key": "8|214|Rapunzel - High Climber",
+   "title": "Lorcana TCG Rapunzel - High Climber (Enchanted) 214/204 NM/M",
+   "url": "https://www.ebay.com/itm/920208048465?_skw=lorcana+Rapunzel+High+Climber&hash=itemd640ac8151:g:ixsAAeSwi-hrD5aD",
+   "total": 325.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 71/29, 52/48",
+   "photo_hash": "8d356354d499",
+   "photos": [
+    "photos/v1_920208048465_0/1.jpg",
+    "photos/v1_920208048465_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|147629627825|0",
+   "card": "Stitch - Experiment 626",
+   "card_key": "8|220|Stitch - Experiment 626",
+   "title": "Stitch - Experiment 626 (Enchanted) 220/204 Reign of Jafar Lorcana NM/M",
+   "url": "https://www.ebay.com/itm/147629627825?_skw=lorcana+Stitch+Experiment+626&hash=item225f6959b1:g:ScEAAeSwjO1qynRu",
+   "total": 999.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 68/32, 53/47",
+   "photo_hash": "418e21cfe417",
+   "photos": [
+    "photos/v1_147629627825_0/1.jpg",
+    "photos/v1_147629627825_0/2.jpg",
+    "photos/v1_147629627825_0/3.jpg",
+    "photos/v1_147629627825_0/4.jpg",
+    "photos/v1_147629627825_0/5.jpg",
+    "photos/v1_147629627825_0/6.jpg",
+    "photos/v1_147629627825_0/7.jpg",
+    "photos/v1_147629627825_0/8.jpg"
+   ]
+  },
+  {
+   "id": "v1|801000034109|0",
+   "card": "Stitch - Experiment 626",
+   "card_key": "8|220|Stitch - Experiment 626",
+   "title": "Disney Lorcana Stitch - Experiment 626 Reign of Jafar Enchanted Holo EN 220/204",
+   "url": "https://www.ebay.com/itm/801000034109?_skw=lorcana+Stitch+Experiment+626&hash=itemba7f528f3d:g:7SgAAeSwMQdrEiuY",
+   "total": 700.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 68/32, 53/47",
+   "photo_hash": "cb4769a66e4f",
+   "photos": [
+    "photos/v1_801000034109_0/1.jpg",
+    "photos/v1_801000034109_0/2.jpg",
+    "photos/v1_801000034109_0/3.jpg",
+    "photos/v1_801000034109_0/4.jpg"
+   ]
+  },
+  {
+   "id": "v1|168736451021|0",
+   "card": "Elsa - Ice Maker",
+   "card_key": "7|6|Elsa - Ice Maker",
+   "title": "Disney Lorcana Promo Cards #6 Elsa",
+   "url": "https://www.ebay.com/itm/168736451021?_skw=lorcana+Elsa+Ice+Maker&hash=item274979e9cd:g:BrQAAeSwCbVqubMT",
+   "total": 19.99,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 57/43, 53/47",
+   "photo_hash": "32d634ddb775",
+   "photos": [
+    "photos/v1_168736451021_0/1.jpg",
+    "photos/v1_168736451021_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|227425378571|0",
+   "card": "Bambi - Little Prince",
+   "card_key": "8|209|Bambi - Little Prince",
+   "title": "Disney Lorcana Bambi Little Prince Enchanted 209/204 Reign of Jafar Holo",
+   "url": "https://www.ebay.com/itm/227425378571?_skw=lorcana+Bambi+Little+Prince&hash=item34f39be10b:g:vaAAAeSwjtdqUODL",
+   "total": 300.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 62/38, 71/29",
+   "photo_hash": "a5363f6a3ce5",
+   "photos": [
+    "photos/v1_227425378571_0/1.jpg",
+    "photos/v1_227425378571_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|287788253587|0",
+   "card": "Bambi - Little Prince",
+   "card_key": "8|209|Bambi - Little Prince",
+   "title": "Disney Lorcana Bambi Little Prince Enchanted 209/204 Reign Of Jafar",
+   "url": "https://www.ebay.com/itm/287788253587?_skw=lorcana+Bambi+Little+Prince&hash=item4301844193:g:mMUAAeSwACdrGLfZ",
+   "total": 239.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 56/44, 50/50",
+   "photo_hash": "ea98282079f8",
+   "photos": [
+    "photos/v1_287788253587_0/1.jpg",
+    "photos/v1_287788253587_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|327496577444|0",
+   "card": "Bambi - Little Prince",
+   "card_key": "8|209|Bambi - Little Prince",
+   "title": "Disney Lorcana Bambi - Little Prince Enchanted Foil 209/204 Reign Of Jafar NM",
+   "url": "https://www.ebay.com/itm/327496577444?_skw=lorcana+Bambi+Little+Prince&hash=item4c405131a4:g:ZoIAAeSwI4lrFo-A",
+   "total": 208.98,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 52/48, 57/43",
+   "photo_hash": "26cacd9d053a",
+   "photos": [
+    "photos/v1_327496577444_0/1.jpg",
+    "photos/v1_327496577444_0/2.jpg",
+    "photos/v1_327496577444_0/3.jpg",
+    "photos/v1_327496577444_0/4.jpg",
+    "photos/v1_327496577444_0/5.jpg",
+    "photos/v1_327496577444_0/6.jpg"
+   ]
+  },
+  {
+   "id": "v1|127980911433|0",
+   "card": "Belle & Beast - Certain as the Sun",
+   "card_key": "13|245|Belle & Beast - Certain as the Sun",
+   "title": "Belle & Beast - Certain as the Sun (Iconic) 245/204 Attack of the Vine! Holo",
+   "url": "https://www.ebay.com/itm/127980911433?_skw=lorcana+Belle+%26+Beast+Certain+as+the+Sun&hash=item1dcc41bb49:g:TLgAAeSwNKlqWu4H",
+   "total": 5000.0,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "back 63/37, 52/48",
+   "photo_hash": "c259d2aa15b3",
+   "photos": [
+    "photos/v1_127980911433_0/1.jpg",
+    "photos/v1_127980911433_0/2.jpg"
    ]
   }
  ]
