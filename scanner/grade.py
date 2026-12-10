@@ -40,7 +40,7 @@ def apply(grades, listings, today=None):
                             possible_fake=bool(g.get("possible_fake")), centering=g.get("centering", ""),
                             flaws=g.get("flaws", ""), notes=g.get("notes", ""),
                             photos_needed=list(g.get("photos_needed") or []),
-                            exclude=g.get("exclude", ""), zoomed=bool(g.get("zoomed")),
+                            exclude=g.get("exclude", ""), zoomed=bool(g.get("zoomed")), spot=bool(g.get("spot")),
                             photo_hash=g.get("photo_hash") or row.get("photo_hash"), graded_on=today)
         done += 1
     return done, unknown

@@ -1,0 +1,41 @@
+name: autograde
+# Free GitHub photo grading for every listing that passes the rules and doesn't have a grade yet.
+# Runs inside the nightly scan too; start this one by hand to catch up a big backlog.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Time limit in minutes"
+        default: "160"
+      force:
+        description: "Re-grade everything (after a grading change)"
+        default: "no"
+concurrency:
+  group: scan
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl opencv-python-headless numpy "rembg[cpu]" pillow pillow-avif-plugin
+      - name: Grade
+        run: python -m scanner.autograde --workers 4 --max-minutes ${{ github.event.inputs.minutes || 160 }} ${{ github.event.inputs.force == 'yes' && '--force' || '' }}
+      - name: Rank
+        if: always()
+        run: python -m scanner.rank
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "lorcana-scanner"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/listings.json reports
+          git commit -m "autograde $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
+          git pull --rebase
+          git push

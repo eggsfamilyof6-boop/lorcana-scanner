@@ -1,10 +1,18 @@
-# Step 3: photo grading (Claude, every morning)
+# Step 3: photo grading
 
-The 2:17 AM scan downloads the photos of every listing that needs a grade (never graded, or the seller
-changed the main photo) that passed the free photo pre-check (`scanner/precheck.py`) to the `photos` branch:
-the listings that are new since the last few scans (about 15-25 a day), newest first, plus a small batch of
-older never-graded listings (`BACKLOG_PER_DAY` in precheck.py). The pre-check's result is in each listing's
-`precheck` field in to_grade.json.
+**GitHub grades every listing for free** (`scanner/autograde.py`, run in the nightly scan and by the
+`autograde` workflow): Good chance / Maybe / Unlikely / Need photos, from the back photo's measured edges,
+corners and centering plus a check for sleeves and holders on both sides. See the top of autograde.py.
+
+**Claude's zoom grading** (this file) is used for:
+- the **morning spot check**: 5 of the day's new listings (GitHub's "Good chance" ones first, from
+  `python -m scanner.spotcheck pick 5`), graded the way below and marked `"spot": true` in data/grades.json,
+  then `python -m scanner.spotcheck report` to keep the running agreement in reports/spotcheck.json;
+- **re-grades** when Steven sends a seller's close-up photos, and a careful look before he buys.
+Claude's grade always wins over GitHub's on the dashboard.
+
+The 2:17 AM scan downloads the photos of the new listings to the `photos` branch (to_grade.json).
+The pre-check's result is in each listing's `precheck` field in to_grade.json.
 
 Graders decide on four things: centering, corners, edges and surface, and the WEAKEST one caps the grade
 (one whitened corner makes a perfect card a 9 at best). Grade the same way.
@@ -12,13 +20,13 @@ Graders decide on four things: centering, corners, edges and surface, and the WE
 1. Clone this repo, then: `git fetch origin +photos:refs/remotes/origin/photos && git worktree add ../photos origin/photos`
    (`../photos/to_grade.json` + `../photos/photos/<item id>/1.jpg, 2.jpg, ...`).
    If `to_grade.json`'s `time` is more than 6 hours old, or the branch is missing, stop: nothing to grade.
-   Grade only listings that are new: skip any id already in `data/grades.json` with the same `photo_hash`.
+   Spot check only the listings `python -m scanner.spotcheck pick 5` prints (skip any already in `data/grades.json`).
 2. Make the zoom sheets: `pip install opencv-python-headless numpy pillow rembg[cpu]` then
-   `python -m scanner.zoomsheet ../photos --all ../zoom`. One image per listing: the whole card, all 4 corners
+   `python -m scanner.zoomsheet ../photos <id> ../zoom/<n>.jpg` for each picked listing (or `--all ../zoom`). One image per listing: the whole card, all 4 corners
    magnified, the borders side by side at the same scale, and the 4 back edges stretched into long strips
    (outer edge toward the top of each strip). If a sheet's corner tiles show background instead of the card's
    corners, the card wasn't found: fall back to the listing's photos (`precheck_photos` says which are front/back).
-3. Look at every listing's zoom sheet with the Read tool and judge each area:
+3. Look at each picked listing's zoom sheet with the Read tool and judge each area:
    - **Corners**: all 8 (front and back). Any white showing on the dark back corners, a soft/rounded tip or a ding
      rules out a 10 and lowers the 9 odds.
    - **Edges**: the 4 back-edge strips. Back-edge whitening is Lorcana's most common PSA 10 killer: white specks
@@ -46,7 +54,8 @@ Graders decide on four things: centering, corners, edges and surface, and the WE
    Only seller close-ups of all 4 corners plus a tilted foil photo can justify going above 0.75 / 0.35.
    `notes`: one short plain line starting with "Zoomed:" that says what you saw per area and ends with
    "Confidence: low/medium/high" when it's not obvious, e.g. "Zoomed: all 8 corners sharp, edges clean, back
-   centering ~57/43. Surface not visible. Confidence: medium". Set `"zoomed": true` on listings graded from a sheet.
+   centering ~57/43. Surface not visible. Confidence: medium". Set `"zoomed": true` on listings graded from a sheet,
+   and `"spot": true` on spot-check grades.
    `photos_needed`: the specific photos that would settle it, written as things a seller can do, e.g.
    "Close-up of the back bottom-left corner", "Back out of the sleeve", "A back photo without glare",
    "One photo tilted under a light so the foil shows (print lines)". Use [] if nothing is missing.

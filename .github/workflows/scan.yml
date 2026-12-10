@@ -61,7 +61,10 @@ jobs:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
         run: python -m scanner.precheck --workers 4 --samples precheck_samples
-      - name: Step 4 - rank (grades from yesterday stay; new listings show 'Not graded yet')
+      - name: Step 3 - free photo grading (GitHub, no Claude) for new and not-yet-graded listings
+        if: always()
+        run: python -m scanner.autograde --max-minutes 60 --workers 4
+      - name: Step 4 - rank (Claude's grades win; otherwise GitHub's grade)
         if: always()
         run: python -m scanner.rank
       - name: Save

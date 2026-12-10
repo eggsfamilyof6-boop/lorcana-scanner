@@ -47,7 +47,7 @@ def precheck_flag(r):
 
 def score(row, card, pts):
     """Return (score 0-100, parts) for one listing."""
-    g = row.get("grade") or {}
+    g = row.get("grade") or row.get("auto_grade") or {}
     total = row.get("total") or 0
     parts = {
         "Chance of PSA 9 or 10": pts["Chance of PSA 9 or 10"] * (g.get("chance_9_plus") or 0),
@@ -127,6 +127,24 @@ def seller_asks(x, r, g):
     return " | ".join(items), msg
 
 
+GROUP_WORDS = {"good": "Good chance", "maybe": "Maybe", "unlikely": "Unlikely", "need_photos": "Need photos"}
+
+
+def grade_label(r):
+    """One of: Good chance / Maybe / Unlikely / Need photos, plus who graded it (Claude's grade wins)."""
+    g = r.get("grade")
+    if g:
+        if g.get("needs_photos"): grp = "need_photos"
+        else:
+            c = g.get("chance_9_plus") or 0
+            grp = "good" if c >= 0.60 else ("maybe" if c >= 0.45 else "unlikely")
+        return GROUP_WORDS[grp] + " · Claude"
+    a = r.get("auto_grade")
+    if a:
+        return GROUP_WORDS.get(a.get("group"), "?") + " · GitHub"
+    return ""
+
+
 def ranked(listings, cards, pts):
     by_key = {c["key"]: c for c in cards}
     out = []
@@ -135,7 +153,7 @@ def ranked(listings, cards, pts):
         if r.get("status") != "live" or not card or r.get("excluded"):
             continue
         s, parts = score(r, card, pts)
-        g = r.get("grade") or {}
+        g = r.get("grade") or r.get("auto_grade") or {}
         total = r.get("total")
         out.append(dict(
             score=s, card=card["card"], set=card["set"], rarity=card["rarity"], classic=card["classic"], movie=card["movie"],
@@ -155,6 +173,7 @@ def ranked(listings, cards, pts):
         ))
         x = out[-1]
         x["ask"], x["msg"] = seller_asks(x, r, g)
+        x["gl"] = grade_label(r)
     out.sort(key=lambda x: (-x["score"], x["total"] or 0))
     for i, x in enumerate(out, 1):
         x["rank"] = i
@@ -260,7 +279,7 @@ def write_md(rows, now):
 
 
 LISTING_COLS = ["rank", "score", "card", "set", "rarity", "total", "pct_market", "offer_90", "best_offer", "listed",
-                "days", "photo", "psa10", "psa10_x", "c9", "c10", "flag", "notes", "ask", "msg", "seller", "fb", "first_seen", "url"]
+                "days", "photo", "psa10", "psa10_x", "c9", "c10", "gl", "flag", "notes", "ask", "msg", "seller", "fb", "first_seen", "url"]
 CARD_COLS = ["card", "set", "rarity", "number", "classic", "movie", "raw", "psa9", "psa10", "listings"]
 PARTS = 5          # the dashboard reads small files (one page each)
 PER_PART = 360    # 5 x 360 = every listing that passes the rules (the Excel file has all of them too)
