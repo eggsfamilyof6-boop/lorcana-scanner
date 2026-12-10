@@ -285,7 +285,8 @@ def write_md(rows, now):
 
 LISTING_COLS = ["rank", "score", "card", "set", "rarity", "total", "pct_market", "offer_90", "best_offer", "listed",
                 "days", "photo", "psa10", "psa10_x", "c9", "c10", "gl", "flag", "notes", "ask", "msg", "seller", "fb", "first_seen", "url"]
-CARD_COLS = ["card", "set", "rarity", "number", "classic", "movie", "raw", "psa9", "psa10", "listings"]
+CARD_COLS = ["card", "set", "rarity", "number", "classic", "movie", "raw", "psa9", "psa10", "listings",
+             "excel_raw", "tcg", "price_sales", "price_last", "price_check"]
 PARTS = 5          # the dashboard reads small files (one page each)
 PER_PART = 360    # 5 x 360 = every listing that passes the rules (the Excel file has all of them too)
 
@@ -307,7 +308,7 @@ def write_dashboard(rows, cards, now):
     count = {}
     for x in rows:
         count[x["card"]] = count.get(x["card"], 0) + 1
-    cs = [dict(c, listings=count.get(c["card"], 0)) for c in cards]
+    cs = [dict(c, listings=count.get(c["card"], 0), price_check=", ".join(c.get("price_flags") or [])) for c in cards]
     q = -(-len(cs) // 4)
     for i in range(4):
         (DASH / f"page_cards_{i + 1}.json").write_text(json.dumps(_rows(cs[i * q:(i + 1) * q], CARD_COLS)))
