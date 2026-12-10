@@ -39,9 +39,9 @@ def precheck_flag(r):
     if st == "fail":
         return "Photo check: " + "; ".join(p.get("reasons", []))[:120]
     if st == "needs_photos":
-        return "Ask for photos: " + "; ".join(p.get("reasons", []))[:100]
+        return ""
     if st == "pass":
-        return "Passed photo check - in grading queue"
+        return ""
     return "Not graded yet"
 
 
@@ -67,6 +67,17 @@ def score(row, card, pts):
     return round(s, 1), parts
 
 
+PHOTO_WORDS = {"pass": "Front and back clear", "needs_photos": "Ask for an out-of-sleeve photo",
+               "fail": "Title says played/damaged"}
+
+
+def _days(iso):
+    try:
+        return (datetime.now(timezone.utc) - datetime.fromisoformat(iso.replace("Z", "+00:00"))).days
+    except Exception:
+        return None
+
+
 def ranked(listings, cards, pts):
     by_key = {c["key"]: c for c in cards}
     out = []
@@ -87,7 +98,11 @@ def ranked(listings, cards, pts):
             flag="Possible fake" if g.get("possible_fake") else ("Auction - early bid" if too_cheap(r, card) and "auction" in (r.get("format") or "").lower() and "buy it now" not in (r.get("format") or "").lower() else ("Too cheap - check version/fake" if too_cheap(r, card) else ("Needs better photos" if g.get("needs_photos") else ("" if g else precheck_flag(r))))),
             notes=g.get("notes", "") or (("Photo check centering: " + (r.get("precheck") or {}).get("centering", "")) if (r.get("precheck") or {}).get("centering") else ""), flaws=g.get("flaws", ""), centering=g.get("centering", "") or (r.get("precheck") or {}).get("centering", ""),
             seller=r.get("seller"), fb=f"{r.get('fb_pct', 0):.1f}% ({r.get('fb_score', 0)})",
-            first_seen=r.get("first_seen"), title=r.get("title"), url=r.get("url"), id=r.get("id"), parts=parts,
+            first_seen=r.get("first_seen"), title=r.get("title"), url=(r.get("url") or "").split("?")[0], id=r.get("id"), parts=parts,
+            listed=(r.get("created") or r.get("listed") or "")[:10], days=_days(r.get("created") or r.get("listed")),
+            best_offer="Best Offer" in (r.get("format") or ""),
+            offer_90=round(0.9 * card["raw"], 2) if card.get("raw") else None,
+            photo=PHOTO_WORDS.get((r.get("precheck") or {}).get("status"), ""),
         ))
     out.sort(key=lambda x: (-x["score"], x["total"] or 0))
     for i, x in enumerate(out, 1):
@@ -193,11 +208,11 @@ def write_md(rows, now):
     MD.write_text("\n".join(lines) + "\n")
 
 
-LISTING_COLS = ["rank", "score", "card", "set", "rarity", "total", "pct_market", "psa10", "psa10_x", "c9", "c10",
-                "flag", "format", "notes", "url"]
+LISTING_COLS = ["rank", "score", "card", "set", "rarity", "total", "pct_market", "offer_90", "best_offer", "listed",
+                "days", "photo", "psa10", "psa10_x", "c9", "c10", "flag", "notes", "seller", "fb", "first_seen", "url"]
 CARD_COLS = ["card", "set", "rarity", "number", "classic", "movie", "raw", "psa9", "psa10", "listings"]
 PARTS = 5          # the dashboard reads small files (one page each)
-PER_PART = 40
+PER_PART = 360    # 5 x 360 = every listing that passes the rules (the Excel file has all of them too)
 
 
 def _rows(objs, cols):
@@ -221,8 +236,13 @@ def write_dashboard(rows, cards, now):
     q = -(-len(cs) // 4)
     for i in range(4):
         (DASH / f"page_cards_{i + 1}.json").write_text(json.dumps(_rows(cs[i * q:(i + 1) * q], CARD_COLS)))
+    latest = max((x["first_seen"] or "" for x in rows), default="")
+    new_rows = [dict(x, notes=(x["notes"] or x["flaws"] or "")[:90]) for x in rows if latest and x["first_seen"] == latest]
+    (DASH / "page_new.json").write_text(json.dumps(_rows(new_rows, LISTING_COLS)))
     graded = sum(1 for x in rows if x["graded"])
-    (DASH / "page_today.json").write_text(json.dumps(dict(
+    (DASH / "page_today.json").write_text(json.dumps(dict(new=len(new_rows), new_since=latest,
+                                                          clear=sum(1 for x in rows if x["photo"] == PHOTO_WORDS["pass"]),
+                                                          best_offer=sum(1 for x in rows if x["best_offer"]),
         date=now.date().isoformat(), updated=now.isoformat(timespec="minutes"), cards=len(cards),
         live=len(rows), graded=graded, not_graded=len(rows) - graded,
         cards_with_listings=len({x["card"] for x in rows}), shown=min(len(rows), PARTS * PER_PART))))

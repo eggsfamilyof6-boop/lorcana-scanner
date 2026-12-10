@@ -4,28 +4,28 @@
 
 | # | Score | Card | All-in | % of market | PSA 10 ÷ price | 9+ / 10 | Flag | Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 50.0 | Cinderella - Ballroom Sensation | $89.99 | 44% | 11.8x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/198740351449?_skw=lorcana+Cinderella+Ballroom+Sensation&hash=item2e45d919d9:g:7bIAAeSwcG9q2-f~) |
-| 2 | 45.7 | Mufasa - Ruler of Pride Rock | $230.00 | 81% | 4.0x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/287785584240?_skw=lorcana+Mufasa+Ruler+of+Pride+Rock&hash=item43015b8670:g:Oa8AAeSwTl5rFvnl) |
-| 3 | 44.1 | Snow White - Well Wisher | $99.99 | 86% | 5.1x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/880185048778?_skw=lorcana+Snow+White+Well+Wisher&hash=itemccef1dfeca:g:RdUAAeSwhZRrFfEJ) |
-| 4 | 43.6 | Genie - On the Job | $115.00 | 87% | 11.5x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/257892225195?_skw=lorcana+Genie+On+the+Job&hash=item3c0b9310ab:g:xY0AAeSwGHlrGeRx) |
-| 5 | 43.2 | Pocahontas & Meeko - Adventurous Friends | $72.45 | 88% | 4.5x | - | Ask for photos: back edges not visible (sleeve/toploader or background) | [eBay](https://www.ebay.com/itm/178502400887?_skw=lorcana+Pocahontas+%26+Meeko+Adventurous+Friends&hash=item298f927b77:g:1aMAAeSwId5qqphH) |
-| 6 | 42.4 | Donald Duck - Flustered Sorcerer | $155.81 | 90% | 8.1x | - | Ask for photos: back edges not visible (sleeve/toploader or background) | [eBay](https://www.ebay.com/itm/820343945945?_skw=lorcana+Donald+Duck+Flustered+Sorcerer&hash=itembf004f3ad9:g:B8sAAeSwE2hrDaU3) |
-| 7 | 42.2 | Bambi - Little Prince | $208.98 | 91% | 9.2x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/327496577444?_skw=lorcana+Bambi+Little+Prince&hash=item4c405131a4:g:ZoIAAeSwI4lrFo-A) |
-| 8 | 41.8 | Anna - True-Hearted | $60.68 | 105% | 5.9x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/880156033837?_skw=lorcana+Anna+True-Hearted&hash=itemcced63432d:g:Q0gAAeSwT2hrCQrC) |
-| 9 | 41.5 | Mulan - Charging Ahead | $37.99 | 93% | 16.1x | - | Ask for photos: back edges not visible (sleeve/toploader or background) | [eBay](https://www.ebay.com/itm/407397791331?_skw=lorcana+Mulan+Charging+Ahead&hash=item5edaccf663:g:ltUAAeSwHC1rDG-n) |
-| 10 | 41.4 | Stitch - Carefree Surfer | $245.00 | 102% | 3.8x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/880181598115?_skw=lorcana+Stitch+Carefree+Surfer&hash=itemcceee957a3:g:vecAAeSwvg1rFIb5) |
-| 11 | 41.3 | Ariel - Sonic Warrior | $129.99 | 93% | 4.0x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/366866939099?_skw=lorcana+Ariel+Sonic+Warrior&hash=item556af93cdb:g:bzYAAeSwZWJrF1IE) |
-| 12 | 41.0 | Mickey Mouse - Wayward Sorcerer | $349.99 | 94% | 4.5x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/820460610094?_skw=lorcana+Mickey+Mouse+Wayward+Sorcerer&hash=itembf0743622e:g:l7EAAeSwt1drGjrQ) |
-| 13 | 40.9 | Jafar - Newly Crowned | $84.99 | 94% | 9.6x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/407349654200?_skw=lorcana+Jafar+Striking+Illusionist&hash=item5ed7ee72b8:g:hekAAeSwm9Bq8ROT&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nCl6GpLxmL9UeQTjnPzX0%2BnKbiuGJI0MgxMyXCzX5d0wa80CvbITOz1Ev0ZWnCOgRtV%2FOAut3flENNPZP7%2FB24EBg28hZdI3zdreLRkt0tMOL%2BgXSpL3fttTFUtMJ1lEdpG%2BlYBk4iNz4MuMxXcUQoYj0QGhg%2BSTRb%2BBq0rsjUq1JYf4OMuSNtJopAqsmnxnkhTsUTiAh8MRGZyPttE2xbRbgSIiqBTQ6cfLUpK1HV2fgIpu6OuBXkk5MLCQmzrIXNzSCbPRwIUxjMQopU2gsUPrh7R2E8Wzlb3NuUPcN3IieQqVlkWbyfvJ4o5yBH7%2Bs%3D) |
-| 14 | 40.7 | Cinderella - Stouthearted | $40.00 | 53% | 2.9x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/840104805517?_skw=lorcana+Cinderella+Stouthearted&hash=itemc39a26048d:g:yLoAAeSwkElq73Xz) |
-| 15 | 40.7 | Olaf - Happy Passenger | $95.20 | 108% | 5.3x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/960278875396?_skw=lorcana+Olaf+Happy+Passenger&hash=itemdf9514cd04:g:lj0AAeSwTdVrGOCc) |
-| 16 | 40.6 | Mickey Mouse - Playful Sorcerer | $175.00 | 95% | 8.2x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/128209040658?_skw=lorcana+Mickey+Mouse+Playful+Sorcerer&hash=item1dd9dab512:g:LaYAAeSw8E1rAfQB) |
-| 17 | 40.5 | Elsa - Trusted Sister | $89.99 | 109% | 6.2x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/880033046057?_skw=lorcana+Elsa+Trusted+Sister&hash=itemcce60e9e29:g:DJ0AAeSwNHJq1sQZ) |
-| 18 | 40.5 | Elsa - Trusted Sister | $90.00 | 109% | 6.2x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/257838694680?_skw=lorcana+Elsa+Trusted+Sister&hash=item3c08624118:g:5MsAAeSw82Rq7eim) |
-| 19 | 40.3 | Aurora - Dreaming Guardian | $159.99 | 96% | 4.9x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/820460652076?_skw=lorcana+Aurora+Dreaming+Guardian&hash=itembf0744062c:g:yrcAAeSwoB5rGj7j) |
-| 20 | 40.3 | Aurora - Dreaming Guardian | $160.00 | 96% | 4.9x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/267846532358?_skw=lorcana+Aurora+Dreaming+Guardian&hash=item3e5ce5bd06:g:IVYAAeSw8l9q~QSn) |
-| 21 | 40.0 | Pegasus - Gift for Hercules | $34.99 | 44% | 18.4x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/327496433408?_skw=lorcana+Pegasus+Gift+for+Hercules&hash=item4c404eff00:g:VxAAAeSwKv9rFnj4) |
-| 22 | 40.0 | Pegasus - Gift for Hercules | $39.99 | 50% | 16.1x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/257732123005?_skw=lorcana+Pegasus+Gift+for+Hercules&hash=item3c0208197d:g:oSgAAeSwB7RqoIuW) |
-| 23 | 40.0 | Pegasus - Gift for Hercules | $40.27 | 50% | 15.9x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/158362908827?_skw=lorcana+Pegasus+Gift+for+Hercules&hash=item24df2a389b:g:TuQAAeSwjuhqu9RA) |
-| 24 | 40.0 | Pegasus - Gift for Hercules | $45.00 | 56% | 14.3x | - | Ask for photos: back edges not visible (sleeve/toploader or background) | [eBay](https://www.ebay.com/itm/398120850856?_skw=lorcana+Pegasus+Gift+for+Hercules&hash=item5cb1da15a8:g:JP4AAeSwNlxqQszK&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n4JwlnRhbveO5dLFF7zr93V11GHd7lTYtXiv%2Fs43Oo%2BQKj3kfHo4NWMNvnXIZypwgWrtd1%2BpsNa7HfVSglYqz%2FFcp9v7jGHFF9x1PXzhlgG9cIJUoKxCwXQb14FtUaduiSkjCQywXpbBv91bTFzth2ssXEqYF64DNvgAOTKJ8Y1ba%2FB5KJ3lmsMFALD8J9iNuEJvoiVkVUo3lVpUc0YNf0zbF1gOzF0pO1HVgXNonWa7VRw8RP9YMOb%2FpEMbFQOm%2BTqUeNuJOunol7bkxMPEhJSSmd35Ow0ZH2DOoh26H0R3xqYbvnO90LNQdxm%2BOK6lo%3D) |
-| 25 | 40.0 | Baloo - Carefree Bear | $48.00 | 65% | 6.6x | - | Passed photo check - in grading queue | [eBay](https://www.ebay.com/itm/840104831672?_skw=lorcana+Baloo+Carefree+Bear&hash=itemc39a266ab8:g:llUAAeSwdpBq73la) |
+| 1 | 50.0 | Cinderella - Ballroom Sensation | $89.99 | 44% | 11.8x | - |  | [eBay](https://www.ebay.com/itm/198740351449) |
+| 2 | 45.7 | Mufasa - Ruler of Pride Rock | $230.00 | 81% | 4.0x | - |  | [eBay](https://www.ebay.com/itm/287785584240) |
+| 3 | 44.1 | Snow White - Well Wisher | $99.99 | 86% | 5.1x | - |  | [eBay](https://www.ebay.com/itm/880185048778) |
+| 4 | 43.6 | Genie - On the Job | $115.00 | 87% | 11.5x | - |  | [eBay](https://www.ebay.com/itm/257892225195) |
+| 5 | 43.2 | Pocahontas & Meeko - Adventurous Friends | $72.45 | 88% | 4.5x | - |  | [eBay](https://www.ebay.com/itm/178502400887) |
+| 6 | 42.4 | Donald Duck - Flustered Sorcerer | $155.81 | 90% | 8.1x | - |  | [eBay](https://www.ebay.com/itm/820343945945) |
+| 7 | 42.2 | Bambi - Little Prince | $208.98 | 91% | 9.2x | - |  | [eBay](https://www.ebay.com/itm/327496577444) |
+| 8 | 41.8 | Anna - True-Hearted | $60.68 | 105% | 5.9x | - |  | [eBay](https://www.ebay.com/itm/880156033837) |
+| 9 | 41.5 | Mulan - Charging Ahead | $37.99 | 93% | 16.1x | - |  | [eBay](https://www.ebay.com/itm/407397791331) |
+| 10 | 41.4 | Stitch - Carefree Surfer | $245.00 | 102% | 3.8x | - |  | [eBay](https://www.ebay.com/itm/880181598115) |
+| 11 | 41.3 | Ariel - Sonic Warrior | $129.99 | 93% | 4.0x | - |  | [eBay](https://www.ebay.com/itm/366866939099) |
+| 12 | 41.0 | Mickey Mouse - Wayward Sorcerer | $349.99 | 94% | 4.5x | - |  | [eBay](https://www.ebay.com/itm/820460610094) |
+| 13 | 40.9 | Jafar - Newly Crowned | $84.99 | 94% | 9.6x | - |  | [eBay](https://www.ebay.com/itm/407349654200) |
+| 14 | 40.7 | Cinderella - Stouthearted | $40.00 | 53% | 2.9x | - |  | [eBay](https://www.ebay.com/itm/840104805517) |
+| 15 | 40.7 | Olaf - Happy Passenger | $95.20 | 108% | 5.3x | - |  | [eBay](https://www.ebay.com/itm/960278875396) |
+| 16 | 40.6 | Mickey Mouse - Playful Sorcerer | $175.00 | 95% | 8.2x | - |  | [eBay](https://www.ebay.com/itm/128209040658) |
+| 17 | 40.5 | Elsa - Trusted Sister | $89.99 | 109% | 6.2x | - |  | [eBay](https://www.ebay.com/itm/880033046057) |
+| 18 | 40.5 | Elsa - Trusted Sister | $90.00 | 109% | 6.2x | - |  | [eBay](https://www.ebay.com/itm/257838694680) |
+| 19 | 40.3 | Aurora - Dreaming Guardian | $159.99 | 96% | 4.9x | - |  | [eBay](https://www.ebay.com/itm/820460652076) |
+| 20 | 40.3 | Aurora - Dreaming Guardian | $160.00 | 96% | 4.9x | - |  | [eBay](https://www.ebay.com/itm/267846532358) |
+| 21 | 40.0 | Pegasus - Gift for Hercules | $34.99 | 44% | 18.4x | - |  | [eBay](https://www.ebay.com/itm/327496433408) |
+| 22 | 40.0 | Pegasus - Gift for Hercules | $39.99 | 50% | 16.1x | - |  | [eBay](https://www.ebay.com/itm/257732123005) |
+| 23 | 40.0 | Pegasus - Gift for Hercules | $40.27 | 50% | 15.9x | - |  | [eBay](https://www.ebay.com/itm/158362908827) |
+| 24 | 40.0 | Pegasus - Gift for Hercules | $45.00 | 56% | 14.3x | - |  | [eBay](https://www.ebay.com/itm/398120850856) |
+| 25 | 40.0 | Baloo - Carefree Bear | $48.00 | 65% | 6.6x | - |  | [eBay](https://www.ebay.com/itm/840104831672) |
