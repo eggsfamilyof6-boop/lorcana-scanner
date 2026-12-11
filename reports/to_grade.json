@@ -1,5 +1,5 @@
 {
- "time": "2026-12-11T02:47+00:00",
+ "time": "2026-12-11T13:17+00:00",
  "listings": [
   {
    "id": "v1|860222026276|0",
@@ -44,7 +44,7 @@
    "card": "Mickey Mouse - Best in Town",
    "card_key": "14|241|Mickey Mouse - Best in Town",
    "title": "Ravensburger Disney Lorcana Mickey Mouse Best in Town Enchanted Foil 241/204",
-   "url": "https://www.ebay.com/itm/960295254849?_skw=lorcana+Mickey+Mouse+Best+in+Town&hash=itemdf960ebb41:g:0PkAAeSwCmNrGsCN",
+   "url": "https://www.ebay.com/itm/960295254849?_skw=lorcana+Mickey+Mouse+Trumpeter&hash=itemdf960ebb41:g:0PkAAeSwCmNrGsCN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m6yLeeIoYybjNlHyhfNiLdYRqg4NtVqnFFHorEh1e5JmiFV4j54cDC3oQEW%2FY0Fa8QjLtN1a%2FLn3F6QJzHLQz72gf6a5WspvRDLn%2Fcd2BOrhFsXC3%2BJSvYPIeYFry77FiuJfNaHTgN059NG2ibHEzd1R5L%2BKmL1ipoEB%2BTmcM0Q2WDpBLPlwUoadqoMEJjeXFMZeox%2Bft8vQKXxwyQni28Q82mV6G55HbhfYzTWfLWIVEmb0Pku7nLAOKIPxKEY3ZmlQfJAvvKXab970SjHnFZF4RyIlxi3dfpzv1PBUlFuvPMmvu9vflK0s62p0mWtOU%3D",
    "total": 3000.0,
    "condition": "Ungraded",
    "seller_notes": "",
@@ -72,11 +72,47 @@
    ]
   },
   {
+   "id": "v1|820464701086|0",
+   "card": "Cinderella - Unintentional Icon",
+   "card_key": "14|242|Cinderella - Unintentional Icon",
+   "title": "Disney Lorcana CINDERELLA - Unintentional Icon ICONIC 242/204 Hyperia City NM",
+   "url": "https://www.ebay.com/itm/820464701086?_skw=lorcana+Cinderella+Unintentional+Icon&hash=itembf0781ce9e:g:4tgAAeSwrddrG3FA",
+   "total": 879.97,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "front 67/33; back 57/43, 58/42",
+   "precheck_notes": [
+    "possible back edge whitening: left, top",
+    "possible back corner whitening: top-left"
+   ],
+   "precheck_photos": [
+    {
+     "n": 1,
+     "side": "front"
+    },
+    {
+     "n": 2,
+     "side": "front"
+    },
+    {
+     "n": 3,
+     "side": "back"
+    }
+   ],
+   "photo_hash": "8473b358c602",
+   "photos": [
+    "photos/v1_820464701086_0/1.jpg",
+    "photos/v1_820464701086_0/2.jpg",
+    "photos/v1_820464701086_0/3.jpg"
+   ]
+  },
+  {
    "id": "v1|880196041429|0",
    "card": "Cinderella - Unintentional Icon",
    "card_key": "14|242|Cinderella - Unintentional Icon",
    "title": "Cinderella - Unintentional Icon (Iconic) 242/204 Hyperia City Lorcana Disney",
-   "url": "https://www.ebay.com/itm/880196041429?_skw=lorcana+Cinderella+Dream+Come+True&hash=itemccefc5bad5:g:hkIAAeSw0j9rGywM&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l7n592%2BhdXIrOfLiPY1snc2IE1GnRoOnRAEAjnx8jzmoWQjL2V%2BrGSd75HQE8pB%2FtLqfzqTLR0lzpgwpijtGQUPND36B5eCK3iHCSrsYrs1Rx73xd2VVI3bxFUGCIdaTk2Rtq0WRNyEkPCIuSj3QAqqk7JA%2FtR6tx7CKubdHTEhOCi31pdOExmr1tO3H7Qg91cssV%2BPon9fa9cDCY4Ji75fmQsD5bgdLLzgI3szc%2FP6PouEOtmos8qcpPMqsinwyXGp8NkL4GVZV2vo1P2hKQXB3OfOYYNaXvK2fa%2BYRh1LItXUsWrXqc9N5NUPCpAzmY%3D",
+   "url": "https://www.ebay.com/itm/880196041429?_skw=lorcana+Cinderella+Dream+Come+True&hash=itemccefc5bad5:g:hkIAAeSw0j9rGywM&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l7n592%2BhdXIrOfLiPY1snc2IE1GnRoOnRAEAjnx8jzmoWQjL2V%2BrGSd75HQE8pB%2FtLqfzqTLR0lzpgwpijtGQUPND36B5eCK3iHCSrsYrs1Rx73xd2VVI3bxFUGCIdaTn7zh6dNyB8k6EjJGKqijGh8VIP%2BJVwsb7POb%2FpOoedPuDvEU29T9ghAewn4qJ2yY%2FQ84q4SWe7LaYw9WOQ3JM2Vs%2F73Mh0Nx3GBnk8kGxWuuwxWcXxiB57yIoFDh9VAicUfCbJhziD13TUaUxiyTAgDNOVUZ2sUFJXi30RkvphDgveIotaxrW4s548Zj4hy6s%3D",
    "total": 800.0,
    "condition": "Ungraded",
    "seller_notes": "",
@@ -241,6 +277,34 @@
    "photos": [
     "photos/v1_801028202000_0/1.jpg",
     "photos/v1_801028202000_0/2.jpg"
+   ]
+  },
+  {
+   "id": "v1|198860905928|0",
+   "card": "Jessie - Lively Cowgirl",
+   "card_key": "12|223|Jessie - Lively Cowgirl",
+   "title": "Jessie - Lively Cowgirl (Enchanted) 223/204 Wilds Unknown Holo",
+   "url": "https://www.ebay.com/itm/198860905928?_skw=lorcana+Jessie+Lively+Cowgirl&hash=item2e4d089dc8:g:yYAAAeSwalBrG5C5",
+   "total": 99.99,
+   "condition": "Ungraded",
+   "seller_notes": "",
+   "title_flags": [],
+   "precheck": "",
+   "precheck_notes": [],
+   "precheck_photos": [
+    {
+     "n": 1,
+     "side": "front"
+    },
+    {
+     "n": 2,
+     "side": "back"
+    }
+   ],
+   "photo_hash": "9e9544364cfe",
+   "photos": [
+    "photos/v1_198860905928_0/1.jpg",
+    "photos/v1_198860905928_0/2.jpg"
    ]
   },
   {
@@ -721,7 +785,7 @@
    "card": "Belle & Beast - Certain as the Sun",
    "card_key": "13|245|Belle & Beast - Certain as the Sun",
    "title": "Belle & Beast - Certain as the Sun (Iconic) 245/204 Attack of the Vine! Holo NM",
-   "url": "https://www.ebay.com/itm/189034419988?_skw=lorcana+Belle+%26+Beast+Certain+as+the+Sun&hash=item2c03545714:g:~-IAAeSwOJdqwCFi&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7ni%2FQ4zpctmy7YncYjchS7tUbrATe%2ByosHZppGKzIx%2FuYXA48JF7ep1K8hW%2F6zjKWqWrG6rSrWgVeb9EgKzuFO6EgAUrNaAVuFicRrA%2BCZ6GO1rkpQbzYbW8YTyAKejXxqx2sPgP2%2FevhQpRdfRlTMDidxTtu04JV%2BHZ1aDPYsq2CKkZH9okpFo0sSaC2na6zrqw6tYTJ%2F289q27TEGx%2FSeer7ldl46z2%2F3fxG2wSASKw%2FyJ5nwcXND%2Fvkf5t43rre8Vbg4%2B8GMgT3S4zfhlFWnCdsajU0yyNw3CCAtbxpYOeZUyXdUQfiCXKo6Nq%2BMVih6bWq5i5GsMJ8KLZXE4dZe",
+   "url": "https://www.ebay.com/itm/189034419988?_skw=lorcana+Belle+%26+Beast+Certain+as+the+Sun&hash=item2c03545714:g:~-IAAeSwOJdqwCFi&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7ni%2FQ4zpctmy7YncYjchS7tUbrATe%2ByosHZppGKzIx%2FuYXA48JF7ep1K8hW%2F6zjKWqWrG6rSrWgVeb9EgKzuFO6EgAUrNaAVuFicRrA%2BCZ6GO1rkpQbzYbW8YTyAKejXxpFbn3zcxkBTko%2Bb3gCaCprQUqPJ9EIA88G04iLMLPqE74yXbo%2B%2FtZezcX5krY%2FleaHsbS1P0bw56BKnxEe3qua1Ws3Iy1sOc4yDxe1MD9fCB7rflts2rif4ooIqfEPCUbX%2BgpyXGuozGnXYddyWz9nRb%2BJpGWxJtDU9tgUcDl5i2sG44ujXKv9SHKHExcjIMhMJ%2FxDdi3OS4FQW8OX5Ub2",
    "total": 1150.0,
    "condition": "Ungraded",
    "seller_notes": "",
@@ -1247,62 +1311,6 @@
     "photos/v1_287768059046_0/1.jpg",
     "photos/v1_287768059046_0/2.jpg",
     "photos/v1_287768059046_0/3.jpg"
-   ]
-  },
-  {
-   "id": "v1|327426603483|0",
-   "card": "Cinderella - Unintentional Icon",
-   "card_key": "14|242|Cinderella - Unintentional Icon",
-   "title": "CINDERELLA 2026 Disney Lorcana Hyperia City Unintentional Icon Iconic #242/204",
-   "url": "https://www.ebay.com/itm/327426603483?_skw=lorcana+Cinderella+Unintentional+Icon&hash=item4c3c2579db:g:by8AAeSwRhtrDGfz",
-   "total": 1184.95,
-   "condition": "Ungraded",
-   "seller_notes": "",
-   "title_flags": [],
-   "precheck": "",
-   "precheck_notes": [],
-   "precheck_photos": [
-    {
-     "n": 1,
-     "side": "front"
-    },
-    {
-     "n": 2,
-     "side": "back"
-    }
-   ],
-   "photo_hash": "827e668603ef",
-   "photos": [
-    "photos/v1_327426603483_0/1.jpg",
-    "photos/v1_327426603483_0/2.jpg"
-   ]
-  },
-  {
-   "id": "v1|366738836979|0",
-   "card": "Cinderella - Unintentional Icon",
-   "card_key": "14|242|Cinderella - Unintentional Icon",
-   "title": "Cinderella Unintentional Icon (Iconic) 242/204 Hyperia City \u2728Holo\u2728 NM/M Lorcana",
-   "url": "https://www.ebay.com/itm/366738836979?_skw=lorcana+Cinderella+Unintentional+Icon&hash=item5563568df3:g:~~EAAeSwqz9rGHpT&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kyqGAobhGTA0vjbhml%2BqkMGPbIZ%2Fg6odNW2tBst4gTwlTcxFfU3PppcsL8F03mHtQSWeIMrN%2FUOvjKfcvn7mpwT6KYn2NhSwLyvhfDXcBaTDKtMGuK5H%2FrAu%2BANI8HxXJ4Hsvvw7a%2BtL9QFDSKUOVEwdlfN35x4mlJPZFqDMP0JMc9rIEQ6CCxKyzOt%2FnZq%2B2vM6hONFKlYASZltyC41PZTtuR3IxBPwpbRx%2FExwkZITkDa68%2F0tYUzFfgbGJxXCUhZSoBSNjiiVJI%2BNZWUormo0%2BykdutGBNLi0ETSPRce%2FaY%2FEz94rv5735TwWdjiRE%3D",
-   "total": 999.0,
-   "condition": "Ungraded",
-   "seller_notes": "",
-   "title_flags": [],
-   "precheck": "",
-   "precheck_notes": [],
-   "precheck_photos": [
-    {
-     "n": 1,
-     "side": "front"
-    },
-    {
-     "n": 2,
-     "side": "back"
-    }
-   ],
-   "photo_hash": "6acbd66f2bed",
-   "photos": [
-    "photos/v1_366738836979_0/1.jpg",
-    "photos/v1_366738836979_0/2.jpg"
    ]
   }
  ]
