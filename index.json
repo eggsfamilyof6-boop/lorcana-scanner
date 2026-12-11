@@ -1,0 +1,2895 @@
+[
+ {
+  "status": "needs_photos",
+  "id": "v1|115927575627|0",
+  "title": "Disney Lorcana Enchanted Foil Aladdin Heroic Outlaw #211/204",
+  "url": "https://www.ebay.com/itm/115927575627?_skw=lorcana+Aladdin+Heroic+Outlaw&hash=item1afdd26c4b:g:tmoAAOSwxK9lFdtf",
+  "reasons": [
+   "back edges not visible (sleeve/toploader or background)"
+  ],
+  "centering": "front 52/48",
+  "photos": [
+   {
+    "blur": 583.2,
+    "found_by": "lines",
+    "glare": 0.0,
+    "lr": 52,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 425.0,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.2577,
+     "right": 0.2096,
+     "top": 0.0
+    },
+    "edges_ok": false,
+    "found_by": "lines",
+    "glare": 0.0001,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|116047200366|0",
+  "title": "Lorcana Rise of the Floodborn Non Foil Cinderella Ballroom Sensation Rare 3/204",
+  "url": "https://www.ebay.com/itm/116047200366?_skw=lorcana+Cinderella+Ballroom+Sensation&hash=item1b04f3c06e:g:8~cAAOSwXIBlruI3",
+  "reasons": [
+   "no usable photo (whole card not found)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1206,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|116285385845|0",
+  "title": "D23 Expo EXCLUSIVE Disney Lorcana MICKEY MOUSE PLAYFUL SORCERER Promo Card + Pin",
+  "url": "https://www.ebay.com/itm/116285385845?_skw=lorcana+Mickey+Mouse+Playful+Sorcerer&hash=item1b13262c75:g:7IQAAOSwVrxmtt3E",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1346,
+     1599
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 517.3,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1199,
+     1599
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1199,
+     1599
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 104.7,
+    "found_by": "lines",
+    "glare": 0.0015,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1199,
+     1599
+    ]
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|116442950759|0",
+  "title": "Lorcana Kuzco \u2013 Temperamental Emperor 8/C1 Non-Foil Promo",
+  "url": "https://www.ebay.com/itm/116442950759?_skw=lorcana+Kuzco+Temperamental+Emperor&hash=item1b1c8a6c67:g:QXYAAOSwTJJngXMa&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nI3zu7AgFt2URcWuA3c2e8xCSGCnmN%2BhedSbyb%2BPVDAcr%2Bf4mS4F2Q%2BpsGFnWInr7NPxzmKqm%2BESxAx9ONLxSIh22%2FhRzUbsHrUJgeWBqpoIaZUTd7DimzMbMi4gHb0Gw7daJFEozsIazPbBmF55XiwuYmeWm3DbAiKh2jye3s4bvL%2BrPAoqxrrDzwrFjc%2FMAqjJGZtqf2GCCvew9VflGRTwLnOYv2Pwo0t%2FKktEckWYnJu%2FSw%2BI5UEg17c5MmWUuo0Gno6hOMR7jt8PDXlzph7DWfjSwEDa3xWCGNgqyvQ1%2Fx%2BsKx0kYyKjYVVw6pMYU%3D",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 288.6,
+    "found_by": "lines",
+    "glare": 0.0061,
+    "inside_holder": true,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1178,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|116443072142|0",
+  "title": "Disney Lorcana Continentals Baymax - Armored Companion Promo 9/C1 Non Foil",
+  "url": "https://www.ebay.com/itm/116443072142?_skw=lorcana+Baymax+Armored+Companion&hash=item1b1c8c468e:g:dwIAAOSwmANngZmL",
+  "reasons": [
+   "no usable photo (whole card not found)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1222,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117156986473|0",
+  "title": "Jasmine Fearless Princess Fabled 240/204 Enchanted Lorcana NM",
+  "url": "https://www.ebay.com/itm/117156986473?_skw=lorcana+Jasmine+Fearless+Princess&hash=item1b4719be69:g:TU0AAeSwe5lp6NMd&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kbEvkdSnHvns5Ah53DVw0wOaaajTNWMQBK0f3qlN7Zh7SH4MUudbZAxkbMtzf9S7E5EhTxO9Ng%2F3pKCiddAbcfq%2F4AmClzQc%2BKUQuThkasb1uGYyan8fRCR30rGDt7RfezggiON7Kl9nWuHt1KOVDzOhmCbwp0cvPUz%2BM17Zh25lAifk1r3FTvYUEpDItokNh1fWGyK1FHe0qFanr%2F8BqHA%2F5Qgc6nuKUNTg4GIiuTLAKhDunSMkcXC%2FlDiniZdsaSfRFsrks%2Bm3qmTW65vQ0JS2fzCGleC0pPvqLakMieiNtePZPPFM0Qr9ihz8hj%2FDI%3D",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "front 62/38",
+  "photos": [
+   {
+    "blur": 428.6,
+    "found_by": "lines",
+    "glare": 0.0014,
+    "lr": 62,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1080,
+     1440
+    ]
+   },
+   {
+    "blur": 270.9,
+    "found_by": "rembg",
+    "glare": 0.0025,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1080,
+     1440
+    ]
+   },
+   {
+    "blur": 61.0,
+    "found_by": "rembg",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1080,
+     1440
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1080,
+     1440
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1080,
+     1440
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117254876657|0",
+  "title": "Disney Lorcana Continentals Baymax - Armored Companion Promo 9/C1 Non Foil",
+  "url": "https://www.ebay.com/itm/117254876657?_skw=lorcana+Baymax+Armored+Companion&hash=item1b4cef6df1:g:WjMAAeSwWW5qM05v",
+  "reasons": [
+   "back edges not visible (sleeve/toploader or background)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 773.0,
+    "found_by": "rembg",
+    "glare": 0.0047,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 447.5,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0355,
+     "left": 0.0097,
+     "right": 0.0041,
+     "top": 0.3987
+    },
+    "edges_ok": false,
+    "found_by": "lines",
+    "glare": 0.021,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117264750791|0",
+  "title": "Hiro Hamada Armour Designer 24B/P2 Set Championship Enchanted Promo",
+  "url": "https://www.ebay.com/itm/117264750791?_skw=lorcana+Hiro+Hamada+Armor+Designer&hash=item1b4d8618c7:g:2uEAAeSwBP1qOrAT",
+  "reasons": [
+   "no usable photo (whole card not found)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117307581630|0",
+  "title": "Scar - Created by the Vine (Enchanted) 243/204 Attack of the Vine! Holo",
+  "url": "https://www.ebay.com/itm/117307581630?_skw=lorcana+Scar+Created+by+the+Vine&hash=item1b5013a4be:g:X~IAAeSwtD9qWmNq",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 419.4,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1123,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117309429615|0",
+  "title": "Disney Lorcana Enchanted Carl Fredricksen & Russell Intrepid Explorers 237/207",
+  "url": "https://www.ebay.com/itm/117309429615?_skw=lorcana+Carl+Fredricksen+%26+Russell+Intrepid+Explorers&hash=item1b502fd76f:g:30cAAeSwINxqW7lR",
+  "reasons": [
+   "back edges not visible (sleeve/toploader or background)"
+  ],
+  "centering": "front 53/47",
+  "photos": [
+   {
+    "blur": 940.2,
+    "found_by": "rembg",
+    "glare": 0.0012,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 496.3,
+    "corners": {
+     "bottom-left": 0.1779,
+     "bottom-right": 0.1684,
+     "top-left": 0.3315,
+     "top-right": 0.3881
+    },
+    "edges": {
+     "bottom": 0.125,
+     "left": 0.0613,
+     "right": 0.2362,
+     "top": 0.3269
+    },
+    "edges_ok": false,
+    "found_by": "lines",
+    "glare": 0.0167,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 708.1,
+    "found_by": "lines",
+    "glare": 0.0004,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 2494.4,
+    "found_by": "lines",
+    "glare": 0.0538,
+    "lr": 53,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117315149473|0",
+  "title": "Disney Lorcana Maleficent & Diablo Evil Incarnate 235/204 Enchanted Foil",
+  "url": "https://www.ebay.com/itm/117315149473?_skw=lorcana+Maleficent+Mistress+of+All+Evil&hash=item1b50871ea1:g:P3IAAeSwJaRqX9-k&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mK51uSogzwpAWP422NHPFaYKKiifJkzes3IfXzIZRNpP81F7869ZMgtczMiZTgSs0vY4BocZmqmQWbHEFk58wvqjxLNV3rkloL3WWG%2Fyn47XEnkuy31IoTXw6VMgG2DTpICxaqYmmuvfGv4aPssgAbfA163dbc9uuR5d9xA6Lxi4PMoSBCB1rZEjTjsp9M6altPjdqQ28eofGmZxMixGAlySJcHyGYRDR9fSh%2FD4v3fBfi0tbrIOJRXfDfReBmo5lOh82bNsEC4eY2SeC%2FM05jPrUbkI5PcJ6G7DGjN%2FNFK5LscBZZjmWVdBpRjj7Nz%2FchkFyBmriFok4vBCK7R6ZV",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 155.3,
+    "found_by": "lines",
+    "glare": 0.0042,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1500,
+     1500
+    ]
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117316602563|0",
+  "title": "Tinker Bell Giant Fairy 11/P3 Promo Foil Fabled Lorcana Sealed (B)",
+  "url": "https://www.ebay.com/itm/117316602563?_skw=lorcana+Tinker+Bell+Giant+Fairy&hash=item1b509d4ac3:g:IWkAAeSwpx9qYOba",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 392.6,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117349203857|0",
+  "title": "Disney Lorcana Rapunzel & Flynn Rider Unlikely Pair Enchanted ",
+  "url": "https://www.ebay.com/itm/117349203857?_skw=lorcana+Rapunzel+%26+Flynn+Rider+Unlikely+Pair&hash=item1b528ebf91:g:0i0AAeSwgvRqeORg",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "front 62/38",
+  "photos": [
+   {
+    "blur": 1945.5,
+    "found_by": "lines",
+    "glare": 0.0021,
+    "lr": 62,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 47.5,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 234.0,
+    "found_by": "lines",
+    "glare": 0.0002,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117350682910|0",
+  "title": "2026 Disney Lorcanca 233/204 The Leviathan Guardian Of Atlantis Enchanted",
+  "url": "https://www.ebay.com/itm/117350682910?_skw=lorcana+The+Leviathan+Guardian+of+Atlantis&hash=item1b52a5511e:g:o~AAAeSwJoxqefKr",
+  "reasons": [
+   "no usable photo (photo too small)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     583,
+     794
+    ],
+    "why": "photo too small"
+   },
+   {
+    "ok": false,
+    "size": [
+     594,
+     792
+    ],
+    "why": "photo too small"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117351157057|0",
+  "title": "Lorcana Merida - Wisp Conjurer (Enchanted) 231/207 Attack of the Vine!",
+  "url": "https://www.ebay.com/itm/117351157057?_skw=lorcana+Merida+Wisp+Conjurer&hash=item1b52ac8d41:g:B3MAAeSwOjlqemFS",
+  "reasons": [
+   "back edges not visible (sleeve/toploader or background)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 275.6,
+    "found_by": "lines",
+    "glare": 0.0009,
+    "inside_holder": true,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "blur": 56.2,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0237,
+     "top-left": 0.3674,
+     "top-right": 0.248
+    },
+    "edges": {
+     "bottom": 0.011,
+     "left": 0.207,
+     "right": 0.3787,
+     "top": 0.0707
+    },
+    "edges_ok": false,
+    "found_by": "lines",
+    "glare": 0.0117,
+    "inside_holder": true,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1600,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117360291667|0",
+  "title": "RARE! D23 Expo Lorcana Woody Leader Of  The Toys Promo Card, Pin & Booster packs",
+  "url": "https://www.ebay.com/itm/117360291667?_skw=lorcana+Woody+Leader+of+the+Toys&hash=item1b5337ef53:g:Z~IAAeSwoUJqf~Qe",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 208.5,
+    "found_by": "lines",
+    "glare": 0.0002,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1450,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117362103638|0",
+  "title": "Disney Lorcana D23 2026 Exclusive Promo Woody Leader of the Toys IN HAND ",
+  "url": "https://www.ebay.com/itm/117362103638?_skw=lorcana+Woody+Leader+of+the+Toys&hash=item1b53539556:g:DnwAAeSwsZdqgVIt",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 33.9,
+    "found_by": "rembg",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 85.4,
+    "found_by": "rembg",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117363443348|0",
+  "title": "The Madrigal Family Every Generation 230/207 Enchanted Disney Lorcana",
+  "url": "https://www.ebay.com/itm/117363443348?_skw=lorcana+The+Madrigal+Family+Every+Generation&hash=item1b53680694:g:J5UAAeSwL8lqglRh",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 532.5,
+    "found_by": "rembg",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1066
+    ]
+   },
+   {
+    "blur": 33.6,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.011,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "rembg",
+    "glare": 0.0,
+    "inside_holder": true,
+    "lr": 51,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1600,
+     1066
+    ],
+    "tb": 63
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117365555074|0",
+  "title": "2026 Disney Lorcana D23 Expo Woody Leader of the Toys 9/D23 Foil Promo Card",
+  "url": "https://www.ebay.com/itm/117365555074?_skw=lorcana+Woody+Leader+of+the+Toys&hash=item1b53883f82:g:I80AAeSwie9qg8y0",
+  "reasons": [
+   "no clear back photo"
+  ],
+  "centering": "front 51/49",
+  "photos": [
+   {
+    "blur": 869.4,
+    "found_by": "rembg",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "blur": 402.2,
+    "found_by": "rembg",
+    "glare": 0.0,
+    "lr": 51,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1462,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1162,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     894,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1111,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "needs_photos",
+  "id": "v1|117370632708|0",
+  "title": "Disney D23 Lorcana Promo Card Mad Hatter Unruly Eccentric",
+  "url": "https://www.ebay.com/itm/117370632708?_skw=lorcana+Mad+Hatter+Unruly+Eccentric&hash=item1b53d5ba04:g:WeYAAeSwMf5qh4XE",
+  "reasons": [
+   "no usable photo (photo too small)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     565,
+     800
+    ],
+    "why": "photo too small"
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117267249098|0",
+  "title": "Disney Lorcana Rise Of The Floodborn Lady Tremaine, Imperious Queen - Enchanted",
+  "url": "https://www.ebay.com/itm/117267249098?_skw=lorcana+Lady+Tremaine+Imperious+Queen&hash=item1b4dac37ca:g:K5UAAeSwvqtqPIbF",
+  "reasons": [],
+  "centering": "back 80/20, 51/49",
+  "photos": [
+   {
+    "blur": 367.2,
+    "found_by": "rembg",
+    "glare": 0.0022,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1199,
+     1599
+    ]
+   },
+   {
+    "blur": 686.5,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0105,
+     "top-left": 0.2762,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.003,
+     "left": 0.0806,
+     "right": 0.0619,
+     "top": 0.0593
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0078,
+    "lr": 80,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1199,
+     1599
+    ],
+    "tb": 51
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117267252813|0",
+  "title": "Shere Khan - Menacing Predator (Enchanted) 212/204 Rise of the Floodborn Holo",
+  "url": "https://www.ebay.com/itm/117267252813?_skw=lorcana+Shere+Khan+Menacing+Predator&hash=item1b4dac464d:g:FaIAAeSwKXpqPIfD",
+  "reasons": [],
+  "centering": "back 64/36, 78/22",
+  "photos": [
+   {
+    "blur": 918.0,
+    "found_by": "lines",
+    "glare": 0.0027,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1199,
+     1599
+    ]
+   },
+   {
+    "blur": 1351.9,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0184,
+     "top-left": 0.3122,
+     "top-right": 0.0054
+    },
+    "edges": {
+     "bottom": 0.0075,
+     "left": 0.1043,
+     "right": 0.0893,
+     "top": 0.0951
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0112,
+    "lr": 64,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1199,
+     1599
+    ],
+    "tb": 78
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117267257297|0",
+  "title": "Disney Lorcana Azurite Sea Yzma Conniving Chemist Enchanted 209/204",
+  "url": "https://www.ebay.com/itm/117267257297?_skw=lorcana+Yzma+Conniving+Chemist&hash=item1b4dac57d1:g:x6oAAeSwZVNqPIhs",
+  "reasons": [],
+  "centering": "front 68/32; back 77/23, 77/23",
+  "photos": [
+   {
+    "blur": 264.2,
+    "found_by": "lines",
+    "glare": 0.0012,
+    "lr": 68,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1199,
+     1599
+    ]
+   },
+   {
+    "blur": 1091.5,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0658,
+     "top-left": 0.3702,
+     "top-right": 0.0108
+    },
+    "edges": {
+     "bottom": 0.1285,
+     "left": 0.1907,
+     "right": 0.0785,
+     "top": 0.0203
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0073,
+    "lr": 77,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1199,
+     1599
+    ],
+    "tb": 77
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117267261074|0",
+  "title": "Disney Lorcana Minnie Mouse Musketeer Champion Enchanted",
+  "url": "https://www.ebay.com/itm/117267261074?_skw=lorcana+Minnie+Mouse+Musketeer+Champion&hash=item1b4dac6692:g:4ioAAeSwQMRqPIkI",
+  "reasons": [],
+  "centering": "back 54/46, 84/16",
+  "photos": [
+   {
+    "blur": 1051.0,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 418.5,
+    "corners": {
+     "bottom-left": 0.0135,
+     "bottom-right": 0.0,
+     "top-left": 0.0414,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0036,
+     "left": 0.0519,
+     "right": 0.0037,
+     "top": 0.0039
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0,
+    "lr": 54,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 84
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117297334879|0",
+  "title": "Tinker Bell Giant Fairy 11/P3 Promo Glimmer Foil Lorcana Fabled",
+  "url": "https://www.ebay.com/itm/117297334879?_skw=lorcana+Tinker+Bell+Giant+Fairy&hash=item1b4f774a5f:g:K9UAAeSw149qUvYs&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n5V7dvrESlyEHmHNE1bUzV0Th5PGkGpsg5Xoxx0tsexOJCFnEF9y8vRJLWkPvWLMPlkkx2hNRw8Nl6Q7Ff6hO48H2iILrDr6jJqa7eegWf1A%2BHZPpzWNOgLLoiyBzQkPcqOwzqMpl8oLU7AyfGCHpAadw77od8kR2e8oMfEoMehgKqQ2yjjrwjgYLKMpQuHzismR00%2BbmJlLhWP1PEW4HKI4wLgf8s2p6o2wAiHS%2FAFPLYjf6efDbMfYgb2H6PrCXJTFyK9zqcF6gNO3jJpwqTsMH2NX3rv0SAQGpE8lA3unHU2tF7%2BLyE0IVj9sFf%2F5s%3D",
+  "reasons": [],
+  "centering": "back 52/48, 77/23",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 112.1,
+    "corners": {
+     "bottom-left": 0.1914,
+     "bottom-right": 0.5105,
+     "top-left": 0.0249,
+     "top-right": 0.0108
+    },
+    "edges": {
+     "bottom": 0.1074,
+     "left": 0.0207,
+     "right": 0.0,
+     "top": 0.2258
+    },
+    "edges_ok": true,
+    "found_by": "rembg",
+    "glare": 0.0001,
+    "lr": 52,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 77
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1200
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1200
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 70.6,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117307580744|0",
+  "title": "Sulley & Boo - Scare Buddies (Enchanted) 229/204 Attack of the Vine! Holo",
+  "url": "https://www.ebay.com/itm/117307580744?_skw=lorcana+Sulley+%26+Boo+Scare+Buddies&hash=item1b5013a148:g:jcAAAeSwgPtqWl-K",
+  "reasons": [],
+  "centering": "back 61/39, 74/26",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1123,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 89.5,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0053,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0,
+    "lr": 61,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 74
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117316609213|0",
+  "title": "Tinker Bell Giant Fairy 11/P3 Promo Foil Fabled Lorcana Sealed (C)",
+  "url": "https://www.ebay.com/itm/117316609213?_skw=lorcana+Tinker+Bell+Giant+Fairy&hash=item1b509d64bd:g:uZIAAeSwPAZqYOdg",
+  "reasons": [],
+  "centering": "back 69/31, 73/27",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 389.3,
+    "found_by": "lines",
+    "glare": 0.0067,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 240.7,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0371,
+     "right": 0.0349,
+     "top": 0.0015
+    },
+    "edges_ok": true,
+    "found_by": "rembg",
+    "glare": 0.004,
+    "lr": 69,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1600,
+     1600
+    ],
+    "tb": 73
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117322159844|0",
+  "title": "Merida Wisp Conjurer Enchanted 231/207 Attack Of The Vine Disney Lorcana",
+  "url": "https://www.ebay.com/itm/117322159844?_skw=lorcana+Merida+Wisp+Conjurer&hash=item1b50f216e4:g:McMAAeSwmkxqZSzi",
+  "reasons": [],
+  "centering": "back 54/46, 51/49",
+  "photos": [
+   {
+    "blur": 202.4,
+    "found_by": "rembg",
+    "glare": 0.0001,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 58.1,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0004,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0038,
+    "lr": 54,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 51
+   },
+   {
+    "blur": 651.1,
+    "found_by": "lines",
+    "glare": 0.0077,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117336714954|0",
+  "title": "Disney Lorcana Archimedes Enchanted Holo Card 208/204 Shimmering Skies",
+  "url": "https://www.ebay.com/itm/117336714954?_skw=lorcana+Archimedes+Electrified+Owl&hash=item1b51d02eca:g:T9wAAeSwUXxqb3Or",
+  "reasons": [],
+  "centering": "back 61/39, 68/32",
+  "photos": [
+   {
+    "blur": 808.1,
+    "found_by": "rembg",
+    "glare": 0.0018,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 377.8,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.2105,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0227,
+     "top": 0.0677
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0139,
+    "lr": 61,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 68
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117349226569|0",
+  "title": "Wilds Unknown #239/204 Mrs. Incredible",
+  "url": "https://www.ebay.com/itm/117349226569?_skw=lorcana+Mrs.+Incredible+Determined+Rescuer&hash=item1b528f1849:g:oz0AAeSwdixqeO1p",
+  "reasons": [],
+  "centering": "back 60/40",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     754,
+     1035
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 283.4,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0097,
+    "lr": 60,
+    "ok": true,
+    "side": "back",
+    "size": [
+     750,
+     1027
+    ]
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117359623403|0",
+  "title": "Attack of the Vine! #235/207 Maleficent & Diablo",
+  "url": "https://www.ebay.com/itm/117359623403?_skw=lorcana+Maleficent+%26+Diablo+Evil+Incarnate&hash=item1b532dbceb:g:98oAAeSwEx9qf3Fj",
+  "reasons": [],
+  "centering": "back 53/47, 51/49",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     758,
+     1035
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 281.1,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0093,
+    "lr": 53,
+    "ok": true,
+    "side": "back",
+    "size": [
+     750,
+     1031
+    ],
+    "tb": 51
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117360193282|0",
+  "title": "IN HAND Disney Lorcana D23 2026 Exclusive Promo Woody Leader of the Toys Card",
+  "url": "https://www.ebay.com/itm/117360193282?_skw=lorcana+Woody+Leader+of+the+Toys&hash=item1b53366f02:g:60QAAeSwTF5qf90Y",
+  "reasons": [],
+  "centering": "back 71/29, 56/44",
+  "photos": [
+   {
+    "blur": 282.3,
+    "found_by": "lines",
+    "glare": 0.0045,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 151.3,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.1671
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0071,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0089,
+    "lr": 71,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 56
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117368526077|0",
+  "title": "Mulan Elite Archer 4/CC1 - Disney Lorcana TCG - Heroines Edition - Park Promo NM",
+  "url": "https://www.ebay.com/itm/117368526077?_skw=lorcana+Mulan+Elite+Archer&hash=item1b53b594fd:g:4fkAAeSwicVqhgL1",
+  "reasons": [],
+  "centering": "back 53/47, 59/41",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 337.7,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0005,
+    "lr": 53,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 59
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117368544635|0",
+  "title": "Prince Naveen Ukulele Player 205/204 - Disney Lorcana TCG - Enchanted NM",
+  "url": "https://www.ebay.com/itm/117368544635?_skw=lorcana+Prince+Naveen+Ukulele+Player&hash=item1b53b5dd7b:g:mdAAAeSw0yNqhgVE",
+  "reasons": [],
+  "centering": "back 51/49, 51/49",
+  "photos": [
+   {
+    "blur": 686.6,
+    "found_by": "rembg",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 314.6,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0013,
+    "lr": 51,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 51
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117377165921|0",
+  "title": "Mufasa - Ruler of Pride Rock 217/204 - Disney Lorcana TCG - Enchanted NM",
+  "url": "https://www.ebay.com/itm/117377165921?_skw=lorcana+Mufasa+Ruler+of+Pride+Rock&hash=item1b54396a61:g:T~IAAeSwBD9qjc1O",
+  "reasons": [],
+  "centering": "back 50/50, 59/41",
+  "photos": [
+   {
+    "blur": 1206.5,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 561.9,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0003,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0036,
+    "lr": 50,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 59
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117389454732|0",
+  "title": "Disney Lorcana Buzz Lightyear - Jungle Ranger Foil 241/204 English Iconic",
+  "url": "https://www.ebay.com/itm/117389454732?_skw=lorcana+Buzz+Lightyear+Jungle+Ranger&hash=item1b54f4ed8c:g:EHQAAeSwUXpqlnb~",
+  "reasons": [],
+  "centering": "front 65/35; back 84/16, 64/36",
+  "photos": [
+   {
+    "blur": 601.3,
+    "found_by": "rembg",
+    "glare": 0.0002,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 165.7,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.1602,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0964,
+     "right": 0.0,
+     "top": 0.0507
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0131,
+    "lr": 84,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 64
+   },
+   {
+    "blur": 165.7,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.1602,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0964,
+     "right": 0.0,
+     "top": 0.0507
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0131,
+    "lr": 84,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 64
+   },
+   {
+    "blur": 601.3,
+    "found_by": "rembg",
+    "glare": 0.0002,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 1015.0,
+    "found_by": "lines",
+    "glare": 0.0004,
+    "lr": 65,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117403276468|0",
+  "title": "Disney Lorcana Attack of the Vine! Meilin Lee Enchanted 240/207",
+  "url": "https://www.ebay.com/itm/117403276468?_skw=lorcana+Meilin+Lee+Popular+Red+Panda&hash=item1b55c7d4b4:g:qaMAAeSwbWFqoLE2",
+  "reasons": [],
+  "centering": "back 56/44",
+  "photos": [
+   {
+    "blur": 481.5,
+    "found_by": "lines",
+    "glare": 0.0003,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1152,
+     1600
+    ]
+   },
+   {
+    "blur": 558.7,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0028,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0,
+    "lr": 56,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1132,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117459269572|0",
+  "title": "Mike Wazowski - Heroic Climber (Enchanted) 226/207 Attack of the Vine! Holo",
+  "url": "https://www.ebay.com/itm/117459269572?_skw=lorcana+Mike+Wazowski+Heroic+Climber&hash=item1b591e37c4:g:5tsAAeSwjO1qym6i",
+  "reasons": [],
+  "centering": "front 69/31; back 51/49, 63/37",
+  "photos": [
+   {
+    "blur": 1787.1,
+    "found_by": "lines",
+    "glare": 0.0056,
+    "lr": 69,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1232,
+     1600
+    ]
+   },
+   {
+    "blur": 899.5,
+    "found_by": "lines",
+    "glare": 0.0025,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1068,
+     1600
+    ]
+   },
+   {
+    "blur": 669.8,
+    "found_by": "lines",
+    "glare": 0.0005,
+    "ok": true,
+    "side": "front",
+    "size": [
+     996,
+     1600
+    ]
+   },
+   {
+    "blur": 1824.5,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0172,
+     "right": 0.0004,
+     "top": 0.0003
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.011,
+    "lr": 51,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1262,
+     1600
+    ],
+    "tb": 63
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117469865685|0",
+  "title": "Disney Lorcana Beast Relentless 210/204 Enchanted Foil Rise of the Floodborn NM",
+  "url": "https://www.ebay.com/itm/117469865685?_skw=lorcana+Beast+Relentless&hash=item1b59bfe6d5:g:u6oAAeSwj1lq0n4H&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lU8KjZkba3j62plZw0inSV9PTBFQE1VpgIpNbQ7sJ2c%2F12n5p48LnWXHTlkLZqRENhX2nzcXa6sNBh1XwmMC0PS7ZIyLhMZgf8yPEmayybkEHhYYvMUy882jtTrEX5GmqdaRfTe3mn7M3rQGkQlK1WeWRgWA03OW6%2BWuK8t0dliRA6lwnTQNoIa9qVUGPHl2ZR77w%2FQURc9XzG1g2LigVXrBCuAPApobvmpr0%2BnF%2F9V9PxOfIcJ%2BqdDdS3AmPPrSEpLGzCJCC0WcH2jI7POotbD5Sj1bsCYzzt3MOnByEuRXM7Jv3Qy5RsBDfYCs%2B6R2A%3D",
+  "reasons": [],
+  "centering": "back 84/16, 56/44",
+  "photos": [
+   {
+    "blur": 675.5,
+    "found_by": "lines",
+    "glare": 0.0026,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1204,
+     1600
+    ]
+   },
+   {
+    "blur": 687.7,
+    "corners": {
+     "bottom-left": 0.0027,
+     "bottom-right": 0.0289,
+     "top-left": 0.0,
+     "top-right": 0.0323
+    },
+    "edges": {
+     "bottom": 0.0412,
+     "left": 0.0008,
+     "right": 0.0205,
+     "top": 0.011
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.003,
+    "lr": 84,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1204,
+     1600
+    ],
+    "tb": 56
+   }
+  ]
+ },
+ {
+  "status": "pass",
+  "id": "v1|117482146096|0",
+  "title": "Meilin Lee - Popular Red Panda (Enchanted) 240/207 Attack of the Vine! Holo",
+  "url": "https://www.ebay.com/itm/117482146096?_skw=lorcana+Meilin+Lee+Popular+Red+Panda&hash=item1b5a7b4930:g:m9IAAeSwVxNq2tqy&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kfvux1sbDNgCUQBm06EPV14DMIUpcbsjqVsGHxpGK7XTZS2v4YObQ2DuTAEs1bsHwaqKX%2BLEo1qTmuny9GGvB9ln05%2FCVSVhBOiQO7i5%2FNU9jb5hC2ZtKS68mGdEUu8tclydfdHARHxo7jPwzrdzoqONZRXqJi76U9WdeqWZwHbcNkHigISJK45ncSsEtdXf6nt9siBQBIfszYAVzqy3h24BLyfbkUuUOA6DFmQi9Me1tosx22mYwPg%2FaaZu6nlEVNJQ1oLuGZlRyvIVuB%2FVMi9wETgU65RJvoicQ2d1yXyL%2FX4z3xbWDcEAdFWqSqcJM%3D",
+  "reasons": [],
+  "centering": "back 55/45, 66/34",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1166,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 226.5,
+    "found_by": "lines",
+    "glare": 0.0045,
+    "ok": true,
+    "side": "front",
+    "size": [
+     844,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     910,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 675.5,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0076,
+    "lr": 55,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1198,
+     1600
+    ],
+    "tb": 66
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|117366696992|0",
+  "title": "Mulan Charging Ahead 3/C2 - Disney Lorcana TCG - Foil Promo NM Never Played",
+  "url": "https://www.ebay.com/itm/117366696992?_skw=lorcana+Mulan+Charging+Ahead&hash=item1b5399ac20:g:Ar0AAeSwvEZqhLA4",
+  "reasons": [
+   "title says played"
+  ],
+  "centering": "back 51/49, 54/46",
+  "photos": [
+   {
+    "blur": 938.3,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 483.3,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0015,
+    "lr": 51,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 54
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|127695173605|0",
+  "title": "Cinderella Ballroom Sensation 3/204 Rare Disney Lorcana Floodborn Non-Foil",
+  "url": "https://www.ebay.com/itm/127695173605?_skw=lorcana+Cinderella+Ballroom+Sensation&hash=item1dbb39b7e5:g:LPwAAOSwjr9l1-cM",
+  "reasons": [
+   "back left/right off-center 81/19"
+  ],
+  "centering": "back 81/19, 73/27",
+  "photos": [
+   {
+    "blur": 778.5,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1180,
+     1600
+    ]
+   },
+   {
+    "blur": 268.1,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0032,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0,
+    "lr": 81,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1188,
+     1600
+    ],
+    "tb": 73
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1440
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1388
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1406,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1402,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|127882064142|0",
+  "title": "Tinker Bell Giant Fairy 11/P3 Glimmer Foil Promo Fabled Disney Lorcana",
+  "url": "https://www.ebay.com/itm/127882064142?_skw=lorcana+Tinker+Bell+Giant+Fairy&hash=item1dc65d710e:g:fOQAAeSwyBBqtLfC",
+  "reasons": [
+   "back left/right off-center 85/15"
+  ],
+  "centering": "front 53/47; back 85/15, 56/44",
+  "photos": [
+   {
+    "blur": 609.8,
+    "found_by": "rembg",
+    "glare": 0.006,
+    "lr": 53,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "blur": 103.8,
+    "corners": {
+     "bottom-left": 0.0162,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0003,
+     "left": 0.0,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0118,
+    "inside_holder": true,
+    "lr": 85,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1600,
+     1600
+    ],
+    "tb": 56
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|128029591213|0",
+  "title": "Damaged Bend/Warp Maleficent & Diablo - Evil Incarnate (Enchanted) 235 Holo DMG",
+  "url": "https://www.ebay.com/itm/128029591213?_skw=lorcana+Maleficent+%26+Diablo+Evil+Incarnate&hash=item1dcf2886ad:g:U74AAeSwUulqgdKQ",
+  "reasons": [
+   "title says damaged, warp"
+  ],
+  "centering": "back 73/27, 75/25",
+  "photos": [
+   {
+    "blur": 3486.9,
+    "found_by": "rembg",
+    "glare": 0.0208,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 479.3,
+    "corners": {
+     "bottom-left": 0.0108,
+     "bottom-right": 0.0,
+     "top-left": 0.1022,
+     "top-right": 0.0647
+    },
+    "edges": {
+     "bottom": 0.0486,
+     "left": 0.1463,
+     "right": 0.1562,
+     "top": 0.0931
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0175,
+    "lr": 73,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 75
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|128140676306|0",
+  "title": "Rapunzel - Gifted with Healing (4/179) Disney Lorcana Promo Cards LP - Promo",
+  "url": "https://www.ebay.com/itm/128140676306?_skw=lorcana+Rapunzel+Gifted+with+Healing&hash=item1dd5c78cd2:g:ueUAAeSwSg1q02Jf",
+  "reasons": [
+   "title says lp",
+   "no usable photo (photo too small)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     500,
+     706
+    ],
+    "why": "photo too small"
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|137431611577|0",
+  "title": "Disney Lorcana Shimmering Skies 212 Scar, Vengeful Lion - ENCHANTED FOIL",
+  "url": "https://www.ebay.com/itm/137431611577?_skw=lorcana+Scar+Vengeful+Lion&hash=item1fff8ff8b9:g:xa8AAeSw9AZqNM1N",
+  "reasons": [
+   "no clear back photo",
+   "front off-center 66/34"
+  ],
+  "centering": "front 66/34",
+  "photos": [
+   {
+    "blur": 248.4,
+    "found_by": "lines",
+    "glare": 0.0,
+    "inside_holder": true,
+    "lr": 66,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|137431619593|0",
+  "title": "Disney Lorcana Azurite Sea 208 Rafiki, Ethereal Guide - ENCHANTED FOIL",
+  "url": "https://www.ebay.com/itm/137431619593?_skw=lorcana+Rafiki+Ethereal+Guide&hash=item1fff901809:g:arUAAeSwIVVqNM4E",
+  "reasons": [
+   "no clear back photo",
+   "front off-center 66/34"
+  ],
+  "centering": "front 66/34",
+  "photos": [
+   {
+    "blur": 625.8,
+    "found_by": "lines",
+    "glare": 0.0,
+    "lr": 66,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|137809573277|0",
+  "title": "Prince Naveen - Ukulele Player (Enchanted) 205/204 Shimmering Skies Holo",
+  "url": "https://www.ebay.com/itm/137809573277?_skw=lorcana+Prince+Naveen+Ukulele+Player&hash=item201617359d:g:xcUAAeSwOJ1qwXSk",
+  "reasons": [
+   "no clear back photo",
+   "front off-center 63/37"
+  ],
+  "centering": "front 63/37",
+  "photos": [
+   {
+    "blur": 1217.4,
+    "found_by": "rembg",
+    "glare": 0.0005,
+    "lr": 63,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|137826352324|0",
+  "title": "Lorcana Card D23 2024 PROMO MICKEY MOUSE PLAYFUL SORCERER 07/D23 Limited",
+  "url": "https://www.ebay.com/itm/137826352324?_skw=lorcana+Mickey+Mouse+Wayward+Sorcerer&hash=item2017173cc4:g:ao4AAeSw~jZqyBU1&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lgHXOqUvM8s5qMD54DtEIZ3kmqEAwP7vBba4%2BA4ZfSdAnXClah7NXLR4%2FbgaytVQFp5rAzV2BUhY1J06gq6JMKgti0%2F0mehIjVhOY1ER8XNA%2FK%2Fs8KSUV5d5pFqMeOCpAxT286n3DscvKiGSCrfamvUO9%2BY669GjNhp6%2BoylaV8VG%2BOcqvZJJXoRKNxos1se9jf%2F8W8Tueul8BECGxwrJNKj4tMec05c9GUeVsibkocDdYVHMxuiJqUhN35Iwqugh1KF1Jn1oUR5bVTmQNoGOm%2B4sxCelZwn3Vx2GHNjn%2BXjw4%2BiAKr6pwzTqsBLhp2zw%3D",
+  "reasons": [
+   "back top/bottom off-center 79/21"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 279.3,
+    "found_by": "lines",
+    "glare": 0.0004,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "blur": 68.9,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0,
+     "left": 0.0,
+     "right": 0.0028,
+     "top": 0.0015
+    },
+    "edges_ok": true,
+    "found_by": "rembg",
+    "glare": 0.0008,
+    "inside_holder": true,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1600,
+     1600
+    ],
+    "tb": 79
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|137956120564|0",
+  "title": "Hades - King of Olympus (Enchanted) 205/204 The First Chapter Holo(Never played)",
+  "url": "https://www.ebay.com/itm/137956120564?_skw=lorcana+Hades+King+of+Olympus&hash=item201ed357f4:g:r2sAAeSwTslq1toR&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nx%2FeV9kJLA0OUVGg%2Fv9yWMqajvlblDl%2BeFRxHQsm6xYp2CXiAqxoAUjaNbHzNHz5wT%2BMiCH%2FUaQB92i9HzIEbOd5wfNzY8uLipEBiivdWD9KcI0t5bYQQajrMfCuTGXy7YqSZry9jyhiaigQizCNtiwpj%2BK9FiItfwP6gqJBlzNPjnw9YIxWZZUqxRfqMMKm86Vx0iX%2BKqZmxdEbfIMIJ7MfOSilby4YUv77dsCZWXm9XINUml51d1xxrxNjTKOQ%2FLTFIeiO1yQVvQUFkShUN%2FyKpJ3fGPmMByWTEKU1eGplxvSrqryDn2e%2BMjrSVvFu8%3D",
+  "reasons": [
+   "title says played",
+   "back edges not visible (sleeve/toploader or background)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 329.4,
+    "found_by": "rembg",
+    "glare": 0.0044,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "blur": 65.9,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.8086
+    },
+    "edges": {
+     "bottom": 0.0039,
+     "left": 0.0067,
+     "right": 0.0866,
+     "top": 0.4441
+    },
+    "edges_ok": false,
+    "found_by": "rembg",
+    "glare": 0.0121,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|137970547177|0",
+  "title": "Holofoil - Belle & Beast - Certain as the Sun (Iconic) - 245/207 / NM / English",
+  "url": "https://www.ebay.com/itm/137970547177?_skw=lorcana+Belle+%26+Beast+Certain+as+the+Sun&hash=item201faf79e9:g:~VQAAeSwD5RrG5e8",
+  "reasons": [
+   "no clear back photo",
+   "front off-center 66/34"
+  ],
+  "centering": "front 66/34",
+  "photos": [
+   {
+    "blur": 142.3,
+    "found_by": "lines",
+    "glare": 0.0004,
+    "lr": 66,
+    "ok": true,
+    "side": "front",
+    "size": [
+     715,
+     1000
+    ]
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|137970547525|0",
+  "title": "Holofoil - Cinderella - Melody Weaver (Enchanted) - 205/204 / LP / English",
+  "url": "https://www.ebay.com/itm/137970547525?_skw=lorcana+Cinderella+Melody+Weaver&hash=item201faf7b45:g:73kAAeSwnqJrGkfM",
+  "reasons": [
+   "title says lp",
+   "no usable photo (whole card not found)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1145,
+     1600
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|147651821306|0",
+  "title": "\ud83c\udff9MERIDA - FORMIDABLE ARCHER (ICONIC) LORCANA WILDS UNKNOWN 242/204 ICONIC LP \ud83c\udfaf",
+  "url": "https://www.ebay.com/itm/147651821306?_skw=lorcana+Merida+Formidable+Archer&hash=item2260bbfefa:g:9cQAAeSwlYBq3pES",
+  "reasons": [
+   "title says lp",
+   "back edges not visible (sleeve/toploader or background)"
+  ],
+  "centering": "front 55/45",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     635,
+     867
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 303.3,
+    "corners": {
+     "bottom-left": 0.2453,
+     "bottom-right": 0.5342,
+     "top-left": 0.9917,
+     "top-right": 0.8437
+    },
+    "edges": {
+     "bottom": 0.221,
+     "left": 0.2445,
+     "right": 0.1926,
+     "top": 0.9672
+    },
+    "edges_ok": false,
+    "found_by": "lines",
+    "glare": 0.0165,
+    "ok": true,
+    "side": "back",
+    "size": [
+     624,
+     833
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1200
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 1407.1,
+    "found_by": "lines",
+    "glare": 0.0024,
+    "lr": 55,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1600,
+     1200
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1200
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1600,
+     1200
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|147657966945|0",
+  "title": "Mrs. Incredible - Determined Rescuer (239/263) lrc12 LP FOIL- Enchanted",
+  "url": "https://www.ebay.com/itm/147657966945?_skw=lorcana+Mrs.+Incredible+Determined+Rescuer&hash=item226119c561:g:hp0AAeSwrKRq5IWo",
+  "reasons": [
+   "title says lp",
+   "no usable photo (whole card not found)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     625,
+     874
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|168480004348|0",
+  "title": "2024 DISNEY D23 EXPO LORCANA MICKEY PLAYFUL SORCERER PROMO",
+  "url": "https://www.ebay.com/itm/168480004348?_skw=lorcana+Mickey+Mouse+Playful+Sorcerer&hash=item273a30d8fc:g:0qwAAeSwCDFph2uV",
+  "reasons": [
+   "back top/bottom off-center 81/19"
+  ],
+  "centering": "back 65/35, 81/19",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 152.7,
+    "corners": {
+     "bottom-left": 0.0431,
+     "bottom-right": 0.0,
+     "top-left": 0.0193,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0003,
+     "left": 0.0233,
+     "right": 0.0,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "rembg",
+    "glare": 0.0015,
+    "lr": 65,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 81
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|168797971312|0",
+  "title": "Disney Lorcana Baymax Amped Up Enchanted 237/204 Hyperia City Foil Big Hero 6 LP",
+  "url": "https://www.ebay.com/itm/168797971312?_skw=lorcana+Baymax+Amped+Up&hash=item274d24a370:g:9QMAAeSwrF1q0sP7&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kUlsGCBmkIFcqDg9DXRsggCS%2BTYOLS3MMxPwxwXxbk1DCyQ4Nk5Jsw9P%2FX%2FU0duKbrIxTtao6T2hk2uBDGLSrQa4qSecDt0DW847JAKYiknK5Vp5PF%2FkTxlyy6Lsf%2BiGSNVXKlTw2H59FgikMrttTUtV3bRNL8U4oztfY2ed9EHZOmTVgLb%2B38Y%2Bvip%2BlLHBMvEm%2FY1RmQ3OgmiBU%2F8LPTMNyQZ0oDXT611BD%2FWiOVIv0WTSTe%2BFMHqp1ZUcQl9NWhsV%2FOica0IaUJyAzFj611yO7xjJzVjp%2FexVe8L1YvVpxzFzT8zDvACP2vvuflKnA%3D",
+  "reasons": [
+   "title says lp"
+  ],
+  "centering": "back 77/23, 69/31",
+  "photos": [
+   {
+    "blur": 303.0,
+    "found_by": "rembg",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 42.4,
+    "corners": {
+     "bottom-left": 0.0,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0233,
+     "left": 0.0077,
+     "right": 0.0229,
+     "top": 0.0
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0033,
+    "lr": 77,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 69
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|168865144517|0",
+  "title": "Lorcana TCG The Queen - Diviner (Enchanted) Holofoil [218/204] LP",
+  "url": "https://www.ebay.com/itm/168865144517?_skw=lorcana+The+Queen+Diviner&hash=item2751259ec5:g:oH4AAeSwNFdq-kn2",
+  "reasons": [
+   "title says lp"
+  ],
+  "centering": "back 50/50, 71/29",
+  "photos": [
+   {
+    "blur": 273.2,
+    "found_by": "lines",
+    "glare": 0.0026,
+    "inside_holder": true,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 1377.2,
+    "corners": {
+     "bottom-left": 0.027,
+     "bottom-right": 0.0,
+     "top-left": 0.0,
+     "top-right": 0.0
+    },
+    "edges": {
+     "bottom": 0.0191,
+     "left": 0.069,
+     "right": 0.0507,
+     "top": 0.0003
+    },
+    "edges_ok": true,
+    "found_by": "lines",
+    "glare": 0.0069,
+    "lr": 50,
+    "ok": true,
+    "side": "back",
+    "size": [
+     1200,
+     1600
+    ],
+    "tb": 71
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|168915161504|0",
+  "title": "Disney Lorcana Woody & Buzz Lightyear Best Buddies Enchanted 228/207 Foil LP",
+  "url": "https://www.ebay.com/itm/168915161504?_skw=lorcana+Woody+%26+Buzz+Lightyear+Best+Buddies&hash=item275420d1a0:g:6mwAAeSwfvdrGRui",
+  "reasons": [
+   "title says lp",
+   "no clear back photo"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "blur": 629.5,
+    "found_by": "lines",
+    "glare": 0.0002,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 99.1,
+    "found_by": "lines",
+    "glare": 0.0,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "ok": false,
+    "size": [
+     1200,
+     1600
+    ],
+    "why": "whole card not found"
+   },
+   {
+    "blur": 133.7,
+    "found_by": "lines",
+    "glare": 0.0016,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 83.5,
+    "found_by": "lines",
+    "glare": 0.0006,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|176973627703|0",
+  "title": "Disney Lorcana Promo Pin - Mad Hatter Unruly Eccentric - Archazia's Island",
+  "url": "https://www.ebay.com/itm/176973627703?_skw=lorcana+Mad+Hatter+Unruly+Eccentric&hash=item2934734137:g:9jsAAOSwZOtn7GBO",
+  "reasons": [
+   "no clear back photo",
+   "front off-center 61/39"
+  ],
+  "centering": "front 61/39",
+  "photos": [
+   {
+    "blur": 125.3,
+    "found_by": "lines",
+    "glare": 0.0039,
+    "lr": 61,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   },
+   {
+    "blur": 128.2,
+    "found_by": "rembg",
+    "glare": 0.0071,
+    "inside_holder": true,
+    "ok": true,
+    "side": "front",
+    "size": [
+     1200,
+     1600
+    ]
+   }
+  ]
+ },
+ {
+  "status": "fail",
+  "id": "v1|178303303559|0",
+  "title": "Cinderella - Ballroom Sensation 3/204 Rare Rise of the Floodborn Lorcana LP",
+  "url": "https://www.ebay.com/itm/178303303559?_skw=lorcana+Cinderella+Ballroom+Sensation&hash=item2983b47f87:g:ZPEAAeSwEphqmkhp",
+  "reasons": [
+   "title says lp",
+   "no usable photo (whole card not found)"
+  ],
+  "centering": "",
+  "photos": [
+   {
+    "ok": false,
+    "size": [
+     716,
+     1000
+    ],
+    "why": "whole card not found"
+   }
+  ]
+ }
+]
