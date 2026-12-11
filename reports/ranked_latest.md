@@ -1,6 +1,6 @@
-# Lorcana ranked listings, Dec 10, 2026
+# Lorcana ranked listings, Dec 11, 2026
 
-1704 live listings (1700 photo-graded). Top 25:
+1700 live listings (1696 photo-graded). Top 25:
 
 | # | Score | Card | All-in | % of market | PSA 10 ÷ price | 9+ / 10 | Flag | Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
